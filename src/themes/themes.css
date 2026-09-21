@@ -1,0 +1,4 @@
+/* Single import point for every visual identity. Add new models here. */
+@import './editorial-moderno/theme.css';
+@import './rustico-artesanal/theme.css';
+@import './vintage-70/theme.css';

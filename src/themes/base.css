@@ -1,0 +1,799 @@
+/*
+ * Structural layer: page geometry, print rules and component skeletons.
+ * Every visual decision here reads from a token, so a theme can restyle the
+ * whole book without touching a single component.
+ */
+
+:root {
+  /* Page geometry (A4 portrait) */
+  --page-width: 210mm;
+  --page-height: 297mm;
+  --page-padding-block: 20mm;
+  --page-padding-inline: 22mm;
+
+  /* Palette */
+  --color-page: #ffffff;
+  --color-ink: #111111;
+  --color-ink-muted: #6b6b6b;
+  --color-accent: #b4451f;
+  --color-accent-contrast: #ffffff;
+  --color-rule: rgba(17, 17, 17, 0.16);
+  --color-panel: rgba(17, 17, 17, 0.04);
+  --page-texture: none;
+
+  /* Type */
+  --font-display: Georgia, 'Times New Roman', serif;
+  --font-body: system-ui, sans-serif;
+  --font-accent: var(--font-display);
+  --size-body: 10.5pt;
+  --leading-body: 1.55;
+  --size-recipe-title: 30pt;
+  --size-cover-title: 62pt;
+  --size-eyebrow: 8pt;
+  --tracking-eyebrow: 0.18em;
+  --weight-display: 600;
+  --case-eyebrow: uppercase;
+  --case-recipe-title: none;
+
+  /* Cover palette — defaults to the page's own, so a theme opts in. */
+  --cover-page: var(--color-page);
+  --cover-ink: var(--color-ink);
+  --cover-ink-muted: var(--color-ink-muted);
+  --cover-accent: var(--color-accent);
+  --cover-rule: var(--color-rule);
+  --cover-texture: none;
+
+  /* Detailing */
+  --rule-weight: 1px;
+  --radius: 0;
+  --step-marker-size: 22px;
+  --panel-border: var(--rule-weight) solid var(--color-rule);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #d8d6d2;
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- Book & page frame ---------- */
+
+.book {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12mm;
+  padding: 16mm 0 24mm;
+}
+
+.page {
+  position: relative;
+  width: var(--page-width);
+  min-height: var(--page-height);
+  height: var(--page-height);
+  padding: var(--page-padding-block) var(--page-padding-inline);
+  background-color: var(--color-page);
+  background-image: var(--page-texture);
+  color: var(--color-ink);
+  font-size: var(--size-body);
+  line-height: var(--leading-body);
+  overflow: hidden;
+  box-shadow: 0 2mm 8mm rgba(0, 0, 0, 0.18);
+}
+
+.page__frame {
+  height: 100%;
+}
+
+/* Auto-fit writes `zoom` and `height` here; nothing else should. */
+.page__content {
+  height: 100%;
+}
+
+.page__folio {
+  position: absolute;
+  inset-inline: var(--page-padding-inline);
+  bottom: calc(var(--page-padding-block) / 2);
+  display: flex;
+  justify-content: space-between;
+  color: var(--color-ink-muted);
+  font-size: var(--size-eyebrow);
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: var(--case-eyebrow);
+}
+
+/* ---------- Shared atoms ---------- */
+
+.eyebrow {
+  margin: 0;
+  color: var(--color-accent);
+  font-family: var(--font-body);
+  font-size: var(--size-eyebrow);
+  font-weight: 600;
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: var(--case-eyebrow);
+}
+
+.rule {
+  border: 0;
+  border-top: var(--rule-weight) solid var(--color-rule);
+  margin: 6mm 0;
+}
+
+/* ---------- Cover ---------- */
+
+/*
+ * The cover redefines the page tokens on itself, so everything inside it —
+ * including a theme's decorative frame — repaints without a single override.
+ */
+.page--cover {
+  --color-page: var(--cover-page);
+  --color-ink: var(--cover-ink);
+  --color-ink-muted: var(--cover-ink-muted);
+  --color-accent: var(--cover-accent);
+  --color-rule: var(--cover-rule);
+  --page-texture: var(--cover-texture);
+}
+
+.cover {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.cover__block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.cover__ornament {
+  width: 46mm;
+  height: auto;
+  margin: 7mm 0;
+  color: var(--color-accent);
+}
+
+.cover__rule {
+  width: 22mm;
+  margin: 8mm 0;
+}
+
+.cover__kicker {
+  margin: 0 0 2mm;
+  color: var(--color-ink-muted);
+  font-family: var(--font-accent);
+  font-size: 15pt;
+  letter-spacing: 0.04em;
+}
+
+.cover__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--size-cover-title);
+  font-weight: var(--weight-display);
+  line-height: 0.95;
+  text-transform: var(--case-recipe-title);
+}
+
+.cover__subtitle {
+  max-width: 105mm;
+  margin: 0;
+  color: var(--color-ink-muted);
+  font-family: var(--font-accent);
+  font-size: 15pt;
+}
+
+.cover__epigraph {
+  max-width: 105mm;
+  margin: 0;
+  font-family: var(--font-accent);
+  font-size: 12pt;
+  font-style: italic;
+}
+
+.cover__author {
+  margin: 0;
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: var(--case-eyebrow);
+}
+
+/* ---------- Table of contents ---------- */
+
+.toc__title {
+  margin: 0 0 8mm;
+  font-family: var(--font-display);
+  font-size: var(--size-recipe-title);
+  font-weight: var(--weight-display);
+  text-transform: var(--case-recipe-title);
+}
+
+.toc__group {
+  margin-bottom: 6mm;
+}
+
+.toc__part {
+  display: flex;
+  align-items: baseline;
+  gap: 2mm;
+  margin: 0 0 2.5mm;
+  padding-bottom: 1.5mm;
+  border-bottom: var(--rule-weight) solid var(--color-rule);
+}
+
+.toc__part-number {
+  flex: none;
+}
+
+.toc__part-title {
+  font-family: var(--font-display);
+  font-size: 14pt;
+  font-weight: var(--weight-display);
+  text-transform: var(--case-recipe-title);
+}
+
+.toc__list {
+  padding-left: 0;
+}
+
+.toc__note {
+  color: var(--color-ink-muted);
+}
+
+.toc__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.toc__item {
+  display: flex;
+  align-items: baseline;
+  gap: 2mm;
+  padding: 1mm 0;
+}
+
+.toc__leader {
+  flex: 1;
+  border-bottom: var(--rule-weight) dotted var(--color-rule);
+  transform: translateY(-2px);
+}
+
+.toc__page {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- Recipe ---------- */
+
+.recipe {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  /* Keeps the last block clear of the folio band. */
+  padding-bottom: 5mm;
+}
+
+.recipe__header {
+  margin-bottom: 4mm;
+}
+
+.recipe__title {
+  margin: 2mm 0 0;
+  font-family: var(--font-display);
+  font-size: var(--size-recipe-title);
+  font-weight: var(--weight-display);
+  line-height: 1.05;
+  text-transform: var(--case-recipe-title);
+}
+
+.recipe__from {
+  margin: 2.5mm 0 0;
+  color: var(--color-ink-muted);
+  font-family: var(--font-accent);
+  font-size: 12pt;
+}
+
+.recipe__from strong {
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+.recipe__source {
+  font-family: var(--font-body);
+  font-size: var(--size-eyebrow);
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: var(--case-eyebrow);
+}
+
+.recipe__subtitle {
+  margin: 2mm 0 0;
+  color: var(--color-ink-muted);
+  font-family: var(--font-accent);
+  font-size: 12pt;
+  font-style: italic;
+}
+
+.recipe__intro {
+  margin: 3mm 0 0;
+  max-width: 130mm;
+}
+
+.recipe__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 8mm;
+  margin: 4mm 0 0;
+  padding: 2.5mm 0;
+  border-top: var(--rule-weight) solid var(--color-rule);
+  border-bottom: var(--rule-weight) solid var(--color-rule);
+}
+
+.recipe__meta dt {
+  margin: 0;
+  color: var(--color-ink-muted);
+  font-size: var(--size-eyebrow);
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: var(--case-eyebrow);
+}
+
+.recipe__meta dd {
+  margin: 0.8mm 0 0;
+  font-weight: 600;
+}
+
+.recipe__body {
+  display: grid;
+  gap: 8mm;
+  grid-template-columns: 64mm 1fr;
+  margin-top: 5mm;
+}
+
+.recipe__photo {
+  margin: 5mm 0 0;
+}
+
+.recipe__image,
+.recipe__slot {
+  width: 100%;
+  height: 40mm;
+  border-radius: var(--radius);
+  object-fit: cover;
+}
+
+.recipe__credit {
+  margin-top: 1.5mm;
+  color: var(--color-ink-muted);
+  font-size: var(--size-eyebrow);
+}
+
+.ingredients {
+  padding: 3.5mm;
+  border: var(--panel-border);
+  border-radius: var(--radius);
+  background: var(--color-panel);
+}
+
+.ingredients__group + .ingredients__group {
+  margin-top: 3mm;
+}
+
+.ingredients__group-name {
+  margin: 0 0 2mm;
+}
+
+.ingredients__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ingredients__item {
+  padding: 1mm 0 1mm 4mm;
+  position: relative;
+}
+
+.ingredients__item::before {
+  position: absolute;
+  left: 0;
+  color: var(--color-accent);
+  content: '—';
+}
+
+.steps {
+  margin: 0;
+  padding: 0;
+  counter-reset: step;
+  list-style: none;
+}
+
+.steps__item {
+  display: grid;
+  gap: 3mm;
+  grid-template-columns: var(--step-marker-size) 1fr;
+  padding-bottom: 3mm;
+  counter-increment: step;
+}
+
+.steps__item::before {
+  display: flex;
+  width: var(--step-marker-size);
+  height: var(--step-marker-size);
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius);
+  background: var(--color-accent);
+  color: var(--color-accent-contrast);
+  content: counter(step);
+  font-family: var(--font-display);
+  font-size: 11pt;
+  font-weight: var(--weight-display);
+  /* The inherited body leading would make the digit's line box taller than the
+     circle and push it off centre. */
+  line-height: 1;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.tips {
+  margin-top: 4mm;
+  padding: 3.5mm;
+  border-left: 3px solid var(--color-accent);
+  background: var(--color-panel);
+}
+
+.tips__title {
+  margin: 0 0 2mm;
+}
+
+.tips__list {
+  margin: 0;
+  padding-left: 4mm;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2mm;
+  margin-top: auto;
+  padding-top: 5mm;
+  list-style: none;
+}
+
+/* The story already claims the free space; tags then sit right under it. */
+.story ~ .tags {
+  margin-top: 0;
+  padding-top: 4mm;
+}
+
+.tags__item {
+  padding: 1mm 3mm;
+  border: var(--panel-border);
+  border-radius: 999px;
+  color: var(--color-ink-muted);
+  font-size: 8.5pt;
+}
+
+/* ---------- Opening ---------- */
+
+.opening {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10mm;
+  text-align: center;
+}
+
+.opening__concept {
+  max-width: 130mm;
+  margin: 0 auto;
+  border: 0;
+  color: var(--color-ink);
+  font-family: var(--font-display);
+  font-size: 26pt;
+  font-weight: var(--weight-display);
+  line-height: 1.25;
+  text-transform: var(--case-recipe-title);
+}
+
+.opening__note {
+  max-width: 105mm;
+  margin: 0 auto;
+  color: var(--color-ink-muted);
+  font-family: var(--font-accent);
+  font-size: 12pt;
+  font-style: italic;
+}
+
+/* ---------- Part divider ---------- */
+
+.part {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+.part__number {
+  margin-bottom: 6mm;
+}
+
+.part__title {
+  max-width: 140mm;
+  margin: 0 auto;
+  font-family: var(--font-display);
+  font-size: var(--size-recipe-title);
+  font-weight: var(--weight-display);
+  line-height: 1.05;
+  text-transform: var(--case-recipe-title);
+}
+
+.part__subtitle {
+  max-width: 115mm;
+  margin: 5mm auto 0;
+  color: var(--color-ink-muted);
+  font-family: var(--font-accent);
+  font-size: 13pt;
+}
+
+.part__rule {
+  width: 24mm;
+  margin: 9mm auto;
+  border-top-color: var(--color-accent);
+  border-top-width: calc(var(--rule-weight) * 2);
+}
+
+.part__epigraph {
+  max-width: 110mm;
+  margin: 0 auto;
+  font-family: var(--font-accent);
+  font-size: 12pt;
+  font-style: italic;
+}
+
+/* ---------- Essay (family history) ---------- */
+
+.essay__title {
+  margin: 2mm 0 0;
+  font-family: var(--font-display);
+  font-size: var(--size-recipe-title);
+  font-weight: var(--weight-display);
+  line-height: 1.05;
+  text-transform: var(--case-recipe-title);
+}
+
+.essay__lead {
+  max-width: 120mm;
+  margin: 4mm 0 0;
+  font-family: var(--font-accent);
+  font-size: 13pt;
+  font-style: italic;
+}
+
+.essay__body {
+  columns: 2;
+  column-gap: 9mm;
+  text-align: justify;
+  hyphens: auto;
+}
+
+.essay__paragraph {
+  margin: 0 0 4mm;
+}
+
+.essay__paragraph:first-child::first-letter {
+  float: left;
+  padding-right: 2mm;
+  color: var(--color-accent);
+  font-family: var(--font-display);
+  font-size: 30pt;
+  font-weight: var(--weight-display);
+  line-height: 0.9;
+}
+
+/* ---------- Photo album ---------- */
+
+.album {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+}
+
+.album__note {
+  max-width: 120mm;
+  margin: 3mm 0 0;
+  color: var(--color-ink-muted);
+}
+
+.album__grid {
+  display: grid;
+  flex: 1;
+  align-content: start;
+  gap: 8mm;
+  grid-template-columns: repeat(2, 1fr);
+  grid-auto-rows: minmax(0, 1fr);
+  margin-top: 7mm;
+  min-height: 0;
+}
+
+.photo {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  min-height: 0;
+}
+
+/* The frame takes whatever the caption leaves, so a spread always fills the
+   sheet no matter how many photographs it holds. */
+.photo__image,
+.photo__slot {
+  width: 100%;
+  flex: 1;
+  min-height: 34mm;
+  /* A half-empty spread must not blow its frames up to fill the sheet. */
+  max-height: 92mm;
+  border-radius: var(--radius);
+  object-fit: cover;
+}
+
+/* The empty frame: a dashed box that says where a photograph goes. */
+.photo__slot,
+.recipe__slot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: var(--rule-weight) dashed var(--color-rule);
+  background: var(--color-panel);
+  color: var(--color-ink-muted);
+  font-size: var(--size-eyebrow);
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: var(--case-eyebrow);
+}
+
+.photo__caption {
+  display: block;
+  margin-top: 2.5mm;
+  font-family: var(--font-accent);
+  font-size: 11pt;
+}
+
+.photo__meta {
+  display: block;
+  color: var(--color-ink-muted);
+  font-family: var(--font-body);
+  font-size: var(--size-eyebrow);
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: var(--case-eyebrow);
+}
+
+/* ---------- Letter ---------- */
+
+.letter {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+}
+
+.letter__title {
+  margin: 2mm 0 6mm;
+  font-family: var(--font-display);
+  font-size: var(--size-recipe-title);
+  font-weight: var(--weight-display);
+  line-height: 1.05;
+  text-transform: var(--case-recipe-title);
+}
+
+.letter__body {
+  max-width: 135mm;
+  font-size: 11.5pt;
+}
+
+.letter__body p {
+  margin: 0 0 5mm;
+}
+
+.letter__signature {
+  margin: 8mm 0 0;
+  font-family: var(--font-accent);
+  font-size: 15pt;
+}
+
+/* ---------- Closing ---------- */
+
+.closing {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+.closing__rule {
+  width: 24mm;
+  margin: 0 auto 10mm;
+  border-top-color: var(--color-accent);
+  border-top-width: calc(var(--rule-weight) * 2);
+}
+
+.closing__text {
+  max-width: 125mm;
+  margin: 0 auto;
+  font-family: var(--font-display);
+  font-size: 22pt;
+  font-weight: var(--weight-display);
+  line-height: 1.3;
+  text-transform: var(--case-recipe-title);
+}
+
+.closing__signature {
+  margin: 9mm 0 0;
+  font-family: var(--font-accent);
+  font-size: 15pt;
+}
+
+/* ---------- Story attached to a recipe ---------- */
+
+.story {
+  margin-top: auto;
+  padding: 3.5mm 0 0;
+  border-top: calc(var(--rule-weight) * 2) solid var(--color-accent);
+}
+
+.story__text {
+  max-width: 150mm;
+}
+
+.story__title {
+  margin: 0 0 2mm;
+}
+
+.story__text {
+  margin: 0;
+  font-family: var(--font-accent);
+  font-size: 10.5pt;
+}
+
+/* ---------- Print ---------- */
+
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+
+@media print {
+  body {
+    background: none;
+  }
+
+  .book {
+    display: block;
+    padding: 0;
+    gap: 0;
+  }
+
+  .page {
+    box-shadow: none;
+    break-after: page;
+  }
+
+  .page:last-child {
+    break-after: auto;
+  }
+
+  .screen-only {
+    display: none !important;
+  }
+}

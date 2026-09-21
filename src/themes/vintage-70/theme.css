@@ -1,0 +1,60 @@
+/* Vintage Anos 70 — fat display type, thick frames, burnt orange. */
+
+[data-theme='vintage-70'] {
+  --color-page: #f6e6c8;
+  --color-ink: #3a2113;
+  --color-ink-muted: #8a5a33;
+  --color-accent: #d2601a;
+  --color-accent-contrast: #f6e6c8;
+  --color-rule: rgba(58, 33, 19, 0.45);
+  --color-panel: rgba(210, 96, 26, 0.14);
+
+  /* The 6mm frame eats into the sheet, so the type area shrinks with it. */
+  --page-padding-block: 13mm;
+  --page-padding-inline: 15mm;
+
+  --font-display: 'Alfa Slab One', Georgia, serif;
+  --font-body: 'Work Sans', system-ui, sans-serif;
+  --font-accent: 'Work Sans', system-ui, sans-serif;
+
+  --size-body: 9.5pt;
+  --leading-body: 1.45;
+  --size-recipe-title: 26pt;
+  --size-cover-title: 54pt;
+  --size-eyebrow: 8pt;
+  --tracking-eyebrow: 0.26em;
+  --weight-display: 400;
+  --case-recipe-title: uppercase;
+  --rule-weight: 3px;
+  --radius: 6mm;
+  --step-marker-size: 26px;
+}
+
+[data-theme='vintage-70'] .page {
+  border: 6mm solid var(--color-accent);
+}
+
+[data-theme='vintage-70'] .recipe__title,
+[data-theme='vintage-70'] .cover__title {
+  line-height: 0.92;
+}
+
+[data-theme='vintage-70'] .ingredients,
+[data-theme='vintage-70'] .tips {
+  border: var(--rule-weight) solid var(--color-ink);
+}
+
+[data-theme='vintage-70'] .tips {
+  border-left-width: var(--rule-weight);
+}
+
+[data-theme='vintage-70'] .steps__item::before {
+  border-radius: 50%;
+}
+
+[data-theme='vintage-70'] .tags__item {
+  background: var(--color-accent);
+  border-color: var(--color-ink);
+  color: var(--color-accent-contrast);
+  font-weight: 600;
+}

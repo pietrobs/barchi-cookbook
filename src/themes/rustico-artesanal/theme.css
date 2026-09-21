@@ -1,0 +1,128 @@
+/* Rústico Artesanal — paper grain, old-style serif, earthy palette. */
+
+[data-theme='rustico-artesanal'] {
+  --color-page: #f4ece0;
+  --color-ink: #3d2f22;
+  --color-ink-muted: #8a7963;
+  --color-accent: #6b6a2b;
+  --color-accent-contrast: #f4ece0;
+  --color-rule: rgba(61, 47, 34, 0.24);
+  --color-panel: rgba(107, 106, 43, 0.09);
+  --page-texture: radial-gradient(
+      circle at 20% 15%,
+      rgba(125, 123, 58, 0.06),
+      transparent 55%
+    ),
+    radial-gradient(
+      circle at 82% 78%,
+      rgba(166, 106, 58, 0.07),
+      transparent 50%
+    );
+
+  /* Olive board, cream foil — the cover is the only dark surface in the book. */
+  --cover-page: #626b50;
+  --cover-ink: #f1e9d2;
+  --cover-ink-muted: #ded3b4;
+  --cover-accent: #e3d7b4;
+  --cover-rule: rgba(241, 233, 210, 0.5);
+  --cover-texture: radial-gradient(
+    circle at 50% 30%,
+    rgba(255, 252, 240, 0.07),
+    transparent 60%
+  );
+
+  --font-display: 'Cormorant Garamond', Garamond, serif;
+  --font-body: 'Lora', Georgia, serif;
+  --font-accent: 'Caveat', cursive;
+
+  --size-body: 10.5pt;
+  --leading-body: 1.6;
+  --size-recipe-title: 36pt;
+  --size-cover-title: 60pt;
+  --size-eyebrow: 8.5pt;
+  --tracking-eyebrow: 0.14em;
+  --weight-display: 600;
+  --rule-weight: 1px;
+  --radius: 2mm;
+  --step-marker-size: 24px;
+}
+
+/*
+ * The accent face here is a handwriting script: it sets much smaller than a
+ * text face at the same point size, so every accent slot is scaled up.
+ */
+[data-theme='rustico-artesanal'] .cover__epigraph,
+[data-theme='rustico-artesanal'] .cover__kicker,
+[data-theme='rustico-artesanal'] .cover__subtitle,
+[data-theme='rustico-artesanal'] .essay__lead,
+[data-theme='rustico-artesanal'] .opening__note,
+[data-theme='rustico-artesanal'] .part__epigraph,
+[data-theme='rustico-artesanal'] .part__subtitle,
+[data-theme='rustico-artesanal'] .recipe__subtitle {
+  font-size: 17pt;
+  font-style: normal;
+}
+
+[data-theme='rustico-artesanal'] .closing__signature,
+[data-theme='rustico-artesanal'] .letter__signature {
+  font-size: 20pt;
+}
+
+[data-theme='rustico-artesanal'] .photo__caption,
+[data-theme='rustico-artesanal'] .recipe__from,
+[data-theme='rustico-artesanal'] .story__text {
+  font-size: 14pt;
+  line-height: 1.35;
+}
+
+[data-theme='rustico-artesanal'] .page::after {
+  position: absolute;
+  inset: 8mm;
+  border: 1px solid var(--color-rule);
+  content: '';
+  pointer-events: none;
+}
+
+[data-theme='rustico-artesanal'] .ingredients {
+  border-style: dashed;
+}
+
+[data-theme='rustico-artesanal'] .steps__item::before {
+  border-radius: 50%;
+}
+
+/*
+ * Cover typography: the handwriting face loses too much on a dark board, so
+ * the cover falls back to the display serif in italic.
+ */
+[data-theme='rustico-artesanal'] .page--cover .cover__kicker,
+[data-theme='rustico-artesanal'] .page--cover .cover__subtitle,
+[data-theme='rustico-artesanal'] .page--cover .cover__epigraph {
+  font-family: var(--font-display);
+  font-style: italic;
+  letter-spacing: 0.01em;
+}
+
+[data-theme='rustico-artesanal'] .page--cover .cover__kicker {
+  font-size: 17pt;
+}
+
+[data-theme='rustico-artesanal'] .page--cover .cover__subtitle {
+  font-size: 15pt;
+}
+
+[data-theme='rustico-artesanal'] .page--cover .cover__epigraph {
+  font-size: 13pt;
+}
+
+/* Light type on a dark board reads thin; a touch more weight holds it up. */
+[data-theme='rustico-artesanal'] .page--cover .cover__title {
+  font-weight: 700;
+  letter-spacing: 0.005em;
+}
+
+[data-theme='rustico-artesanal'] .page--cover .cover__author,
+[data-theme='rustico-artesanal'] .page--cover .cover__year {
+  font-family: var(--font-display);
+  font-weight: 600;
+}

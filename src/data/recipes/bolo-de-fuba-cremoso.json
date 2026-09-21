@@ -1,0 +1,49 @@
+{
+  "slug": "bolo-de-fuba-cremoso",
+  "title": "Bolo de fubá cremoso",
+  "subtitle": "Casquinha firme por fora, creme no meio",
+  "category": "Doces",
+  "intro": "O bolo que se separa em duas camadas sozinho no forno: massa em cima, creme embaixo. A mágica depende de bater tudo no liquidificador e não abrir o forno antes dos 35 minutos.",
+  "from": "[nome]",
+  "source": "Do caderno de receitas de [nome]",
+  "heritage": true,
+  "story": "Era o bolo que aparecia sem motivo, no meio da tarde, quando alguém dava sinal de que ia embora. Ninguém ia embora depois que o bolo saía do forno.",
+  "yield": "10 porções",
+  "prepTime": "10 min",
+  "cookTime": "45 min",
+  "difficulty": "fácil",
+  "ingredients": [
+    {
+      "items": [
+        "3 ovos",
+        "3 xícaras (chá) de leite",
+        "2 xícaras (chá) de açúcar",
+        "1 xícara (chá) de fubá",
+        "1/2 xícara (chá) de farinha de trigo",
+        "1/2 xícara (chá) de queijo parmesão ralado",
+        "2 colheres (sopa) de manteiga sem sal derretida",
+        "1 colher (sopa) de pó royal",
+        "1 pitada de sal"
+      ]
+    }
+  ],
+  "steps": [
+    "Aqueça o forno a 180 °C e unte uma assadeira de 24 cm com manteiga e fubá.",
+    "No liquidificador, bata os ovos, o leite, o açúcar e a manteiga por 1 minuto.",
+    "Acrescente o fubá, a farinha, o parmesão e o sal. Bata por mais 2 minutos até ficar homogêneo.",
+    "Adicione o pó royal e pulse apenas 3 vezes — bater demais aqui derruba o creme.",
+    "Despeje na assadeira e leve ao forno por 45 minutos, sem abrir a porta nos primeiros 35.",
+    "O bolo está pronto quando a superfície estiver dourada e o centro ainda tremer levemente.",
+    "Espere esfriar por 30 minutos antes de cortar: é o resfriamento que firma o creme."
+  ],
+  "tips": [
+    "Leite integral rende creme mais estável que desnatado.",
+    "Parmesão ralado na hora dá menos sal e mais aroma que o de pacote."
+  ],
+  "tags": [
+    "forno",
+    "liquidificador",
+    "sem batedeira",
+    "café da tarde"
+  ]
+}

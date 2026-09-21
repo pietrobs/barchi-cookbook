@@ -1,0 +1,56 @@
+{
+  "slug": "strogonoff-de-frango",
+  "title": "Strogonoff de frango",
+  "subtitle": "Sem creme de leite de caixinha",
+  "category": "Pratos principais",
+  "intro": "Versão em uma panela só. O segredo é dourar o frango em duas levas: panela cheia cozinha no vapor e o molho fica aguado.",
+  "from": "[nome]",
+  "story": "O prato dos domingos em que ninguém queria cozinhar muito e todo mundo queria comer bem. Servido na travessa grande, direto no meio da mesa.",
+  "yield": "4 porções",
+  "prepTime": "15 min",
+  "cookTime": "25 min",
+  "difficulty": "fácil",
+  "ingredients": [
+    {
+      "group": "Frango",
+      "items": [
+        "600 g de filé de peito de frango em tiras",
+        "1 colher (chá) de sal",
+        "1/2 colher (chá) de pimenta-do-reino moída na hora",
+        "2 colheres (sopa) de azeite"
+      ]
+    },
+    {
+      "group": "Molho",
+      "items": [
+        "1 cebola média picada",
+        "2 dentes de alho picados",
+        "200 g de champignon fatiado",
+        "2 colheres (sopa) de conhaque",
+        "2 colheres (sopa) de mostarda de Dijon",
+        "3 colheres (sopa) de extrato de tomate",
+        "200 ml de creme de leite fresco",
+        "1 colher (sopa) de manteiga gelada"
+      ]
+    }
+  ],
+  "steps": [
+    "Tempere o frango com sal e pimenta e deixe descansar 10 minutos fora da geladeira.",
+    "Aqueça o azeite em fogo alto e doure o frango em duas levas, 3 minutos de cada lado. Reserve.",
+    "Na mesma panela, refogue a cebola até ficar translúcida e junte o alho por 30 segundos.",
+    "Acrescente o champignon e cozinhe sem mexer por 2 minutos, até dourar.",
+    "Deglaceie com o conhaque, raspando o fundo da panela com a colher.",
+    "Junte a mostarda e o extrato de tomate, misture e cozinhe por 2 minutos.",
+    "Volte o frango à panela, abaixe o fogo e incorpore o creme de leite fresco.",
+    "Desligue o fogo e finalize com a manteiga gelada, mexendo até o molho ficar brilhante."
+  ],
+  "tips": [
+    "Creme de leite fresco não talha em fogo baixo; o de caixinha precisa entrar com o fogo já desligado.",
+    "Sem conhaque, use 2 colheres de vinho branco seco."
+  ],
+  "tags": [
+    "uma panela",
+    "30 minutos",
+    "arroz e batata palha"
+  ]
+}
