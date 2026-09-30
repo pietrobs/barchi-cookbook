@@ -1,8 +1,9 @@
 import { Fragment } from 'react'
 
+import book from '~/data/book'
+import { albumNote, ancestors } from '~/data/family'
 import ClosingPage from '~/components/ClosingPage'
 import Cover from '~/components/Cover'
-import HistoryPage from '~/components/HistoryPage'
 import LetterPage from '~/components/LetterPage'
 import OpeningPage from '~/components/OpeningPage'
 import PartDivider from '~/components/PartDivider'
@@ -22,14 +23,26 @@ const render = (page: PrintedPage) => {
       return <TableOfContents folio={page.folio} />
     case 'part':
       return <PartDivider folio={page.folio} part={page.part} />
-    case 'history':
-      return <HistoryPage folio={page.folio} />
+    case 'ancestors':
+      return (
+        <PhotoPage
+          eyebrow="Nossa família"
+          folio={page.folio}
+          note={ancestors.note}
+          photographs={ancestors.photographs}
+          runningHead={`${book.shortTitle} · Nossa família`}
+          title={ancestors.title}
+          variant="portrait"
+        />
+      )
     case 'photos':
       return (
         <PhotoPage
-          continued={page.continued}
+          eyebrow="Fotografias antigas"
           folio={page.folio}
+          note={page.continued ? undefined : albumNote}
           photographs={page.photographs}
+          runningHead={`${book.shortTitle} · Nossa família`}
         />
       )
     case 'letter':
@@ -37,6 +50,17 @@ const render = (page: PrintedPage) => {
     case 'recipe':
       return (
         <RecipePage folio={page.folio} part={page.part} recipe={page.recipe} />
+      )
+    case 'recipe-album':
+      return (
+        <PhotoPage
+          eyebrow={`${page.recipe.title} · Fotografias`}
+          folio={page.folio}
+          note={page.recipe.album?.note}
+          photographs={page.recipe.album?.photographs ?? []}
+          runningHead={`${book.shortTitle} · ${page.part.title}`}
+          variant="portrait"
+        />
       )
     case 'closing':
       return <ClosingPage folio={page.folio} />

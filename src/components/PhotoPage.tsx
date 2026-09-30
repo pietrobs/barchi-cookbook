@@ -1,12 +1,18 @@
-import book from '~/data/book'
 import type { Photograph } from '~/data/family'
 import Page from '~/components/Page'
 
 type PhotoPageProps = {
   photographs: Photograph[]
   folio: number
-  /** Second sheet onwards, so the heading is not repeated in full. */
-  continued: boolean
+  runningHead: string
+  eyebrow: string
+  title?: string
+  note?: string
+  /**
+   * `album` crops every frame to the grid; `portrait` keeps each picture
+   * whole, for the one or two portraits that get a sheet of their own.
+   */
+  variant?: 'album' | 'portrait'
 }
 
 type FrameProps = {
@@ -42,25 +48,35 @@ const Frame = ({ photograph }: FrameProps) => (
   </figure>
 )
 
-/** The album spread inside Part 1. */
-const PhotoPage = ({ photographs, folio, continued }: PhotoPageProps) => (
-  <Page folio={folio} runningHead={`${book.shortTitle} · Nossa família`}>
-    <div className="album">
+/**
+ * A sheet of photographs: the ancestors and the album inside Part 1, or the
+ * pictures sent with a recipe.
+ */
+const PhotoPage = ({
+  photographs,
+  folio,
+  runningHead,
+  eyebrow,
+  title,
+  note,
+  variant = 'album',
+}: PhotoPageProps) => (
+  <Page folio={folio} runningHead={runningHead}>
+    <div className={variant === 'portrait' ? 'album album--portrait' : 'album'}>
       <header className="album__header">
-        <p className="eyebrow">Fotografias antigas</p>
+        <p className="eyebrow">{eyebrow}</p>
 
-        {continued ? null : (
-          <p className="album__note">
-            Os retratos que ficaram guardados em caixas, gavetas e envelopes de
-            revelação — e as pessoas que estão por trás de cada receita daqui
-            para a frente.
-          </p>
-        )}
+        {title ? <h2 className="album__title">{title}</h2> : null}
+
+        {note ? <p className="album__note">{note}</p> : null}
       </header>
 
       <div className="album__grid">
-        {photographs.map(photograph => (
-          <Frame key={photograph.caption} photograph={photograph} />
+        {photographs.map((photograph, index) => (
+          <Frame
+            key={photograph.src ?? `${photograph.caption}-${index}`}
+            photograph={photograph}
+          />
         ))}
       </div>
     </div>

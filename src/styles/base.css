@@ -1,7 +1,7 @@
 /*
  * Structural layer: page geometry, print rules and component skeletons.
- * Every visual decision here reads from a token, so a theme can restyle the
- * whole book without touching a single component.
+ * Every visual decision here reads from a token, so `theme.css` can restyle
+ * the whole book without touching a single component.
  */
 
 :root {
@@ -35,7 +35,7 @@
   --case-eyebrow: uppercase;
   --case-recipe-title: none;
 
-  /* Cover palette — defaults to the page's own, so a theme opts in. */
+  /* Cover palette — defaults to the page's own; `theme.css` sets its own. */
   --cover-page: var(--color-page);
   --cover-ink: var(--color-ink);
   --cover-ink-muted: var(--color-ink-muted);
@@ -135,7 +135,7 @@ body {
 
 /*
  * The cover redefines the page tokens on itself, so everything inside it —
- * including a theme's decorative frame — repaints without a single override.
+ * including the theme's decorative frame — repaints without a single override.
  */
 .page--cover {
   --color-page: var(--cover-page);
@@ -161,15 +161,10 @@ body {
 }
 
 .cover__ornament {
-  width: 46mm;
+  width: 58mm;
   height: auto;
   margin: 7mm 0;
   color: var(--color-accent);
-}
-
-.cover__rule {
-  width: 22mm;
-  margin: 8mm 0;
 }
 
 .cover__kicker {
@@ -195,14 +190,6 @@ body {
   color: var(--color-ink-muted);
   font-family: var(--font-accent);
   font-size: 15pt;
-}
-
-.cover__epigraph {
-  max-width: 105mm;
-  margin: 0;
-  font-family: var(--font-accent);
-  font-size: 12pt;
-  font-style: italic;
 }
 
 .cover__author {
@@ -409,7 +396,7 @@ body {
   position: absolute;
   left: 0;
   color: var(--color-accent);
-  content: '—';
+  content: '•';
 }
 
 .steps {
@@ -564,9 +551,9 @@ body {
   font-style: italic;
 }
 
-/* ---------- Essay (family history) ---------- */
+/* ---------- Photo album ---------- */
 
-.essay__title {
+.album__title {
   margin: 2mm 0 0;
   font-family: var(--font-display);
   font-size: var(--size-recipe-title);
@@ -574,37 +561,6 @@ body {
   line-height: 1.05;
   text-transform: var(--case-recipe-title);
 }
-
-.essay__lead {
-  max-width: 120mm;
-  margin: 4mm 0 0;
-  font-family: var(--font-accent);
-  font-size: 13pt;
-  font-style: italic;
-}
-
-.essay__body {
-  columns: 2;
-  column-gap: 9mm;
-  text-align: justify;
-  hyphens: auto;
-}
-
-.essay__paragraph {
-  margin: 0 0 4mm;
-}
-
-.essay__paragraph:first-child::first-letter {
-  float: left;
-  padding-right: 2mm;
-  color: var(--color-accent);
-  font-family: var(--font-display);
-  font-size: 30pt;
-  font-weight: var(--weight-display);
-  line-height: 0.9;
-}
-
-/* ---------- Photo album ---------- */
 
 .album {
   display: flex;
@@ -677,6 +633,15 @@ body {
   font-size: var(--size-eyebrow);
   letter-spacing: var(--tracking-eyebrow);
   text-transform: var(--case-eyebrow);
+}
+
+/* Portraits keep their own proportions: one or two of them cropped to the
+   grid would lose heads and frames. */
+.album--portrait .photo__image {
+  flex: none;
+  height: auto;
+  max-height: 170mm;
+  object-fit: contain;
 }
 
 /* ---------- Letter ---------- */

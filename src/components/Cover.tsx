@@ -15,10 +15,6 @@ const Cover = () => (
         <Sprig className="cover__ornament" />
 
         <p className="cover__subtitle">{book.subtitle}</p>
-
-        <hr className="rule cover__rule" />
-
-        <p className="cover__epigraph">{book.concept}</p>
       </div>
 
       <p className="cover__author">{book.signature}</p>

@@ -1,48 +1,35 @@
 import { mkdir } from 'node:fs/promises'
-import { resolve } from 'node:path'
+import { dirname, resolve } from 'node:path'
 
 import puppeteer from 'puppeteer'
 
 /**
- * Renders the book to PDF, one file per visual identity.
+ * Renders the book to PDF.
  *
- * Usage: `pnpm preview` in one terminal, then `pnpm pdf [theme-id ...]`.
+ * Usage: `pnpm preview` in one terminal, then `pnpm pdf`.
  */
 const BASE_URL = process.env.BOOK_URL ?? 'http://localhost:4173'
-const OUT_DIR = resolve(import.meta.dirname, '../out')
-
-const themeIds =
-  process.argv.slice(2).length > 0
-    ? process.argv.slice(2)
-    : ['editorial-moderno', 'rustico-artesanal', 'vintage-70']
+const OUT_FILE = resolve(import.meta.dirname, '../out/livro-receitas.pdf')
 
 const run = async () => {
-  await mkdir(OUT_DIR, { recursive: true })
+  await mkdir(dirname(OUT_FILE), { recursive: true })
 
   const browser = await puppeteer.launch()
 
   try {
-    for (const themeId of themeIds) {
-      const page = await browser.newPage()
+    const page = await browser.newPage()
 
-      await page.goto(`${BASE_URL}/?theme=${themeId}`, {
-        waitUntil: 'networkidle0',
-      })
-      await page.evaluateHandle('document.fonts.ready')
+    await page.goto(BASE_URL, { waitUntil: 'networkidle0' })
+    await page.evaluateHandle('document.fonts.ready')
 
-      const path = resolve(OUT_DIR, `livro-receitas-${themeId}.pdf`)
+    await page.pdf({
+      format: 'A4',
+      path: OUT_FILE,
+      preferCSSPageSize: true,
+      printBackground: true,
+    })
 
-      await page.pdf({
-        format: 'A4',
-        path,
-        preferCSSPageSize: true,
-        printBackground: true,
-      })
-
-      console.log(`✓ ${path}`)
-
-      await page.close()
-    }
+    console.log(`✓ ${OUT_FILE}`)
   } finally {
     await browser.close()
   }

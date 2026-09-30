@@ -10,17 +10,12 @@ export const recipeSchema = z.object({
   subtitle: z.string().optional(),
   category: z.string().min(1),
   intro: z.string().optional(),
-  /** Whose recipe it is — the person the page is really about. */
+  /** Whose recipe it is: the person the page is really about. */
   from: z.string().optional(),
   /** Where it was copied from: a notebook, a recipe card, a phone call. */
   source: z.string().optional(),
   /** The memory attached to the recipe, printed beside it. */
   story: z.string().optional(),
-  /**
-   * Recipes found in the notebooks of people who are no longer here. They are
-   * gathered in their own part instead of being filed by category.
-   */
-  heritage: z.boolean().optional(),
   yield: z.string().optional(),
   prepTime: z.string().optional(),
   cookTime: z.string().optional(),
@@ -39,6 +34,26 @@ export const recipeSchema = z.object({
   /** Path relative to `public/`, e.g. `images/bolo-de-fuba.jpg`. */
   image: z.string().optional(),
   imageCredit: z.string().optional(),
+  /**
+   * Photographs sent along with the recipe: people, places, the notebook
+   * itself. They print on a sheet of their own, right after the recipe.
+   */
+  album: z
+    .object({
+      note: z.string().optional(),
+      photographs: z
+        .array(
+          z.object({
+            /** Path relative to `public/`. */
+            src: z.string().min(1),
+            caption: z.string().min(1),
+            when: z.string().optional(),
+            where: z.string().optional(),
+          }),
+        )
+        .min(1),
+    })
+    .optional(),
 })
 
 export type Recipe = z.infer<typeof recipeSchema>

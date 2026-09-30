@@ -3,7 +3,6 @@ import {
   categoryOrder,
   categoryParts,
   familyPart,
-  heritagePart,
   type PartMeta,
 } from '~/data/parts'
 import recipes from '~/data/recipes'
@@ -24,10 +23,11 @@ export type BookPage =
   | { kind: 'opening' }
   | { kind: 'contents' }
   | { kind: 'part'; part: Part }
-  | { kind: 'history' }
+  | { kind: 'ancestors' }
   | { kind: 'photos'; photographs: Photograph[]; continued: boolean }
   | { kind: 'letter' }
   | { kind: 'recipe'; recipe: Recipe; part: Part }
+  | { kind: 'recipe-album'; recipe: Recipe; part: Part }
   | { kind: 'closing' }
 
 /** A page after pagination: same descriptor, plus where it landed. */
@@ -70,23 +70,17 @@ const slugify = (value: string) =>
 
 type RecipeSection = { meta: PartMeta; id: string; recipes: Recipe[] }
 
-/** Part 2 (inherited recipes) followed by one part per category. */
-const recipeSections = (): RecipeSection[] => {
-  const heritage = recipes.filter(recipe => recipe.heritage).sort(byTitle)
-  const rest = recipes.filter(recipe => !recipe.heritage)
-
-  const categories = [...new Set(rest.map(recipe => recipe.category))]
+/** One part per category, right after the family. */
+const recipeSections = (): RecipeSection[] =>
+  [...new Set(recipes.map(recipe => recipe.category))]
     .sort(byConfiguredOrder)
     .map<RecipeSection>(category => ({
       id: slugify(category),
       meta: categoryParts[category] ?? { title: category },
-      recipes: rest.filter(recipe => recipe.category === category).sort(byTitle),
+      recipes: recipes
+        .filter(recipe => recipe.category === category)
+        .sort(byTitle),
     }))
-
-  return heritage.length
-    ? [{ id: 'antes-de-nos', meta: heritagePart, recipes: heritage }, ...categories]
-    : categories
-}
 
 const buildPages = (): BookPage[] => {
   const family: Part = { ...familyPart, id: 'nossa-familia', number: 1 }
@@ -104,11 +98,14 @@ const buildPages = (): BookPage[] => {
 
     return [
       { kind: 'part', part },
-      ...section.recipes.map<BookPage>(recipe => ({
-        kind: 'recipe',
-        recipe,
-        part,
-      })),
+      /* A recipe that came with photographs gets a second sheet for them,
+         right after its own page. */
+      ...section.recipes.flatMap<BookPage>(recipe => [
+        { kind: 'recipe', recipe, part },
+        ...(recipe.album
+          ? [{ kind: 'recipe-album', recipe, part } as const]
+          : []),
+      ]),
     ]
   })
 
@@ -117,7 +114,7 @@ const buildPages = (): BookPage[] => {
     { kind: 'opening' },
     { kind: 'contents' },
     { kind: 'part', part: family },
-    { kind: 'history' },
+    { kind: 'ancestors' },
     ...photoPages,
     { kind: 'letter' },
     ...sections,
@@ -127,6 +124,7 @@ const buildPages = (): BookPage[] => {
 
 const identify = (page: BookPage, index: number) => {
   if (page.kind === 'recipe') return `recipe-${page.recipe.slug}`
+  if (page.kind === 'recipe-album') return `recipe-album-${page.recipe.slug}`
   if (page.kind === 'part') return `part-${page.part.id}`
 
   return `${page.kind}-${index}`
@@ -158,8 +156,8 @@ const entryOf = (page: PrintedPage): ContentsEntry | null => {
       folio: page.folio,
     }
 
-  if (page.kind === 'history')
-    return { title: 'Uma pequena história dos Barchi', folio: page.folio }
+  if (page.kind === 'ancestors')
+    return { title: 'Nossos antepassados', folio: page.folio }
 
   if (page.kind === 'photos' && !page.continued)
     return { title: 'Fotografias antigas', folio: page.folio }

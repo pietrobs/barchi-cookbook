@@ -1,6 +1,10 @@
-/* Rústico Artesanal — paper grain, old-style serif, earthy palette. */
+/*
+ * The book's look: paper grain, old-style serif, earthy palette.
+ * Tokens override the defaults in `base.css`; component rules sit under
+ * `:root` so they outrank the structural ones without `!important`.
+ */
 
-[data-theme='rustico-artesanal'] {
+:root {
   --color-page: #f4ece0;
   --color-ink: #3d2f22;
   --color-ink-muted: #8a7963;
@@ -51,31 +55,29 @@
  * The accent face here is a handwriting script: it sets much smaller than a
  * text face at the same point size, so every accent slot is scaled up.
  */
-[data-theme='rustico-artesanal'] .cover__epigraph,
-[data-theme='rustico-artesanal'] .cover__kicker,
-[data-theme='rustico-artesanal'] .cover__subtitle,
-[data-theme='rustico-artesanal'] .essay__lead,
-[data-theme='rustico-artesanal'] .opening__note,
-[data-theme='rustico-artesanal'] .part__epigraph,
-[data-theme='rustico-artesanal'] .part__subtitle,
-[data-theme='rustico-artesanal'] .recipe__subtitle {
+:root .cover__kicker,
+:root .cover__subtitle,
+:root .opening__note,
+:root .part__epigraph,
+:root .part__subtitle,
+:root .recipe__subtitle {
   font-size: 17pt;
   font-style: normal;
 }
 
-[data-theme='rustico-artesanal'] .closing__signature,
-[data-theme='rustico-artesanal'] .letter__signature {
+:root .closing__signature,
+:root .letter__signature {
   font-size: 20pt;
 }
 
-[data-theme='rustico-artesanal'] .photo__caption,
-[data-theme='rustico-artesanal'] .recipe__from,
-[data-theme='rustico-artesanal'] .story__text {
+:root .photo__caption,
+:root .recipe__from,
+:root .story__text {
   font-size: 14pt;
   line-height: 1.35;
 }
 
-[data-theme='rustico-artesanal'] .page::after {
+:root .page::after {
   position: absolute;
   inset: 8mm;
   border: 1px solid var(--color-rule);
@@ -83,11 +85,11 @@
   pointer-events: none;
 }
 
-[data-theme='rustico-artesanal'] .ingredients {
+:root .ingredients {
   border-style: dashed;
 }
 
-[data-theme='rustico-artesanal'] .steps__item::before {
+:root .steps__item::before {
   border-radius: 50%;
 }
 
@@ -95,34 +97,35 @@
  * Cover typography: the handwriting face loses too much on a dark board, so
  * the cover falls back to the display serif in italic.
  */
-[data-theme='rustico-artesanal'] .page--cover .cover__kicker,
-[data-theme='rustico-artesanal'] .page--cover .cover__subtitle,
-[data-theme='rustico-artesanal'] .page--cover .cover__epigraph {
+:root .page--cover .cover__kicker,
+:root .page--cover .cover__subtitle {
   font-family: var(--font-display);
   font-style: italic;
   letter-spacing: 0.01em;
 }
 
-[data-theme='rustico-artesanal'] .page--cover .cover__kicker {
+:root .page--cover .cover__kicker {
   font-size: 17pt;
 }
 
-[data-theme='rustico-artesanal'] .page--cover .cover__subtitle {
+:root .page--cover .cover__subtitle {
   font-size: 15pt;
 }
 
-[data-theme='rustico-artesanal'] .page--cover .cover__epigraph {
-  font-size: 13pt;
-}
-
 /* Light type on a dark board reads thin; a touch more weight holds it up. */
-[data-theme='rustico-artesanal'] .page--cover .cover__title {
+:root .page--cover .cover__title {
   font-weight: 700;
   letter-spacing: 0.005em;
 }
 
-[data-theme='rustico-artesanal'] .page--cover .cover__author,
-[data-theme='rustico-artesanal'] .page--cover .cover__year {
+:root .page--cover .cover__author,
+:root .page--cover .cover__year {
   font-family: var(--font-display);
   font-weight: 600;
+}
+
+:root .page--cover .cover__year {
+  font-size: 18pt;
+  font-variant-numeric: lining-nums;
+  letter-spacing: 0.24em;
 }
