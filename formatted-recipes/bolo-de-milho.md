@@ -3,9 +3,10 @@ slug: bolo-de-milho
 title: Bolo de milho
 subtitle: Doce ou salgado, tudo medido na lata
 category: Café da tarde
-from: Eliana
+from: Eliana Barchi
 difficulty: fácil
 tags: liquidificador, forma de buraco, doce ou salgado
+image: images/receitas/bolo-de-milho/prato.jpg
 ---
 
 ## Introdução

@@ -3,13 +3,14 @@
   "title": "Bolo de milho",
   "subtitle": "Doce ou salgado, tudo medido na lata",
   "category": "Café da tarde",
-  "from": "Eliana",
+  "from": "Eliana Barchi",
   "difficulty": "fácil",
   "tags": [
     "liquidificador",
     "forma de buraco",
     "doce ou salgado"
   ],
+  "image": "images/receitas/bolo-de-milho/prato.jpg",
   "intro": "Tudo vai para o liquidificador e tudo se mede na própria lata do milho. Uma receita só, dois bolos: com açúcar para o café da tarde, com sal quando a vontade é de salgado.",
   "ingredients": [
     {

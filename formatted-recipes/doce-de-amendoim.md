@@ -6,6 +6,7 @@ category: Doces
 from: Alice Paula Barchi
 source: Do caderno de receitas, escrito à mão
 tags: amendoim, leite condensado, panela grossa, liquidificador
+image: images/receitas/doce-de-amendoim/prato.jpg
 ---
 
 ## Introdução

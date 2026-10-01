@@ -1,0 +1,270 @@
+[
+  {
+    "id": "cmupt8bekruc",
+    "scope": "contents",
+    "kind": "correção",
+    "author": "Pietro",
+    "body": "Eliana Barchi (Lembre de alterar em todos os locais)",
+    "at": "2026-10-01T17:30:31.484Z",
+    "replies": [],
+    "resolved": {
+      "by": "revisar-livro",
+      "at": "2026-10-01T17:39:03.940Z",
+      "note": "Aplicado: from de bolo-de-milho agora é \"Eliana Barchi\" (único lugar onde o nome aparecia; histórias e demais textos não citam Eliana)."
+    }
+  },
+  {
+    "id": "cmupt8xdmgv3",
+    "scope": "family",
+    "path": "ancestors",
+    "quote": "Nossa famíliaNossos antepassadosAntes de qualquer receita, os rostos dos Barchi que vieram antes de nós.[nome][nome]",
+    "kind": "melhoria",
+    "author": "Pietro",
+    "body": "Cortar essas imagens",
+    "at": "2026-10-01T17:30:59.962Z",
+    "replies": [
+      {
+        "author": "revisar-livro",
+        "body": "Retratos cortados na moldura (sem a mesa de granito e a calça jeans que apareciam em volta). Os arquivos em public/images/familia já foram substituídos; falta só atualizar o comentário do código em family.ts. Se \"cortar\" era remover as fotos do livro, avise.",
+        "at": "2026-10-01T17:39:05.308Z"
+      }
+    ]
+  },
+  {
+    "id": "cmupt9sq5ug0",
+    "scope": "family",
+    "kind": "nota",
+    "author": "Pietro",
+    "body": "Remover as legendas da imagens, deixar tudo como [DESCRIÇÃO] em vez de ficar inventando \"Almoço de domingo...\"",
+    "at": "2026-10-01T17:31:40.589Z",
+    "replies": []
+  },
+  {
+    "id": "cmuptc2mgfok",
+    "scope": "recipe:polenta-com-frango",
+    "path": "image",
+    "quote": "foto",
+    "kind": "melhoria",
+    "author": "Pietro",
+    "body": "Coloque a seguinte imagem aqui: https://i.ytimg.com/vi/svFbvLkDl0Y/sddefault.jpg",
+    "at": "2026-10-01T17:33:26.728Z",
+    "replies": [],
+    "resolved": {
+      "by": "revisar-livro",
+      "at": "2026-10-01T17:39:04.201Z",
+      "note": "Aplicado: foto baixada para public/images/receitas/polenta-com-frango/prato.jpg (tarjas pretas do vídeo cortadas) e image no front matter."
+    }
+  },
+  {
+    "id": "cmuptcluq54p",
+    "scope": "recipe:bolo-de-milho",
+    "path": "image",
+    "quote": "foto",
+    "kind": "melhoria",
+    "author": "Pietro",
+    "body": "Coloque a seguinte imagem aqui: https://guiadacozinha.com.br/wp-content/uploads/2026/07/bolo-1784662702.jpg",
+    "at": "2026-10-01T17:33:51.650Z",
+    "replies": [],
+    "resolved": {
+      "by": "revisar-livro",
+      "at": "2026-10-01T17:39:04.473Z",
+      "note": "Aplicado: foto baixada para public/images/receitas/bolo-de-milho/prato.jpg e image no front matter."
+    }
+  },
+  {
+    "id": "cmuptddxeqyq",
+    "scope": "recipe:neguinho-de-alma-branca",
+    "path": "image",
+    "quote": "foto",
+    "kind": "nota",
+    "author": "Pietro",
+    "body": "Coloque a seguinte imagem aqui:\n\nhttps://www.receiteria.com.br/wp-content/uploads/doce-de-amendoim-caseiro-00.jpg",
+    "at": "2026-10-01T17:34:28.034Z",
+    "replies": [],
+    "resolved": {
+      "by": "Pietro",
+      "at": "2026-10-01T17:34:58.564Z"
+    }
+  },
+  {
+    "id": "cmuptdmt29x8",
+    "scope": "recipe:doce-de-amendoim",
+    "path": "image",
+    "quote": "foto",
+    "kind": "nota",
+    "author": "Pietro",
+    "body": "Coloque aqui: https://www.receiteria.com.br/wp-content/uploads/doce-de-amendoim-caseiro-00.jpg",
+    "at": "2026-10-01T17:34:39.542Z",
+    "replies": [],
+    "resolved": {
+      "by": "revisar-livro",
+      "at": "2026-10-01T17:39:04.768Z",
+      "note": "Aplicado: foto baixada para public/images/receitas/doce-de-amendoim/prato.jpg e image no front matter."
+    }
+  },
+  {
+    "id": "cmuptfgqa326",
+    "scope": "recipe:neguinho-de-alma-branca",
+    "path": "image",
+    "quote": "foto",
+    "kind": "nota",
+    "author": "Pietro",
+    "body": "Coloque essa imagem aqui:\nhttps://www.sabornamesa.com.br/media/k2/items/cache/a6e4d9622a775d7eed800918154a7577_XL.jpg",
+    "at": "2026-10-01T17:36:04.978Z",
+    "replies": [],
+    "resolved": {
+      "by": "revisar-livro",
+      "at": "2026-10-01T17:39:05.038Z",
+      "note": "Aplicado: foto (sabornamesa) baixada para public/images/receitas/neguinho-de-alma-branca/prato.jpg e image no front matter."
+    }
+  },
+  {
+    "id": "cmupyhsxnh58",
+    "scope": "book",
+    "path": "titleLines.0",
+    "quote": "O Livro de Receitas da",
+    "kind": "nota",
+    "author": "Pietro",
+    "body": "Aumente o espaçamento com o título um pouco mais.",
+    "at": "2026-10-01T19:57:52.187Z",
+    "replies": []
+  },
+  {
+    "id": "cmupyjvqxoju",
+    "scope": "family",
+    "path": "ancestors.title",
+    "quote": "Nossos antepassados",
+    "kind": "nota",
+    "author": "Pietro",
+    "body": "Não será apenas uma sessão de fotos de antepassados, serão fotos de familia, melhore o título e subtitulo",
+    "at": "2026-10-01T19:59:29.145Z",
+    "replies": []
+  },
+  {
+    "id": "cmupykixj8ee",
+    "scope": "family",
+    "path": "ancestors.photographs.0.caption",
+    "quote": "[nome]",
+    "kind": "nota",
+    "author": "Pietro",
+    "body": "Nome: Grisanto Barchi",
+    "at": "2026-10-01T19:59:59.191Z",
+    "replies": []
+  },
+  {
+    "id": "cmupykpl5uh6",
+    "scope": "family",
+    "path": "ancestors.photographs.1.caption",
+    "quote": "[nome]",
+    "kind": "nota",
+    "author": "Pietro",
+    "body": "Nome: Tereza Renzi Barchi",
+    "at": "2026-10-01T20:00:07.817Z",
+    "replies": []
+  },
+  {
+    "id": "cmupyuxre1tx",
+    "scope": "recipe:polenta-com-frango",
+    "path": "steps.6",
+    "quote": "Para servir, coloque num pirex metade da polenta e cubra com mussarela fatiada.",
+    "kind": "nota",
+    "author": "Pietro",
+    "body": "Para servir, coloque num pirex metade da polenta, cubra com o molho e mussarela fatiada...\n\nNos passos, ficaram faltando essa adição do molho com frango, acrescente.",
+    "at": "2026-10-01T20:08:04.970Z",
+    "replies": []
+  },
+  {
+    "id": "cmupyw7dfhmn",
+    "scope": "recipe:polenta-com-frango",
+    "path": "image",
+    "kind": "nota",
+    "author": "Pietro",
+    "body": "Tire essa imagem, vamos deixar sem.",
+    "at": "2026-10-01T20:09:04.083Z",
+    "replies": []
+  },
+  {
+    "id": "cmupyx18hm2n",
+    "scope": "recipe:polenta-com-frango",
+    "kind": "nota",
+    "author": "Pietro",
+    "body": "Vamos alterar o  \"Separador\" da receita para \"A História\" como se fossem aqueles ramos de oliveira, galhos... revezando coisas típicas da italia, tipo o da capa.",
+    "at": "2026-10-01T20:09:42.785Z",
+    "replies": []
+  },
+  {
+    "id": "cmupyz9acdmb",
+    "scope": "recipe:bolo-de-milho",
+    "path": "ingredients.0.items.5",
+    "quote": "1 colher de pó Royal",
+    "kind": "nota",
+    "author": "Pietro",
+    "body": "p'ó royal é marca, vamos mudar para \"fermento\"",
+    "at": "2026-10-01T20:11:26.532Z",
+    "replies": []
+  },
+  {
+    "id": "cmupz3y2n59x",
+    "scope": "recipe:doce-de-amendoim",
+    "path": "ingredients.0.items.1",
+    "quote": "2/meio [?] de leite",
+    "kind": "nota",
+    "author": "Pietro",
+    "body": "2 e meio de leite",
+    "at": "2026-10-01T20:15:05.279Z",
+    "replies": []
+  },
+  {
+    "id": "cmupz8fk4xoj",
+    "scope": "recipe:doce-de-amendoim",
+    "path": "steps.2",
+    "quote": "Quando estiver bem grosso, junte o amendoim moído no liquidificador e mexa bem.",
+    "kind": "dúvida",
+    "author": "Pietro",
+    "body": "alterar texto para ...junte o amendoim e mexa bem.",
+    "at": "2026-10-01T20:18:34.564Z",
+    "replies": []
+  },
+  {
+    "id": "cmupz9t66lau",
+    "scope": "recipe:doce-de-amendoim",
+    "path": "steps.3",
+    "quote": "Coloque numa assadeira untada.",
+    "kind": "nota",
+    "author": "Pietro",
+    "body": "acrescentar no texto: espere esfriar e corte do tamanho que quiser.",
+    "at": "2026-10-01T20:19:38.862Z",
+    "replies": []
+  },
+  {
+    "id": "cmupzdknmwzg",
+    "scope": "recipe:doce-de-amendoim",
+    "kind": "nota",
+    "author": "Pietro",
+    "body": "acrescente a historia. essa receita tem historia, sabor, carinho e saudades de quem cozinhava sorrindo.",
+    "at": "2026-10-01T20:22:34.450Z",
+    "replies": []
+  },
+  {
+    "id": "cmupze56grzi",
+    "scope": "recipe:neguinho-de-alma-branca",
+    "path": "from",
+    "quote": "De Ana Claudia",
+    "kind": "nota",
+    "author": "Pietro",
+    "body": "De Ana Claudia Barchi",
+    "at": "2026-10-01T20:23:01.048Z",
+    "replies": []
+  },
+  {
+    "scope": "recipe:bolo-de-milho",
+    "path": "tags",
+    "quote": "liquidificadorforma de buracodoce ou salgado",
+    "kind": "nota",
+    "author": "Pietro",
+    "body": "Retirar todas as tags de todas as receitas",
+    "id": "cmupzjcto504",
+    "at": "2026-10-01T20:27:04.236Z",
+    "replies": []
+  }
+]

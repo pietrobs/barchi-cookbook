@@ -7,6 +7,7 @@ from: Inês Barchi
 source: Receita de origem italiana, dos avós Renzi
 yield: 3 porções
 tags: fubá, panela, origem italiana
+image: images/receitas/polenta-com-frango/prato.jpg
 ---
 
 ## Introdução
