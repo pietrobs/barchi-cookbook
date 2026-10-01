@@ -128,7 +128,7 @@ não resolva por conta própria.
   (revisão que "normaliza" o jeito de falar da pessoa é defeito, não melhoria);
 - dicas sem repetir o que já está nos passos;
 - `category` exatamente igual a uma de `categoryOrder` em `src/data/parts.ts`;
-- `tags` 2 a 4, minúsculas, concretas.
+- sem `tags` (a família decidiu tirar).
 
 ### Língua
 
@@ -152,8 +152,8 @@ editadas: o `## Texto original` fica como veio.
   receita.
 - **Tom**: subtítulos e introduções que soam repetidos entre si (mesma estrutura,
   mesmas palavras).
-- **Fotos**: receitas sem `image` imprimem moldura vazia (espaço para colar a
-  foto). Liste como informação, não como erro.
+- **Fotos**: a família decidiu deixar as receitas sem foto do prato (sem
+  `image`, a folha não reserva espaço). Receita com `image` é achado.
 
 ## 5. Textos editoriais
 

@@ -30,7 +30,6 @@ export const recipeSchema = z.object({
     .min(1),
   steps: z.array(z.string().min(1)).min(1),
   tips: z.array(z.string().min(1)).optional(),
-  tags: z.array(z.string().min(1)).optional(),
   /** Path relative to `public/`, e.g. `images/bolo-de-fuba.jpg`. */
   image: z.string().optional(),
   imageCredit: z.string().optional(),

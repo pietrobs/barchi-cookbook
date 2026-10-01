@@ -16,19 +16,20 @@ export type Photograph = {
 }
 
 /**
- * Portraits of the Barchi who came before, opening Part 1 ahead of any text.
- * Pictures kept whole, as they were photographed in their frames.
+ * Family portraits, from the Barchi who came before to the ones at the table
+ * today, opening Part 1 ahead of any text. Files are cropped to the picture
+ * itself, without the table or whatever else showed around the frame.
  */
 export const ancestors: {
   title: string
   note: string
   photographs: Photograph[]
 } = {
-  title: 'Nossos antepassados',
-  note: 'Antes de qualquer receita, os rostos dos Barchi que vieram antes de nós.',
+  title: 'Retratos de família',
+  note: 'Antes de qualquer receita, os rostos dos Barchi: os que vieram antes de nós e os que hoje se sentam à mesa.',
   photographs: [
-    { src: 'images/familia/retrato-1.jpeg', caption: '[nome]' },
-    { src: 'images/familia/retrato-2.jpeg', caption: '[nome]' },
+    { src: 'images/familia/retrato-1.jpeg', caption: 'Grisanto Barchi' },
+    { src: 'images/familia/retrato-2.jpeg', caption: 'Tereza Renzi Barchi' },
   ],
 }
 
@@ -53,15 +54,6 @@ export const albumNote =
  * Old photographs, printed as an album spread. An entry without `src` prints
  * an empty frame with its caption, a real slot to be filled later.
  */
-export const photographs: Photograph[] = [
-  {
-    caption: 'Almoço de domingo na casa de [nome]',
-    when: '[década]',
-    where: '[cidade]',
-  },
-  { caption: '[nome] na cozinha, preparando o de sempre', when: '[ano]' },
-  { caption: 'A mesa grande, cheia como sempre ficava', when: '[ano]' },
-  { caption: 'Festa de [ocasião], todo mundo reunido', when: '[ano]' },
-  { caption: 'Café da tarde no quintal', when: '[década]' },
-  { caption: 'O caderno de receitas de [nome]', when: 'sem data' },
-]
+export const photographs: Photograph[] = Array.from({ length: 6 }, () => ({
+  caption: '[DESCRIÇÃO]',
+}))

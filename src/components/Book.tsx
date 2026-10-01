@@ -12,6 +12,9 @@ import RecipePage from '~/components/RecipePage'
 import TableOfContents from '~/components/TableOfContents'
 import pages, { type PrintedPage } from '~/lib/layout'
 
+/** Recipe sheets in print order, so each one knows its place in the book. */
+const recipePages = pages.filter(page => page.kind === 'recipe')
+
 /** Renders one laid-out page. Order and folios come from `~/lib/layout`. */
 const render = (page: PrintedPage) => {
   switch (page.kind) {
@@ -63,7 +66,12 @@ const render = (page: PrintedPage) => {
       return <LetterPage folio={page.folio} />
     case 'recipe':
       return (
-        <RecipePage folio={page.folio} part={page.part} recipe={page.recipe} />
+        <RecipePage
+          folio={page.folio}
+          order={recipePages.indexOf(page)}
+          part={page.part}
+          recipe={page.recipe}
+        />
       )
     case 'recipe-album':
       return (

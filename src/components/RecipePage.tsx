@@ -1,5 +1,6 @@
 import book from '~/data/book'
 import Page from '~/components/Page'
+import Sprig, { sprigVariants } from '~/components/Sprig'
 import { anchor } from '~/lib/comment'
 import type { Part } from '~/lib/layout'
 import type { Recipe } from '~/lib/recipe'
@@ -8,6 +9,8 @@ type RecipePageProps = {
   recipe: Recipe
   part: Part
   folio: number
+  /** Position among the recipe sheets, from 0. */
+  order: number
 }
 
 type MetaEntry = { term: string; value: string; field: string }
@@ -21,7 +24,7 @@ const metaEntries = (recipe: Recipe): MetaEntry[] =>
   ].filter((entry): entry is MetaEntry => Boolean(entry.value))
 
 /** One recipe on one A4 sheet. */
-const RecipePage = ({ recipe, part, folio }: RecipePageProps) => {
+const RecipePage = ({ recipe, part, folio, order }: RecipePageProps) => {
   const meta = metaEntries(recipe)
   const scope = `recipe:${recipe.slug}`
 
@@ -111,27 +114,22 @@ const RecipePage = ({ recipe, part, folio }: RecipePageProps) => {
               ))}
             </div>
 
-            <figure className="recipe__photo" {...anchor(scope, 'image')}>
-              {recipe.image ? (
+            {/* No photograph, no frame: the sheet goes without an empty slot. */}
+            {recipe.image ? (
+              <figure className="recipe__photo" {...anchor(scope, 'image')}>
                 <img
                   alt={recipe.title}
                   className="recipe__image"
                   src={`/${recipe.image}`}
                 />
-              ) : (
-                /* Every recipe keeps its frame, photographed or not: on paper
-                   it is the space to glue the picture in later. */
-                <div className="recipe__slot">
-                  <span>foto</span>
-                </div>
-              )}
 
-              {recipe.imageCredit ? (
-                <figcaption className="recipe__credit">
-                  {recipe.imageCredit}
-                </figcaption>
-              ) : null}
-            </figure>
+                {recipe.imageCredit ? (
+                  <figcaption className="recipe__credit">
+                    {recipe.imageCredit}
+                  </figcaption>
+                ) : null}
+              </figure>
+            ) : null}
           </div>
 
           <div>
@@ -167,21 +165,17 @@ const RecipePage = ({ recipe, part, folio }: RecipePageProps) => {
 
         {recipe.story ? (
           <aside className="story">
+            {/* Each sheet takes the next plant, so the ornament changes from
+                one recipe to the other. */}
+            <Sprig
+              className="story__ornament"
+              variant={sprigVariants[order % sprigVariants.length]}
+            />
             <p className="eyebrow story__title">A história</p>
             <p className="story__text" {...anchor(scope, 'story')}>
               {recipe.story}
             </p>
           </aside>
-        ) : null}
-
-        {recipe.tags?.length ? (
-          <ul className="tags" {...anchor(scope, 'tags')}>
-            {recipe.tags.map(tag => (
-              <li className="tags__item" key={tag}>
-                {tag}
-              </li>
-            ))}
-          </ul>
         ) : null}
       </article>
     </Page>

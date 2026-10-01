@@ -90,7 +90,6 @@ yield: <rendimento>             # só se o texto disser
 prepTime: <tempo de preparo>    # só se o texto disser
 cookTime: <tempo de forno/fogo> # só se o texto disser
 difficulty: fácil               # fácil | média | difícil, só se o texto sustentar
-tags: tag um, tag dois, tag três
 ---
 
 ## Introdução
@@ -127,8 +126,8 @@ tags: tag um, tag dois, tag três
 ```
 
 Campo vazio sai do front matter (não deixe `yield:` sem valor). Seção sem conteúdo
-sai do arquivo. Front matter é `chave: valor` numa linha só; `tags` separadas por
-vírgula.
+sai do arquivo. Front matter é `chave: valor` numa linha só. Receita não leva `tags`:
+a família decidiu tirar (comentário cmupzjcto504).
 
 ### Campo a campo
 
@@ -148,10 +147,6 @@ do sítio dos avós Renzi ao pirex de hoje".
 **`yield` / `prepTime` / `cookTime` / `difficulty`**: só com base no que a pessoa
 disse. "Para 3 pessoas" vira `yield: 3 porções`; "rápido, fácil" sustenta
 `difficulty: fácil`. Sem menção, o campo não existe. Nunca estime.
-
-**`tags`**: 2 a 4, minúsculas, concretas: utensílio (liquidificador, forma de
-buraco), técnica (sem forno, uma panela), ingrediente-chave (fubá, leite
-condensado), origem (origem italiana).
 
 **Introdução**: a **voz do livro** (impessoal ou terceira pessoa), 1 a 3 frases,
 por volta de 25 a 50 palavras. Diz o que o prato é e o que tem de particular. Não
@@ -195,9 +190,9 @@ lugares ficam todos. Se não veio memória nenhuma, a seção sai (não escreva 
 
 **Fotografias** (pasta): o parágrafo vira a nota da folha; cada foto em
 `- arquivo.jpeg - Legenda`. Legenda diz quem, onde, quando, só com o que a família
-contou; o que falta, pergunte. Foto do **prato pronto** não vai no álbum: copie
-para `public/images/receitas/<slug>/prato.jpeg` e use `image:
-images/receitas/<slug>/prato.jpeg` (e `imageCredit:` se souber quem fotografou).
+contou; o que falta, pergunte. Foto do **prato pronto** não entra: a família
+decidiu manter todas as receitas sem foto, e sem foto a folha não reserva
+espaço vazio. Não use `image` nem `imageCredit`.
 
 **Complementos da família**: o que a família respondeu nos comentários e mudou a
 receita (a medida que faltava, o nome de quem está na foto). Não é impresso; é a

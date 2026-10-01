@@ -5,12 +5,6 @@
   "category": "Café da tarde",
   "from": "Eliana Barchi",
   "difficulty": "fácil",
-  "tags": [
-    "liquidificador",
-    "forma de buraco",
-    "doce ou salgado"
-  ],
-  "image": "images/receitas/bolo-de-milho/prato.jpg",
   "intro": "Tudo vai para o liquidificador e tudo se mede na própria lata do milho. Uma receita só, dois bolos: com açúcar para o café da tarde, com sal quando a vontade é de salgado.",
   "ingredients": [
     {
@@ -20,7 +14,7 @@
         "1/2 lata de óleo",
         "1 lata de açúcar, para a versão doce, ou 1 colher de sal, para a salgada",
         "3 ovos inteiros",
-        "1 colher de pó Royal",
+        "1 colher de fermento em pó",
         "1 lata de milharina"
       ]
     }

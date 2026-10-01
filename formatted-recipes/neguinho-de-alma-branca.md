@@ -3,9 +3,7 @@ slug: neguinho-de-alma-branca
 title: Neguinho de alma branca
 subtitle: A palha italiana das tardes na casa da tia Alice
 category: Doces
-from: Ana Claudia
-tags: uma panela, sem forno, leite condensado
-image: images/receitas/neguinho-de-alma-branca/prato.jpg
+from: Ana Claudia Barchi
 ---
 
 ## Introdução

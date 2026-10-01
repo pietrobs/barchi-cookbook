@@ -1,9 +1,9 @@
 Vinagrete Perfeito
 
-4 Tomates firmes
-1 Cebola Roxa
+3 Tomates firmes
+1 Cebola roxa
 1/2 Pimentao amarelo 
-Cebolinha e Salsinha, a gosto
+Um pouco de cebolinha e salsinha para deixar verdinho
 Tempere com Azeite, Vinagre ou limáo e Sal a gosto
 
 História:

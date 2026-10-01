@@ -28,7 +28,12 @@
         "body": "Retratos cortados na moldura (sem a mesa de granito e a calça jeans que apareciam em volta). Os arquivos em public/images/familia já foram substituídos; falta só atualizar o comentário do código em family.ts. Se \"cortar\" era remover as fotos do livro, avise.",
         "at": "2026-10-01T17:39:05.308Z"
       }
-    ]
+    ],
+    "resolved": {
+      "by": "revisar-livro",
+      "at": "2026-10-01T20:47:25.896Z",
+      "note": "Aplicado: retratos já cortados na moldura; comentário de family.ts atualizado (arquivos recortados, sem a mesa em volta)."
+    }
   },
   {
     "id": "cmupt9sq5ug0",
@@ -37,7 +42,12 @@
     "author": "Pietro",
     "body": "Remover as legendas da imagens, deixar tudo como [DESCRIÇÃO] em vez de ficar inventando \"Almoço de domingo...\"",
     "at": "2026-10-01T17:31:40.589Z",
-    "replies": []
+    "replies": [],
+    "resolved": {
+      "by": "revisar-livro",
+      "at": "2026-10-01T20:47:26.172Z",
+      "note": "Aplicado: as 6 legendas do álbum (photographs em family.ts) agora são só [DESCRIÇÃO], sem data, cidade nem texto inventado."
+    }
   },
   {
     "id": "cmuptc2mgfok",
@@ -127,7 +137,12 @@
     "author": "Pietro",
     "body": "Aumente o espaçamento com o título um pouco mais.",
     "at": "2026-10-01T19:57:52.187Z",
-    "replies": []
+    "replies": [],
+    "resolved": {
+      "by": "revisar-livro",
+      "at": "2026-10-01T20:47:26.450Z",
+      "note": "Aplicado: espaço entre \"O Livro de Receitas da\" e o título passou de 2 mm para 5 mm (.cover__kicker)."
+    }
   },
   {
     "id": "cmupyjvqxoju",
@@ -138,7 +153,12 @@
     "author": "Pietro",
     "body": "Não será apenas uma sessão de fotos de antepassados, serão fotos de familia, melhore o título e subtitulo",
     "at": "2026-10-01T19:59:29.145Z",
-    "replies": []
+    "replies": [],
+    "resolved": {
+      "by": "revisar-livro",
+      "at": "2026-10-01T20:47:26.715Z",
+      "note": "Aplicado: título \"Retratos de família\"; nota \"Antes de qualquer receita, os rostos dos Barchi: os que vieram antes de nós e os que hoje se sentam à mesa.\""
+    }
   },
   {
     "id": "cmupykixj8ee",
@@ -149,7 +169,12 @@
     "author": "Pietro",
     "body": "Nome: Grisanto Barchi",
     "at": "2026-10-01T19:59:59.191Z",
-    "replies": []
+    "replies": [],
+    "resolved": {
+      "by": "revisar-livro",
+      "at": "2026-10-01T20:47:26.986Z",
+      "note": "Aplicado: legenda do retrato 1 = Grisanto Barchi."
+    }
   },
   {
     "id": "cmupykpl5uh6",
@@ -160,7 +185,12 @@
     "author": "Pietro",
     "body": "Nome: Tereza Renzi Barchi",
     "at": "2026-10-01T20:00:07.817Z",
-    "replies": []
+    "replies": [],
+    "resolved": {
+      "by": "revisar-livro",
+      "at": "2026-10-01T20:47:27.255Z",
+      "note": "Aplicado: legenda do retrato 2 = Tereza Renzi Barchi."
+    }
   },
   {
     "id": "cmupyuxre1tx",
@@ -171,7 +201,12 @@
     "author": "Pietro",
     "body": "Para servir, coloque num pirex metade da polenta, cubra com o molho e mussarela fatiada...\n\nNos passos, ficaram faltando essa adição do molho com frango, acrescente.",
     "at": "2026-10-01T20:08:04.970Z",
-    "replies": []
+    "replies": [],
+    "resolved": {
+      "by": "revisar-livro",
+      "at": "2026-10-01T20:47:27.535Z",
+      "note": "Aplicado: passo 7 = \"Para servir, coloque num pirex metade da polenta e cubra com o molho e com mussarela fatiada.\" Registrado em Complementos da família."
+    }
   },
   {
     "id": "cmupyw7dfhmn",
@@ -181,7 +216,12 @@
     "author": "Pietro",
     "body": "Tire essa imagem, vamos deixar sem.",
     "at": "2026-10-01T20:09:04.083Z",
-    "replies": []
+    "replies": [],
+    "resolved": {
+      "by": "revisar-livro",
+      "at": "2026-10-01T20:47:27.811Z",
+      "note": "Aplicado: image removida do front matter e prato.jpg apagado; a folha volta a imprimir a moldura vazia."
+    }
   },
   {
     "id": "cmupyx18hm2n",
@@ -190,7 +230,12 @@
     "author": "Pietro",
     "body": "Vamos alterar o  \"Separador\" da receita para \"A História\" como se fossem aqueles ramos de oliveira, galhos... revezando coisas típicas da italia, tipo o da capa.",
     "at": "2026-10-01T20:09:42.785Z",
-    "replies": []
+    "replies": [],
+    "resolved": {
+      "by": "revisar-livro",
+      "at": "2026-10-01T20:47:28.084Z",
+      "note": "Aplicado: o filete acima de \"A história\" virou ramo botânico mirrorado, como o da capa, alternando por receita: oliveira, trigo, louro, limão e alecrim (Sprig variant)."
+    }
   },
   {
     "id": "cmupyz9acdmb",
@@ -201,7 +246,12 @@
     "author": "Pietro",
     "body": "p'ó royal é marca, vamos mudar para \"fermento\"",
     "at": "2026-10-01T20:11:26.532Z",
-    "replies": []
+    "replies": [],
+    "resolved": {
+      "by": "revisar-livro",
+      "at": "2026-10-01T20:47:28.353Z",
+      "note": "Aplicado: \"1 colher de fermento em pó\" (Royal é fermento em pó; \"em pó\" evita confundir com fermento biológico). Registrado em Complementos."
+    }
   },
   {
     "id": "cmupz3y2n59x",
@@ -212,7 +262,12 @@
     "author": "Pietro",
     "body": "2 e meio de leite",
     "at": "2026-10-01T20:15:05.279Z",
-    "replies": []
+    "replies": [],
+    "resolved": {
+      "by": "revisar-livro",
+      "at": "2026-10-01T20:47:28.625Z",
+      "note": "Aplicado: \"2 e meio de leite\", sem o [?]. Registrado em Complementos. A unidade continua faltando: lacuna aberta à parte."
+    }
   },
   {
     "id": "cmupz8fk4xoj",
@@ -223,7 +278,12 @@
     "author": "Pietro",
     "body": "alterar texto para ...junte o amendoim e mexa bem.",
     "at": "2026-10-01T20:18:34.564Z",
-    "replies": []
+    "replies": [],
+    "resolved": {
+      "by": "revisar-livro",
+      "at": "2026-10-01T20:47:28.894Z",
+      "note": "Aplicado: passo 3 = \"Quando estiver bem grosso, junte o amendoim e mexa bem.\" Intro também deixou de citar o liquidificador."
+    }
   },
   {
     "id": "cmupz9t66lau",
@@ -234,7 +294,12 @@
     "author": "Pietro",
     "body": "acrescentar no texto: espere esfriar e corte do tamanho que quiser.",
     "at": "2026-10-01T20:19:38.862Z",
-    "replies": []
+    "replies": [],
+    "resolved": {
+      "by": "revisar-livro",
+      "at": "2026-10-01T20:47:29.168Z",
+      "note": "Aplicado: passo 4 = \"Coloque numa assadeira untada, espere esfriar e corte do tamanho que quiser.\""
+    }
   },
   {
     "id": "cmupzdknmwzg",
@@ -243,7 +308,12 @@
     "author": "Pietro",
     "body": "acrescente a historia. essa receita tem historia, sabor, carinho e saudades de quem cozinhava sorrindo.",
     "at": "2026-10-01T20:22:34.450Z",
-    "replies": []
+    "replies": [],
+    "resolved": {
+      "by": "revisar-livro",
+      "at": "2026-10-01T20:47:29.436Z",
+      "note": "Aplicado: seção A história com o texto do comentário, sem acréscimo: \"Esta receita tem história, sabor, carinho e saudades de quem cozinhava sorrindo.\""
+    }
   },
   {
     "id": "cmupze56grzi",
@@ -254,17 +324,38 @@
     "author": "Pietro",
     "body": "De Ana Claudia Barchi",
     "at": "2026-10-01T20:23:01.048Z",
-    "replies": []
+    "replies": [],
+    "resolved": {
+      "by": "revisar-livro",
+      "at": "2026-10-01T20:47:29.709Z",
+      "note": "Aplicado: from = Ana Claudia Barchi."
+    }
   },
   {
+    "id": "cmupzjcto504",
     "scope": "recipe:bolo-de-milho",
     "path": "tags",
     "quote": "liquidificadorforma de buracodoce ou salgado",
     "kind": "nota",
     "author": "Pietro",
     "body": "Retirar todas as tags de todas as receitas",
-    "id": "cmupzjcto504",
     "at": "2026-10-01T20:27:04.236Z",
+    "replies": [],
+    "resolved": {
+      "by": "revisar-livro",
+      "at": "2026-10-01T20:47:29.984Z",
+      "note": "Aplicado: tags removidas das 4 receitas, do schema, do parser, da página e das skills (adicionar-receita e revisar-livro não pedem mais tags)."
+    }
+  },
+  {
+    "scope": "recipe:doce-de-amendoim",
+    "path": "ingredients.0.items.1",
+    "quote": "2 e meio de leite",
+    "kind": "lacuna",
+    "author": "revisar-livro",
+    "body": "\"2 e meio de leite\" ainda sem unidade. São 2 copos e meio (como os 6 copos de açúcar), 2 latas e meia (medida da lata de leite condensado) ou outra medida?",
+    "id": "cmuq09mu8fmn",
+    "at": "2026-10-01T20:47:30.272Z",
     "replies": []
   }
 ]

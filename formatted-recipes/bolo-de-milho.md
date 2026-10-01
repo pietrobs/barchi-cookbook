@@ -5,8 +5,6 @@ subtitle: Doce ou salgado, tudo medido na lata
 category: Café da tarde
 from: Eliana Barchi
 difficulty: fácil
-tags: liquidificador, forma de buraco, doce ou salgado
-image: images/receitas/bolo-de-milho/prato.jpg
 ---
 
 ## Introdução
@@ -20,7 +18,7 @@ Tudo vai para o liquidificador e tudo se mede na própria lata do milho. Uma rec
 - 1/2 lata de óleo
 - 1 lata de açúcar, para a versão doce, ou 1 colher de sal, para a salgada
 - 3 ovos inteiros
-- 1 colher de pó Royal
+- 1 colher de fermento em pó
 - 1 lata de milharina
 
 ## Modo de preparo
@@ -36,6 +34,10 @@ Tudo vai para o liquidificador e tudo se mede na própria lata do milho. Uma rec
 ## A história
 
 Gosto de fazer esse bolo por ser rápido, fácil e muito gostoso, e porque pode ser feito na versão doce e na salgada.
+
+## Complementos da família
+
+- 01/10/2026 · Pietro (comentário cmupyz9acdmb): “pó Royal” é a marca; no livro fica “fermento em pó”.
 
 ## Texto original
 

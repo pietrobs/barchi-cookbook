@@ -27,7 +27,7 @@ de campo dos dados. Índices começam em 0 (`steps.0` é o passo 1).
 
 | Escopo | Dados | Caminhos comuns |
 | --- | --- | --- |
-| `recipe:<slug>` | `src/data/recipes/<slug>.json` | `title`, `subtitle`, `from`, `source`, `intro`, `yield`, `prepTime`, `cookTime`, `difficulty`, `ingredients.<g>.group`, `ingredients.<g>.items.<i>`, `steps.<i>`, `tips.<i>`, `story`, `tags`, `image`, `album.note`, `album.photographs.<i>.caption` |
+| `recipe:<slug>` | `src/data/recipes/<slug>.json` | `title`, `subtitle`, `from`, `source`, `intro`, `yield`, `prepTime`, `cookTime`, `difficulty`, `ingredients.<g>.group`, `ingredients.<g>.items.<i>`, `steps.<i>`, `tips.<i>`, `story`, `image`, `album.note`, `album.photographs.<i>.caption` |
 | `book` | `src/data/book.ts` | `titleLines.0`, `titleLines.1`, `subtitle`, `concept`, `epigraph`, `signature`, `closing.text`, `closing.signature` |
 | `family` | `src/data/family.ts` | `ancestors.title`, `ancestors.note`, `ancestors.photographs.<i>.caption`, `albumNote`, `photographs.<i>.caption`, `letter.title`, `letter.paragraphs.<i>`, `letter.signature` |
 | `part:<id>` | `src/data/parts.ts` (id = categoria sem acento, com hífen; `nossa-familia` é a Parte 1) | `title`, `subtitle`, `epigraph` |

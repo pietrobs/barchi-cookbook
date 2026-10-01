@@ -75,11 +75,7 @@ const frontMatter = (block: string) =>
       .split('\n')
       .map(line => line.match(/^(\w+):\s*(.*)$/))
       .filter((match): match is RegExpMatchArray => Boolean(match?.[2]))
-      .map(([, key, value]) => {
-        if (key === 'tags') return [key, value!.split(',').map(tag => tag.trim())]
-
-        return [key, value!.trim()]
-      }),
+      .map(([, key, value]) => [key, value!.trim()]),
   )
 
 const parse = (markdown: string, file: string) => {

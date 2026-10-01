@@ -6,8 +6,6 @@ category: Pratos principais
 from: Inês Barchi
 source: Receita de origem italiana, dos avós Renzi
 yield: 3 porções
-tags: fubá, panela, origem italiana
-image: images/receitas/polenta-com-frango/prato.jpg
 ---
 
 ## Introdução
@@ -41,12 +39,16 @@ Polenta de panela, montada em camadas com mussarela no pirex, e frango ao molho 
 4. Prove: estando cozida, desligue e deixe a panela tampada.
 5. Deixe pronto o frango picado, refogado e temperado a gosto.
 6. Faça um molho de tomate, tempere a gosto, junte ao frango e deixe ferver um pouco.
-7. Para servir, coloque num pirex metade da polenta e cubra com mussarela fatiada.
+7. Para servir, coloque num pirex metade da polenta e cubra com o molho e com mussarela fatiada.
 8. Despeje o restante da polenta e cubra com mais mussarela. Hunnn, que delícia: o queijo derrete… mamma mia!
 
 ## A história
 
 Esta polenta me leva de volta ao sítio dos meus avós Renzi. Lá tinha um monjolo de socar milho, e do fubá que saía dele vinha a polenta que ia para a mesa com muita frequência. Que delícia era, no fim, raspar o fundo da panela de ferro e comer aquela crosta! Hoje faço de vez em quando, com uma aperfeiçoada minha. Mas não tem como esquecer do nono, da nona e da minha mãe, que fazia uma baita caçarola. Pensa: não sobrava nada.
+
+## Complementos da família
+
+- 01/10/2026 · Pietro (comentário cmupyuxre1tx): na montagem, a primeira camada de polenta é coberta com o molho de frango e depois com a mussarela.
 
 ## Texto original
 
