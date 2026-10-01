@@ -59,9 +59,13 @@ src/
   components/           Page (folha A4) + uma por tipo de página
   styles/base.css       estrutura: geometria da página, impressão, esqueleto
   styles/theme.css      a cara do livro: paleta, fontes, moldura, capa
+  lib/comment.ts        schema e âncoras dos comentários
   ui/                   controles de tela, nunca impressos
+  ui/comments/          comentários na página (só no pnpm dev)
 scripts/pdf.ts          exporta o livro em PDF
 scripts/recipes.ts      gera os JSON a partir de formatted-recipes/*.md
+scripts/comments/       CLI e API do dev server dos comentários
+comments.json           os comentários do livro
 recipes/                receitas como chegaram da família, sem edição
 formatted-recipes/      receitas editadas e padronizadas, uma por arquivo
 ```
@@ -110,6 +114,35 @@ Campos que dão alma à página:
 
 Toda receita imprime uma moldura de foto, com `image` ou sem: sem arquivo, sai
 o retângulo tracejado: o espaço para colar a foto no livro impresso.
+
+## Comentários
+
+Com `pnpm dev`, o botão "Comentar" (canto superior direito) liga a escolha de um
+ponto: passe o mouse, clique no passo, no ingrediente, na história ou na legenda e
+escreva. Texto selecionado dentro do ponto vira o trecho citado. Cada comentário
+tem um tipo (`dúvida`, `lacuna`, `correção`, `melhoria`, `nota`), recebe respostas
+e pode ser resolvido: resolvido, sai da página e só aparece na lista com "mostrar
+resolvidos". Quando o texto apontado muda, o comentário avisa.
+
+Tudo fica em `comments.json`. O comentário não aponta para o HTML, e sim para o
+dado de onde o texto veio (`recipe:bolo-de-milho` + `steps.1`, `family` +
+`letter.paragraphs.0`), então sobrevive a mudança de layout e se lê sem abrir a
+página. Comentários não existem no build: nunca vão para o PDF.
+
+As skills do projeto (`/adicionar-receita`, `/revisar-livro`) comentam sozinhas
+o que não sabem ou acham que dá para melhorar, e leem as respostas para continuar.
+Pelo terminal:
+
+```bash
+pnpm comments list [--scope recipe:<slug>] [--all] [--json]
+pnpm comments add --scope <escopo> [--path <caminho>] --kind <tipo> --body "..." [--author <quem>]
+pnpm comments reply <id> --body "..."
+pnpm comments resolve <id> [--note "..."]
+pnpm comments reopen <id>
+```
+
+Escopos, caminhos e as regras que as skills seguem estão em
+`.claude/skills/revisar-livro/references/comentarios.md`.
 
 ## Preenchendo a Parte 1
 

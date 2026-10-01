@@ -1,5 +1,6 @@
 import { useRef, type ReactNode } from 'react'
 
+import { anchor } from '~/lib/comment'
 import useAutoFit from '~/lib/use-auto-fit'
 
 type PageProps = {
@@ -10,6 +11,8 @@ type PageProps = {
   folio?: number
   /** Running head, usually the book or chapter title. */
   runningHead?: string
+  /** Comment scope of the whole sheet (see `~/lib/comment`). */
+  scope?: string
 }
 
 /**
@@ -17,14 +20,17 @@ type PageProps = {
  * page geometry — and the auto-fit that keeps content inside it — lives in
  * exactly one place.
  */
-const Page = ({ children, cover, folio, runningHead }: PageProps) => {
+const Page = ({ children, cover, folio, runningHead, scope }: PageProps) => {
   const frame = useRef<HTMLDivElement>(null)
   const content = useRef<HTMLDivElement>(null)
 
   useAutoFit(frame, content)
 
   return (
-    <section className={cover ? 'page page--cover' : 'page'}>
+    <section
+      className={cover ? 'page page--cover' : 'page'}
+      {...(scope ? anchor(scope) : {})}
+    >
       <div className="page__frame" ref={frame}>
         <div className="page__content" ref={content}>
           {children}

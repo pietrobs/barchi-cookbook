@@ -16,7 +16,7 @@ export type PartMeta = {
 /** Part 1: who we are, before any recipe. */
 export const familyPart: PartMeta = {
   title: 'Nossa família',
-  subtitle: 'De onde vêm as mãos que fizeram tudo isto.',
+  subtitle: 'Quem ensinou a gente a cozinhar.',
   epigraph:
     'Antes das receitas, as pessoas. Sem elas, isto aqui seria só uma lista de ingredientes.',
 }

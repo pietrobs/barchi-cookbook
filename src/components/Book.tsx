@@ -1,7 +1,7 @@
 import { Fragment } from 'react'
 
 import book from '~/data/book'
-import { albumNote, ancestors } from '~/data/family'
+import { albumNote, ancestors, photographs } from '~/data/family'
 import ClosingPage from '~/components/ClosingPage'
 import Cover from '~/components/Cover'
 import LetterPage from '~/components/LetterPage'
@@ -26,6 +26,13 @@ const render = (page: PrintedPage) => {
     case 'ancestors':
       return (
         <PhotoPage
+          anchors={{
+            scope: 'family',
+            root: 'ancestors',
+            title: 'ancestors.title',
+            note: 'ancestors.note',
+            photo: index => `ancestors.photographs.${index}`,
+          }}
           eyebrow="Nossa família"
           folio={page.folio}
           note={ancestors.note}
@@ -38,6 +45,13 @@ const render = (page: PrintedPage) => {
     case 'photos':
       return (
         <PhotoPage
+          anchors={{
+            scope: 'family',
+            root: 'photographs',
+            note: 'albumNote',
+            photo: index =>
+              `photographs.${photographs.indexOf(page.photographs[index]!)}`,
+          }}
           eyebrow="Fotografias antigas"
           folio={page.folio}
           note={page.continued ? undefined : albumNote}
@@ -54,6 +68,12 @@ const render = (page: PrintedPage) => {
     case 'recipe-album':
       return (
         <PhotoPage
+          anchors={{
+            scope: `recipe:${page.recipe.slug}`,
+            root: 'album',
+            note: 'album.note',
+            photo: index => `album.photographs.${index}`,
+          }}
           eyebrow={`${page.recipe.title} · Fotografias`}
           folio={page.folio}
           note={page.recipe.album?.note}

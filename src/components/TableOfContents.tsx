@@ -8,7 +8,7 @@ type TableOfContentsProps = {
 
 /** One line per part, one line per page worth pointing at. */
 const TableOfContents = ({ folio }: TableOfContentsProps) => (
-  <Page folio={folio} runningHead={book.shortTitle}>
+  <Page folio={folio} runningHead={book.shortTitle} scope="contents">
     <p className="eyebrow">Sumário</p>
     <h2 className="toc__title">O que tem aqui dentro</h2>
     <hr className="rule" />

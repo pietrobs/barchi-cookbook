@@ -13,6 +13,7 @@
     "preview": "vite preview --port 4173",
     "pdf": "node --experimental-strip-types scripts/pdf.ts",
     "recipes": "node --experimental-strip-types scripts/recipes.ts",
+    "comments": "node --experimental-strip-types scripts/comments/cli.ts",
     "types": "tsc --noEmit"
   },
   "dependencies": {

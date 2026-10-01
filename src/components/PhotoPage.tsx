@@ -1,5 +1,6 @@
 import type { Photograph } from '~/data/family'
 import Page from '~/components/Page'
+import { anchor } from '~/lib/comment'
 
 type PhotoPageProps = {
   photographs: Photograph[]
@@ -13,18 +14,35 @@ type PhotoPageProps = {
    * whole, for the one or two portraits that get a sheet of their own.
    */
   variant?: 'album' | 'portrait'
+  /** Where each part of the sheet lives in the data, for comments. */
+  anchors?: PhotoAnchors
+}
+
+export type PhotoAnchors = {
+  scope: string
+  /** Path of the sheet as a whole. */
+  root?: string
+  title?: string
+  note?: string
+  /** Path of the photograph shown at `index` on this sheet. */
+  photo: (index: number) => string
 }
 
 type FrameProps = {
   photograph: Photograph
+  scope?: string
+  path?: string
 }
+
+const anchorAt = (scope?: string, path?: string) =>
+  scope && path ? anchor(scope, path) : {}
 
 /**
  * A photograph in its frame. Without a file, the frame still prints: it is the
  * physical slot where the picture will be glued or pasted in later.
  */
-const Frame = ({ photograph }: FrameProps) => (
-  <figure className="photo">
+const Frame = ({ photograph, scope, path }: FrameProps) => (
+  <figure className="photo" {...anchorAt(scope, path)}>
     {photograph.src ? (
       <img
         alt={photograph.caption}
@@ -37,7 +55,10 @@ const Frame = ({ photograph }: FrameProps) => (
       </div>
     )}
 
-    <figcaption className="photo__caption">
+    <figcaption
+      className="photo__caption"
+      {...anchorAt(scope, path && `${path}.caption`)}
+    >
       {photograph.caption}
       {photograph.when || photograph.where ? (
         <span className="photo__meta">
@@ -60,22 +81,42 @@ const PhotoPage = ({
   title,
   note,
   variant = 'album',
+  anchors,
 }: PhotoPageProps) => (
-  <Page folio={folio} runningHead={runningHead}>
-    <div className={variant === 'portrait' ? 'album album--portrait' : 'album'}>
+  <Page folio={folio} runningHead={runningHead} scope={anchors?.scope}>
+    <div
+      className={variant === 'portrait' ? 'album album--portrait' : 'album'}
+      {...anchorAt(anchors?.scope, anchors?.root)}
+    >
       <header className="album__header">
         <p className="eyebrow">{eyebrow}</p>
 
-        {title ? <h2 className="album__title">{title}</h2> : null}
+        {title ? (
+          <h2
+            className="album__title"
+            {...anchorAt(anchors?.scope, anchors?.title)}
+          >
+            {title}
+          </h2>
+        ) : null}
 
-        {note ? <p className="album__note">{note}</p> : null}
+        {note ? (
+          <p
+            className="album__note"
+            {...anchorAt(anchors?.scope, anchors?.note)}
+          >
+            {note}
+          </p>
+        ) : null}
       </header>
 
       <div className="album__grid">
         {photographs.map((photograph, index) => (
           <Frame
             key={photograph.src ?? `${photograph.caption}-${index}`}
+            path={anchors?.photo(index)}
             photograph={photograph}
+            scope={anchors?.scope}
           />
         ))}
       </div>

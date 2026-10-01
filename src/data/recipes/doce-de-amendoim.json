@@ -1,0 +1,31 @@
+{
+  "slug": "doce-de-amendoim",
+  "title": "Doce de amendoim",
+  "subtitle": "Na panela grossa, até o ponto de fio",
+  "category": "Doces",
+  "from": "Alice Paula Barchi",
+  "source": "Do caderno de receitas, escrito à mão",
+  "tags": [
+    "amendoim",
+    "leite condensado",
+    "panela grossa",
+    "liquidificador"
+  ],
+  "intro": "Doce de panela com quatro ingredientes: leite condensado, leite e açúcar fervem juntos até o ponto de fio, e o amendoim torrado, moído no liquidificador, entra quando a calda já está bem grossa.",
+  "ingredients": [
+    {
+      "items": [
+        "1 lata de leite condensado",
+        "2/meio [?] de leite",
+        "6 copos de açúcar",
+        "500 g de amendoim torrado e triturado"
+      ]
+    }
+  ],
+  "steps": [
+    "Numa panela grossa, coloque o leite condensado, o leite e o açúcar.",
+    "Deixe ferver bem, até dar ponto de fio.",
+    "Quando estiver bem grosso, junte o amendoim moído no liquidificador e mexa bem.",
+    "Coloque numa assadeira untada."
+  ]
+}

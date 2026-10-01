@@ -156,9 +156,6 @@ const entryOf = (page: PrintedPage): ContentsEntry | null => {
       folio: page.folio,
     }
 
-  if (page.kind === 'ancestors')
-    return { title: 'Nossos antepassados', folio: page.folio }
-
   if (page.kind === 'photos' && !page.continued)
     return { title: 'Fotografias antigas', folio: page.folio }
 

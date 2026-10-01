@@ -116,6 +116,7 @@
 :root .page--cover .cover__title {
   font-weight: 700;
   letter-spacing: 0.005em;
+  text-transform: uppercase;
 }
 
 :root .page--cover .cover__author,
