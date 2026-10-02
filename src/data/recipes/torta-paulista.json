@@ -1,0 +1,37 @@
+{
+  "slug": "torta-paulista",
+  "title": "Torta paulista",
+  "subtitle": "Massa no liquidificador, recheio em três camadas",
+  "category": "Salgados",
+  "from": "Flávia Barchi",
+  "cookTime": "cerca de 30 minutos",
+  "intro": "Torta de liquidificador: a massa, batida até ficar bem mole, vai metade embaixo e metade por cima de três camadas de recheio, mussarela, presunto e tomate temperado, e assa inteira numa assadeira só.",
+  "ingredients": [
+    {
+      "group": "Massa",
+      "items": [
+        "2 ovos",
+        "1 xícara de óleo",
+        "10 colheres de farinha de trigo",
+        "1 pacotinho de queijo ralado",
+        "2 xícaras de leite",
+        "1 colher de fermento em pó"
+      ]
+    },
+    {
+      "group": "Recheio",
+      "items": [
+        "1 camada de mussarela",
+        "1 camada de presunto",
+        "1 camada de tomate em rodelas, temperado a gosto"
+      ]
+    }
+  ],
+  "steps": [
+    "Bata todos os ingredientes da massa no liquidificador, até a massa ficar bem mole.",
+    "Coloque metade da massa na assadeira untada.",
+    "Por cima, monte o recheio: uma camada de mussarela, uma de presunto e uma de tomate em rodelas temperado a gosto.",
+    "Despeje o restante da massa em cima do recheio, até cobri-lo bem.",
+    "Leve para assar em temperatura média por mais ou menos 30 minutos."
+  ]
+}

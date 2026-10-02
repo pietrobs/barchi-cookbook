@@ -1,0 +1,31 @@
+{
+  "slug": "bolacha-de-nata",
+  "title": "Bolachinha de nata",
+  "subtitle": "Tem quem goste das mais douradas, outros das mais brancas",
+  "category": "Café da tarde",
+  "from": "Sirlene Barchi",
+  "cookTime": "30 minutos",
+  "intro": "Nata, ovo, açúcar e amido de milho, misturados na mão e cortados no formato de nhoque. Só com amido de milho a massa vira sequilho; com metade de farinha de trigo, sai a bolacha crocante de que a família mais gosta.",
+  "ingredients": [
+    {
+      "items": [
+        "1 ovo",
+        "1 copo de nata",
+        "1 copo de açúcar",
+        "1 pacote médio de amido de milho"
+      ]
+    }
+  ],
+  "steps": [
+    "Bata o ovo, a nata e o açúcar até dissolver bem.",
+    "Adicione o amido de milho. Pode começar misturando com a colher; quando não der mais jeito, passe para as mãos.",
+    "Amasse com as mãos até misturar bem e ficar no ponto de enrolar.",
+    "Na pia, enrole a massa como se faz com nhoque, abrindo com os dedos.",
+    "Corte em pedacinhos, como nhoque, e amasse cada um com o garfo.",
+    "Forre a assadeira com papel manteiga, coloque as bolachas e asse por 30 minutos a 180 graus."
+  ],
+  "tips": [
+    "Só com amido de milho, como está na receita, a bolacha sai sequilho.",
+    "O pulo do gato, nas palavras da Sirlene: “Se você colocar metade da Maizena e metade da farinha de trigo, vai ficar crocante e não vai aparecer um sequilho.”"
+  ]
+}

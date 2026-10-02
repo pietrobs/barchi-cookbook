@@ -1,0 +1,32 @@
+{
+  "slug": "frango-de-forno",
+  "title": "Frango de forno",
+  "subtitle": "Simples, mas com o capricho das mulheres da família",
+  "category": "Pratos principais",
+  "from": "Leila Barchi",
+  "cookTime": "1 hora coberto com papel-alumínio, e mais até dourar",
+  "difficulty": "fácil",
+  "intro": "Sobrecoxas temperadas com maionese, mostarda e creme de cebola, assadas sobre as batatas com uma fatia de bacon em cada pedaço. Primeiro cobertas com papel-alumínio, para cozinhar bem; depois descobertas, até dourar.",
+  "ingredients": [
+    {
+      "items": [
+        "6 sobrecoxas de frango",
+        "4 batatas inglesas",
+        "4 colheres de maionese",
+        "1 colher de mostarda",
+        "3 colheres de creme de cebola",
+        "1 cebola picada",
+        "6 fatias de bacon",
+        "Sal a gosto"
+      ]
+    }
+  ],
+  "steps": [
+    "Misture o creme de cebola, a cebola, a maionese, a mostarda e o sal, e passe no frango.",
+    "Numa forma, coloque as batatas cortadas.",
+    "Arrume o frango em cima das batatas e, por cima de cada sobrecoxa, coloque uma fatia de bacon.",
+    "Cubra a forma com papel-alumínio e leve para assar a 200 graus por 1 hora, para cozinhar bem o frango.",
+    "Depois, retire o papel-alumínio e deixe assando até dourar."
+  ],
+  "story": "Essa receita me lembra o capricho que as mulheres da nossa família têm com a cozinha. Apesar de simples, essa receita fala sobre tempo, sabor e acolhimento de várias pessoas à mesa."
+}

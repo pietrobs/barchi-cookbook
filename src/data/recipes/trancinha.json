@@ -1,0 +1,39 @@
+{
+  "slug": "trancinha",
+  "title": "Trancinha",
+  "subtitle": "Assada, passada na calda de folha de figo e de volta à assadeira",
+  "category": "Café da tarde",
+  "from": "Neuza Barchi",
+  "source": "Anotada numa agenda de 2004",
+  "intro": "Massa doce de ovos, óleo e leite morno, crescida e trançada em trancinhas. Depois de assadas, elas vão para uma calda de açúcar perfumada com folha de figo e canela e voltam para a assadeira até a calda secar.",
+  "ingredients": [
+    {
+      "group": "Massa",
+      "items": [
+        "4 ovos",
+        "4 colheres de açúcar",
+        "1 pitada de sal",
+        "1 xícara de óleo",
+        "1 xícara de leite morno",
+        "2 colheres de fermento (2 tabletes)",
+        "Farinha até dar o ponto de enrolar"
+      ]
+    },
+    {
+      "group": "Calda",
+      "items": [
+        "4 xícaras de açúcar",
+        "3 xícaras de água",
+        "4 folhas de figo",
+        "Canela"
+      ]
+    }
+  ],
+  "steps": [
+    "Junte os ovos, o açúcar, o sal, o óleo, o leite morno e o fermento, e acrescente farinha até dar o ponto de enrolar.",
+    "Amasse e deixe crescer.",
+    "Depois, faça as trancinhas e leve para assar.",
+    "Numa panela, faça a calda com o açúcar, a água, as folhas de figo e a canela. Tem que ser numa panela, porque as trancinhas vão sendo colocadas nela depois de assadas.",
+    "Passe as trancinhas assadas na calda, volte-as para a assadeira e espere secar."
+  ]
+}

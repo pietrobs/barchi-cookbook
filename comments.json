@@ -348,14 +348,857 @@
     }
   },
   {
+    "id": "cmuq09mu8fmn",
     "scope": "recipe:doce-de-amendoim",
     "path": "ingredients.0.items.1",
     "quote": "2 e meio de leite",
     "kind": "lacuna",
     "author": "revisar-livro",
     "body": "\"2 e meio de leite\" ainda sem unidade. São 2 copos e meio (como os 6 copos de açúcar), 2 latas e meia (medida da lata de leite condensado) ou outra medida?",
-    "id": "cmuq09mu8fmn",
     "at": "2026-10-01T20:47:30.272Z",
     "replies": []
+  },
+  {
+    "id": "cmuq0fyk66hb",
+    "scope": "recipe:vinagrete-perfeito",
+    "path": "steps.0",
+    "quote": "Tempere com azeite, vinagre ou limão e sal a gosto.",
+    "kind": "lacuna",
+    "author": "adicionar-receita",
+    "body": "O texto só diz \"tempere com azeite, vinagre ou limão e sal\". Como você corta os tomates, a cebola e o pimentão (picadinho, em cubos)? Tira as sementes do tomate? Deixa descansar antes de servir? Com isso o modo de preparo ganha os passos que faltam.",
+    "at": "2026-10-01T20:52:25.398Z",
+    "replies": [
+      {
+        "author": "Pietro",
+        "body": "Vamos colocar o modo de preparo:\n\nLave bem os ingredientes\nPique tudo quadradinho\nÉ importante que o tomate não esteja muito maduro\nColoque em uma travessa bem bonita\nMisture bem",
+        "at": "2026-10-01T20:54:04.841Z"
+      }
+    ],
+    "resolved": {
+      "by": "adicionar-receita",
+      "at": "2026-10-01T20:56:53.172Z",
+      "note": "Aplicado: modo de preparo com 5 passos (lavar, picar quadradinho com o aviso do tomate não muito maduro, travessa bem bonita, temperar, misturar). O tempero do texto original entrou como passo 4, antes de misturar. Registrado em Complementos da família."
+    }
+  },
+  {
+    "id": "cmuq0fyrkuad",
+    "scope": "recipe:vinagrete-perfeito",
+    "path": "from",
+    "quote": "Leila Barchi",
+    "kind": "nota",
+    "author": "adicionar-receita",
+    "body": "Usei \"Leila Barchi\", no mesmo formato das outras pessoas do livro (o arquivo veio como leila-barchi). Se o nome for outro, avise.",
+    "at": "2026-10-01T20:52:25.664Z",
+    "replies": [],
+    "resolved": {
+      "by": "Pietro",
+      "at": "2026-10-01T20:52:50.836Z"
+    }
+  },
+  {
+    "id": "cmuq0fyz025c",
+    "scope": "recipe:vinagrete-perfeito",
+    "path": "story",
+    "quote": "sobrava pras filhas picarem as coisas das saladas",
+    "kind": "nota",
+    "author": "adicionar-receita",
+    "body": "Mantive \"pras filhas picarem\" como você escreveu, por ser o seu jeito de falar. Só acrescentei \"Eu\" no começo e troquei \"Essa receita é uma receita\" por \"Essa é uma receita\", para não repetir.",
+    "at": "2026-10-01T20:52:25.932Z",
+    "replies": [
+      {
+        "author": "Pietro",
+        "body": "Eu sempre ajudo a minha mãe na cozinha, mas quando eu era criança eu e minha irmã Cecília ficavamos responsáveis pelas saladas. Essa é uma receita que desde sempre... (continua igual)",
+        "at": "2026-10-01T20:55:58.096Z"
+      }
+    ],
+    "resolved": {
+      "by": "adicionar-receita",
+      "at": "2026-10-01T20:56:53.435Z",
+      "note": "Aplicado: a história abre com a sua frase (\"ficavamos\" virou \"ficávamos\"); o resto continua igual. Registrado em Complementos da família."
+    }
+  },
+  {
+    "id": "cmuq0fz6m2lg",
+    "scope": "recipe:vinagrete-perfeito",
+    "path": "story",
+    "quote": "a minha mãe",
+    "kind": "dúvida",
+    "author": "adicionar-receita",
+    "body": "Quer que o nome da sua mãe apareça na história (\"a minha mãe, a ...\")? Se preferir só \"minha mãe\", fica assim.",
+    "at": "2026-10-01T20:52:26.206Z",
+    "replies": [],
+    "resolved": {
+      "by": "Pietro",
+      "at": "2026-10-01T20:56:11.047Z"
+    }
+  },
+  {
+    "id": "cmuq0lpmaksl",
+    "scope": "recipe:vinagrete-perfeito",
+    "path": "subtitle",
+    "quote": "O que sobrava pras filhas picarem nos churrascos",
+    "kind": "melhoria",
+    "author": "adicionar-receita",
+    "body": "O subtítulo vem da frase antiga (\"sobrava pras filhas picarem\"), que saiu da história. Proposta, pela história nova: \"Das saladas que ficavam por conta das filhas nos churrascos\". Ou mantém o atual, que continua no texto original.",
+    "at": "2026-10-01T20:56:53.746Z",
+    "replies": [
+      {
+        "author": "Pietro",
+        "body": "Ta esquisito, vamos usar \"A salada mais colorida do churrasco\"",
+        "at": "2026-10-01T21:03:24.741Z"
+      }
+    ],
+    "resolved": {
+      "by": "Pietro",
+      "at": "2026-10-01T21:11:29.438Z"
+    }
+  },
+  {
+    "id": "cmuq0okunt16",
+    "scope": "recipe:torta-paulista",
+    "kind": "lacuna",
+    "author": "adicionar-receita",
+    "body": "Não veio história com a receita, então a seção \"A história\" ficou fora da folha. A Flávia lembra de onde veio a torta paulista, de quem aprendeu ou quando costuma fazer? Uma ou duas frases já bastam, e o subtítulo pode sair daí.",
+    "at": "2026-10-01T20:59:07.535Z",
+    "replies": [],
+    "resolved": {
+      "by": "Pietro",
+      "at": "2026-10-01T21:03:58.845Z"
+    }
+  },
+  {
+    "id": "cmuq0ol2k5lh",
+    "scope": "recipe:torta-paulista",
+    "path": "from",
+    "quote": "Flávia Barchi",
+    "kind": "dúvida",
+    "author": "adicionar-receita",
+    "body": "Usei \"Flávia Barchi\", com acento, porque ela ainda não tem receita no livro. O nome se escreve assim?",
+    "at": "2026-10-01T20:59:07.820Z",
+    "replies": [],
+    "resolved": {
+      "by": "Pietro",
+      "at": "2026-10-01T21:00:07.311Z"
+    }
+  },
+  {
+    "id": "cmuq0olajnub",
+    "scope": "recipe:torta-paulista",
+    "path": "category",
+    "quote": "Salgados",
+    "kind": "nota",
+    "author": "adicionar-receita",
+    "body": "Coloquei em Salgados (torta de liquidificador). Se a família serve como prato principal do almoço, muda para Pratos principais.",
+    "at": "2026-10-01T20:59:08.107Z",
+    "replies": [],
+    "resolved": {
+      "by": "Pietro",
+      "at": "2026-10-01T21:03:37.737Z"
+    }
+  },
+  {
+    "id": "cmuq0oliiisk",
+    "scope": "recipe:torta-paulista",
+    "path": "steps.2",
+    "quote": "Por cima, monte o recheio: uma camada de mussarela, uma de presunto e uma de tomate em rodelas temperado.",
+    "kind": "dúvida",
+    "author": "adicionar-receita",
+    "body": "O texto lista o recheio separado do modo de preparo. A ordem das camadas aqui (mussarela, presunto, tomate) é a ordem da lista. É essa a ordem na assadeira?",
+    "at": "2026-10-01T20:59:08.394Z",
+    "replies": [],
+    "resolved": {
+      "by": "Pietro",
+      "at": "2026-10-01T21:02:24.461Z"
+    }
+  },
+  {
+    "id": "cmuq0olq59f4",
+    "scope": "recipe:torta-paulista",
+    "path": "ingredients.1.items.2",
+    "quote": "1 camada de tomate em rodelas, temperado",
+    "kind": "lacuna",
+    "author": "adicionar-receita",
+    "body": "O tomate vai \"temperado\", sem dizer com quê. Sal e orégano? Azeite? Se a Flávia contar, entra no item; se for a gosto, fica \"temperado a gosto\".",
+    "at": "2026-10-01T20:59:08.669Z",
+    "replies": [],
+    "resolved": {
+      "by": "Pietro",
+      "at": "2026-10-01T21:01:21.990Z"
+    }
+  },
+  {
+    "id": "cmuq0olxsbej",
+    "scope": "recipe:torta-paulista",
+    "path": "subtitle",
+    "quote": "Massa no liquidificador, recheio em três camadas",
+    "kind": "melhoria",
+    "author": "adicionar-receita",
+    "body": "Subtítulo saiu da técnica (\"massa no liquidificador, recheio em três camadas\") porque o texto não traz pessoa nem lugar. Se vier história, troco por algo que só esta receita tem.",
+    "at": "2026-10-01T20:59:08.944Z",
+    "replies": [],
+    "resolved": {
+      "by": "Pietro",
+      "at": "2026-10-01T21:00:21.877Z"
+    }
+  },
+  {
+    "id": "cmuq0rn3y0vd",
+    "scope": "recipe:torta-paulista",
+    "path": "ingredients.1.items.2",
+    "quote": "1 camada de tomate em rodelas, temperado",
+    "kind": "nota",
+    "author": "Pietro",
+    "body": "temperado a gosto",
+    "at": "2026-10-01T21:01:30.430Z",
+    "replies": [],
+    "resolved": {
+      "by": "adicionar-receita",
+      "at": "2026-10-01T21:05:14.820Z",
+      "note": "Item do recheio e passo 3 agora dizem \"tomate em rodelas temperado a gosto\"; registrado em Complementos da família."
+    }
+  },
+  {
+    "id": "cmuq7m2mgc18",
+    "scope": "recipe:frango-de-forno",
+    "path": "ingredients.0.items.4",
+    "quote": "3 colheres de creme de cebola",
+    "kind": "dúvida",
+    "author": "adicionar-receita",
+    "body": "\"Creme de cebola\" é a sopa creme de cebola em pó, de pacote? Se for, posso deixar \"3 colheres de creme de cebola (sopa em pó, de pacote)\" para quem nunca fez não confundir com creme de leite ou cebola refogada.",
+    "at": "2026-10-02T00:13:07.912Z",
+    "replies": [],
+    "resolved": {
+      "by": "Pietro",
+      "at": "2026-10-02T00:34:55.425Z"
+    }
+  },
+  {
+    "id": "cmuq7m2tt2ev",
+    "scope": "recipe:frango-de-forno",
+    "path": "steps.1",
+    "quote": "Numa forma, coloque as batatas cortadas.",
+    "kind": "lacuna",
+    "author": "adicionar-receita",
+    "body": "O texto diz só \"batatas cortadas\". Como corta: em rodelas, em cubos, com ou sem casca? Se não fizer diferença, fica como está.",
+    "at": "2026-10-02T00:13:08.177Z",
+    "replies": [],
+    "resolved": {
+      "by": "Pietro",
+      "at": "2026-10-02T00:35:23.111Z"
+    }
+  },
+  {
+    "id": "cmuq7m327k2r",
+    "scope": "recipe:frango-de-forno",
+    "path": "steps.3",
+    "quote": "Cubra a forma com papel-alumínio e leve para assar por 1 hora, para cozinhar bem o frango.",
+    "kind": "lacuna",
+    "author": "adicionar-receita",
+    "body": "Falta a temperatura do forno. Qual costuma usar (média, 180 °C, alta)? Sem resposta, o passo fica sem temperatura, como mandado.",
+    "at": "2026-10-02T00:13:08.479Z",
+    "replies": [
+      {
+        "author": "Pietro",
+        "body": "200 graus",
+        "at": "2026-10-02T00:35:41.741Z"
+      }
+    ],
+    "resolved": {
+      "by": "revisar-livro",
+      "at": "2026-10-02T00:43:48.743Z",
+      "note": "Aplicado: passo 4 = \"Cubra a forma com papel-alumínio e leve para assar a 200 graus por 1 hora, para cozinhar bem o frango.\" Registrado em Complementos da família."
+    }
+  },
+  {
+    "id": "cmuq7m39nlg7",
+    "scope": "recipe:frango-de-forno",
+    "path": "steps.3",
+    "quote": "Cubra a forma com papel-alumínio e leve para assar por 1 hora, para cozinhar bem o frango.",
+    "kind": "nota",
+    "author": "adicionar-receita",
+    "body": "No original está \"Asse a forma com papel alumínio\". Li como forma coberta com papel-alumínio (que depois é retirado para dourar) e escrevi \"Cubra a forma com papel-alumínio e leve para assar\". Se a ideia era forrar a forma, me avise.",
+    "at": "2026-10-02T00:13:08.747Z",
+    "replies": [],
+    "resolved": {
+      "by": "Pietro",
+      "at": "2026-10-02T00:35:55.982Z"
+    }
+  },
+  {
+    "id": "cmuq7m3h58hh",
+    "scope": "recipe:frango-de-forno",
+    "path": "difficulty",
+    "quote": "fácil",
+    "kind": "nota",
+    "author": "adicionar-receita",
+    "body": "\"Fácil\" saiu do \"Apesar de simples\" da história. Rendimento (6 sobrecoxas dá para quantas pessoas?) e tempo de preparo ficaram fora porque o texto não diz.",
+    "at": "2026-10-02T00:13:09.017Z",
+    "replies": [],
+    "resolved": {
+      "by": "Pietro",
+      "at": "2026-10-02T00:34:08.150Z"
+    }
+  },
+  {
+    "id": "cmuq8czt51jh",
+    "scope": "recipe:bolacha-de-nata",
+    "path": "ingredients.0.items.2",
+    "quote": "Açúcar",
+    "kind": "lacuna",
+    "author": "adicionar-receita",
+    "body": "No áudio a Sirlene diz \"bata os ovos, a nata e o açúcar\", mas o açúcar não está na lista e não tem medida. Quanto de açúcar vai? (ex.: 1 copo, meio copo)",
+    "at": "2026-10-02T00:34:03.977Z",
+    "replies": [
+      {
+        "author": "Pietro",
+        "body": "um copo de acucar",
+        "at": "2026-10-02T00:40:26.189Z"
+      }
+    ],
+    "resolved": {
+      "by": "revisar-livro",
+      "at": "2026-10-02T00:43:49.010Z",
+      "note": "Aplicado: \"1 copo de açúcar\" na lista. Registrado em Complementos da família."
+    }
+  },
+  {
+    "id": "cmuq8d00oeb3",
+    "scope": "recipe:bolacha-de-nata",
+    "path": "ingredients.0.items.0",
+    "quote": "1 ovo",
+    "kind": "dúvida",
+    "author": "adicionar-receita",
+    "body": "A lista diz \"1 ovo\", mas no áudio ela fala \"bata os ovos\". É 1 ovo só mesmo?",
+    "at": "2026-10-02T00:34:04.248Z",
+    "replies": []
+  },
+  {
+    "id": "cmuq8d08f3yg",
+    "scope": "recipe:bolacha-de-nata",
+    "path": "ingredients.0.items.3",
+    "quote": "1 pacote médio de Maizena",
+    "kind": "dúvida",
+    "author": "adicionar-receita",
+    "body": "Para a versão crocante (metade Maizena, metade farinha de trigo): é meio pacote de cada? E qual das duas versões é a que a família faz e deve ser a receita principal? Hoje a lista segue o que ela mandou (só Maizena) e a mistura ficou como dica.",
+    "at": "2026-10-02T00:34:04.527Z",
+    "replies": [
+      {
+        "author": "revisar-livro",
+        "body": "O texto mudou (\"Maizena\" virou \"amido de milho\", pedido do Pietro), mas a pergunta continua: na versão crocante é meio pacote de amido de milho e meio de farinha de trigo? E qual das duas versões deve ser a receita principal?",
+        "at": "2026-10-02T00:43:50.945Z"
+      }
+    ]
+  },
+  {
+    "id": "cmuq8d0ghagx",
+    "scope": "recipe:bolacha-de-nata",
+    "path": "steps.5",
+    "quote": "Forre a assadeira com papel manteiga, coloque as bolachas e asse por 30 minutos a 180 graus.",
+    "kind": "nota",
+    "author": "adicionar-receita",
+    "body": "No áudio: \"deixe por 30 minutos numa um, 30 minutos a 180 graus\". O \"numa um\" ficou fora por não dar para entender; o passo ficou só com 30 minutos a 180 graus. Se era algo (\"no forno\", \"numa forma\"), avise.",
+    "at": "2026-10-02T00:34:04.817Z",
+    "replies": []
+  },
+  {
+    "id": "cmuq8d0o319b",
+    "scope": "recipe:bolacha-de-nata",
+    "kind": "nota",
+    "author": "adicionar-receita",
+    "body": "Não veio memória no áudio, então a receita está sem \"A história\". Se a Sirlene quiser contar de onde vem a bolacha, quem ensinou ou quando costuma fazer, responda aqui.",
+    "at": "2026-10-02T00:34:05.091Z",
+    "replies": []
+  },
+  {
+    "id": "cmuq8d0vl22w",
+    "scope": "recipe:bolacha-de-nata",
+    "path": "from",
+    "quote": "Sirlene Barchi",
+    "kind": "dúvida",
+    "author": "adicionar-receita",
+    "body": "No áudio ela fala com \"Neila\" (provável Leila, da transcrição automática). Confirmar que o nome da mãe no livro é \"Sirlene Barchi\".",
+    "at": "2026-10-02T00:34:05.361Z",
+    "replies": [],
+    "resolved": {
+      "by": "Pietro",
+      "at": "2026-10-02T00:36:58.502Z"
+    }
+  },
+  {
+    "id": "cmuq8h3n2jgt",
+    "scope": "recipe:bolacha-de-nata",
+    "path": "title",
+    "quote": "Bolacha de nata",
+    "kind": "nota",
+    "author": "Pietro",
+    "body": "Bolachinha",
+    "at": "2026-10-02T00:37:15.566Z",
+    "replies": [],
+    "resolved": {
+      "by": "revisar-livro",
+      "at": "2026-10-02T00:43:49.285Z",
+      "note": "Aplicado: título = \"Bolachinha de nata\" (slug continua bolacha-de-nata). Registrado em Complementos."
+    }
+  },
+  {
+    "id": "cmuq8ifm80v5",
+    "scope": "recipe:bolacha-de-nata",
+    "path": "subtitle",
+    "quote": "Enrolada e cortada como nhoque, marcada no garfo",
+    "kind": "nota",
+    "author": "Pietro",
+    "body": "trocar por : tem quem goste das mais douradas, outros das mais brancas",
+    "at": "2026-10-02T00:38:17.744Z",
+    "replies": [],
+    "resolved": {
+      "by": "revisar-livro",
+      "at": "2026-10-02T00:43:49.584Z",
+      "note": "Aplicado: subtítulo = \"Tem quem goste das mais douradas, outros das mais brancas\". Registrado em Complementos."
+    }
+  },
+  {
+    "id": "cmuq8kbbdt86",
+    "scope": "recipe:bolacha-de-nata",
+    "path": "intro",
+    "quote": "Nata, ovo, açúcar e Maizena, misturados na mão e cortados como nhoque. Só com Maizena a massa vira sequilho; com metade de farinha de trigo, sai a bolacha crocante de que a família mais gosta.",
+    "kind": "nota",
+    "author": "Pietro",
+    "body": "trocar a palavra maizena por amido de milho , cortados no formato de nhoque",
+    "at": "2026-10-02T00:39:45.481Z",
+    "replies": [],
+    "resolved": {
+      "by": "revisar-livro",
+      "at": "2026-10-02T00:43:49.858Z",
+      "note": "Aplicado: intro = \"Nata, ovo, açúcar e amido de milho, misturados na mão e cortados no formato de nhoque. Só com amido de milho a massa vira sequilho; …\""
+    }
+  },
+  {
+    "id": "cmuq8lwfxap3",
+    "scope": "recipe:bolacha-de-nata",
+    "path": "ingredients.0.items.3",
+    "quote": "1 pacote médio de Maizena",
+    "kind": "nota",
+    "author": "Pietro",
+    "body": "trocar maizena por amido de milho",
+    "at": "2026-10-02T00:40:59.517Z",
+    "replies": [],
+    "resolved": {
+      "by": "revisar-livro",
+      "at": "2026-10-02T00:43:50.131Z",
+      "note": "Aplicado: \"1 pacote médio de amido de milho\"."
+    }
+  },
+  {
+    "id": "cmuq8mbldz5v",
+    "scope": "recipe:bolacha-de-nata",
+    "path": "steps.1",
+    "quote": "Adicione a Maizena. Pode começar misturando com a colher; quando não der mais jeito, passe para as mãos.",
+    "kind": "nota",
+    "author": "Pietro",
+    "body": "trocar a palavra amizena por amido de milho",
+    "at": "2026-10-02T00:41:19.153Z",
+    "replies": [],
+    "resolved": {
+      "by": "revisar-livro",
+      "at": "2026-10-02T00:43:50.398Z",
+      "note": "Aplicado: passo 2 = \"Adicione o amido de milho. …\""
+    }
+  },
+  {
+    "id": "cmuq8ncbb1gx",
+    "scope": "recipe:bolacha-de-nata",
+    "path": "tips.0",
+    "quote": "Só com Maizena, como está na receita, a bolacha sai sequilho.",
+    "kind": "nota",
+    "author": "Pietro",
+    "body": "trocar por amido de milho",
+    "at": "2026-10-02T00:42:06.743Z",
+    "replies": [],
+    "resolved": {
+      "by": "revisar-livro",
+      "at": "2026-10-02T00:43:50.669Z",
+      "note": "Aplicado: dica 1 = \"Só com amido de milho, como está na receita, a bolacha sai sequilho.\""
+    }
+  },
+  {
+    "id": "cmuq8v7raq8q",
+    "scope": "recipe:pave-de-pessego",
+    "path": "title",
+    "quote": "Pavê de pêssego",
+    "kind": "dúvida",
+    "author": "adicionar-receita",
+    "body": "Na agenda está só \"Pavê?\", com ponto de interrogação. Usei \"Pavê de pêssego\" pelo recheio. A família chama assim ou tem outro nome?",
+    "at": "2026-10-02T00:48:14.086Z",
+    "replies": [],
+    "resolved": {
+      "by": "Pietro",
+      "at": "2026-10-02T00:50:04.614Z"
+    }
+  },
+  {
+    "id": "cmuq8v7ytz3q",
+    "scope": "recipe:pave-de-pessego",
+    "path": "from",
+    "quote": "Sirlene Barchi",
+    "kind": "dúvida",
+    "author": "adicionar-receita",
+    "body": "No alto da folha está escrito \"Flavia\" e, no fim, um e-mail \"Fla_F_B@hotmail\". A receita é da Sirlene (anotada para a Flávia) ou veio da Flávia? Deixei como da Sirlene.",
+    "at": "2026-10-02T00:48:14.357Z",
+    "replies": [
+      {
+        "author": "Pietro",
+        "body": "Boa! É da flavia barchi, vamos fazer as alterações e passar para ela, eu confundi falando que essa era da sirlene.",
+        "at": "2026-10-02T00:51:06.035Z"
+      }
+    ]
+  },
+  {
+    "id": "cmuq8v86iosp",
+    "scope": "recipe:pave-de-pessego",
+    "path": "ingredients.0.items.0",
+    "quote": "3 gemas",
+    "kind": "lacuna",
+    "author": "adicionar-receita",
+    "body": "Do creme branco a agenda só traz \"3 gemas\". Quais são os outros ingredientes (leite? açúcar? amido de milho?) e as quantidades? E como se faz (vai ao fogo até engrossar?)",
+    "at": "2026-10-02T00:48:14.634Z",
+    "replies": []
+  },
+  {
+    "id": "cmuq8v8dy4pf",
+    "scope": "recipe:pave-de-pessego",
+    "path": "steps.1",
+    "quote": "Monte o pavê com o creme branco, a bolacha champagne e o pêssego.",
+    "kind": "lacuna",
+    "author": "adicionar-receita",
+    "body": "A agenda não diz como montar. Qual a ordem das camadas (bolacha, creme, pêssego), quantas camadas, se a bolacha é molhada em algo, e o pêssego é em calda? Quanto vai de bolacha e de pêssego?",
+    "at": "2026-10-02T00:48:14.902Z",
+    "replies": []
+  },
+  {
+    "id": "cmuq8v8lj5i4",
+    "scope": "recipe:pave-de-pessego",
+    "path": "steps.2",
+    "quote": "Para a cobertura, bata as 3 claras em neve e junte as 6 colheres de açúcar e o creme de leite sem soro.",
+    "kind": "dúvida",
+    "author": "adicionar-receita",
+    "body": "Na cobertura, as claras em neve são batidas com o açúcar e depois misturadas ao creme de leite, tudo frio? Ou vai ao fogo? Escrevi \"bata as claras em neve e junte o açúcar e o creme de leite\"; confirma?",
+    "at": "2026-10-02T00:48:15.175Z",
+    "replies": []
+  },
+  {
+    "id": "cmuq8v8t7kea",
+    "scope": "recipe:pave-de-pessego",
+    "kind": "lacuna",
+    "author": "adicionar-receita",
+    "body": "Falta o fim: o pavê vai para a geladeira? Por quanto tempo antes de servir? Rende quantas porções?",
+    "at": "2026-10-02T00:48:15.451Z",
+    "replies": []
+  },
+  {
+    "id": "cmuq8v91060x",
+    "scope": "recipe:pave-de-pessego",
+    "path": "source",
+    "quote": "Anotada à mão numa agenda de 2004",
+    "kind": "nota",
+    "author": "adicionar-receita",
+    "body": "A folha é de uma agenda de 2004 (segunda, 10 de maio). Coloquei \"Anotada à mão numa agenda de 2004\". O e-mail no pé da folha ficou fora da versão editada; está só no texto original. Se houver memória dessa receita (quem fazia, em que ocasião), dá para incluir \"A história\".",
+    "at": "2026-10-02T00:48:15.732Z",
+    "replies": [],
+    "resolved": {
+      "by": "Pietro",
+      "at": "2026-10-02T00:51:20.528Z"
+    }
+  },
+  {
+    "id": "cmuq8yklb3oa",
+    "scope": "recipe:bolo-salgado",
+    "path": "ingredients.0.items.13",
+    "quote": "2 colheres cheias de [ilegível]",
+    "kind": "lacuna",
+    "author": "adicionar-receita",
+    "body": "No caderno, depois de \"2 colheres cheias de\", não consegui ler a palavra (parece \"paramorola\"). É maisena? Farinha de trigo? Outra coisa?",
+    "at": "2026-10-02T00:50:50.687Z",
+    "replies": [
+      {
+        "author": "Pietro",
+        "body": "pomarola, é molho de tomate, use apenas molho de tomate.",
+        "at": "2026-10-02T00:55:23.640Z"
+      }
+    ]
+  },
+  {
+    "id": "cmuq8ykt8hnv",
+    "scope": "recipe:bolo-salgado",
+    "path": "ingredients.1.items.0",
+    "quote": "Pão Pullman",
+    "kind": "dúvida",
+    "author": "adicionar-receita",
+    "body": "Li \"pão Pullman\" na montagem, mas a letra está apertada. É isso (pão de forma Pullman)?",
+    "at": "2026-10-02T00:50:50.972Z",
+    "replies": [
+      {
+        "author": "Pietro",
+        "body": "pode mudar para apenas \"Pão de forma\"",
+        "at": "2026-10-02T00:55:38.312Z"
+      }
+    ]
+  },
+  {
+    "id": "cmuq8yl0xkf2",
+    "scope": "recipe:bolo-salgado",
+    "path": "ingredients.0.items.0",
+    "quote": "Peito de frango",
+    "kind": "lacuna",
+    "author": "adicionar-receita",
+    "body": "O caderno não diz quanto peito de frango vai (nem cebola, alho, pimentão e palmito). Tem as medidas? Se é \"a olho\", deixo assim.",
+    "at": "2026-10-02T00:50:51.249Z",
+    "replies": []
+  },
+  {
+    "id": "cmuq8yl8f3t2",
+    "scope": "recipe:bolo-salgado",
+    "path": "source",
+    "quote": "Do caderno de receitas da Sirlene",
+    "kind": "dúvida",
+    "author": "adicionar-receita",
+    "body": "No canto de cima da página, ao lado do título, está escrito algo como \"Fádi…\" (cortado na foto). É o nome de quem passou a receita (Fádia?) ou é \"Fácil\"? Se for nome, entra em \"source\"; se for \"Fácil\", vira dificuldade.",
+    "at": "2026-10-02T00:50:51.519Z",
+    "replies": [],
+    "resolved": {
+      "by": "Pietro",
+      "at": "2026-10-02T00:52:29.408Z"
+    }
+  },
+  {
+    "id": "cmuq8ylh0qsq",
+    "scope": "recipe:bolo-salgado",
+    "path": "steps.5",
+    "quote": "Prove o tempero e deixe esfriar.",
+    "kind": "nota",
+    "author": "adicionar-receita",
+    "body": "Decisões de leitura: a palavra riscada depois de \"peito de frango\" ficou fora; \"(10m)\" virou \"10 minutos\" na pressão; \"Testar o temp.\" virou \"Prove o tempero\".",
+    "at": "2026-10-02T00:50:51.828Z",
+    "replies": [],
+    "resolved": {
+      "by": "Pietro",
+      "at": "2026-10-02T00:55:55.579Z"
+    }
+  },
+  {
+    "id": "cmuq8ylops9g",
+    "scope": "recipe:bolo-salgado",
+    "kind": "lacuna",
+    "author": "adicionar-receita",
+    "body": "Falta o fim: o bolo vai para a geladeira antes de servir? Tem cobertura ou decoração? Rende quantas porções? E, se houver uma memória desse bolo (aniversários, quem fazia), dá para incluir \"A história\".",
+    "at": "2026-10-02T00:50:52.105Z",
+    "replies": []
+  },
+  {
+    "id": "cmuq980xorze",
+    "scope": "recipe:trancinha",
+    "path": "from",
+    "quote": "Neuza Barchi",
+    "kind": "dúvida",
+    "author": "adicionar-receita",
+    "body": "No topo da página está \"Trancinha (Neuza)\", como quem anota de quem é a receita. O sobrenome \"Barchi\" fui eu que pus, seguindo as outras. O nome certo é Neuza Barchi?",
+    "at": "2026-10-02T00:58:11.772Z",
+    "replies": [],
+    "resolved": {
+      "by": "Pietro",
+      "at": "2026-10-02T00:58:37.298Z"
+    }
+  },
+  {
+    "id": "cmuq981579be",
+    "scope": "recipe:trancinha",
+    "path": "source",
+    "quote": "Anotada numa agenda de 2004",
+    "kind": "dúvida",
+    "author": "adicionar-receita",
+    "body": "A receita está numa agenda, na página de quinta, 29 de julho de 2004. De quem é a agenda, e quem anotou a receita (a própria Neuza ou alguém que copiou dela)? Se souber, o source pode dizer isso (ex.: \"Da agenda de 2004 da Leila\").",
+    "at": "2026-10-02T00:58:12.043Z",
+    "replies": [],
+    "resolved": {
+      "by": "Pietro",
+      "at": "2026-10-02T00:58:27.519Z"
+    }
+  },
+  {
+    "id": "cmuq981cx6za",
+    "scope": "recipe:trancinha",
+    "path": "ingredients.1.items.2",
+    "quote": "4 folhas de figo",
+    "kind": "lacuna",
+    "author": "adicionar-receita",
+    "body": "No caderno há uma palavra riscada entre \"folha de\" e \"figo\". Deve ser erro corrigido na hora, e deixei só \"4 folhas de figo\". Era isso mesmo? E a folha vai fresca ou seca?",
+    "at": "2026-10-02T00:58:12.321Z",
+    "replies": []
+  },
+  {
+    "id": "cmuq981klqq5",
+    "scope": "recipe:trancinha",
+    "path": "ingredients.1.items.3",
+    "quote": "Canela",
+    "kind": "lacuna",
+    "author": "adicionar-receita",
+    "body": "A canela vem sem quantidade nem forma. É em pau ou em pó, e quanto vai?",
+    "at": "2026-10-02T00:58:12.597Z",
+    "replies": []
+  },
+  {
+    "id": "cmuq981st2fm",
+    "scope": "recipe:trancinha",
+    "path": "ingredients.0.items.5",
+    "quote": "2 colheres de fermento (2 tabletes)",
+    "kind": "dúvida",
+    "author": "adicionar-receita",
+    "body": "\"2 colheres de fermento (2 tabletes)\": entendi como fermento biológico fresco, em tablete. Fica assim, ou vale escrever \"fermento biológico\" para quem for fazer hoje?",
+    "at": "2026-10-02T00:58:12.893Z",
+    "replies": [],
+    "resolved": {
+      "by": "Pietro",
+      "at": "2026-10-02T00:58:49.279Z"
+    }
+  },
+  {
+    "id": "cmuq9820mlqt",
+    "scope": "recipe:trancinha",
+    "path": "steps.2",
+    "quote": "Depois, faça as trancinhas e leve para assar.",
+    "kind": "lacuna",
+    "author": "adicionar-receita",
+    "body": "O caderno diz só que as trancinhas vão assadas para a calda, sem temperatura nem tempo de forno. Deixei sem. Quanto tempo e a que temperatura elas assam?",
+    "at": "2026-10-02T00:58:13.174Z",
+    "replies": []
+  },
+  {
+    "id": "cmuq9828j5fw",
+    "scope": "recipe:trancinha",
+    "path": "steps.3",
+    "quote": "Numa panela, faça a calda com o açúcar, a água, as folhas de figo e a canela. Tem que ser numa panela, porque as trancinhas vão sendo colocadas nela depois de assadas.",
+    "kind": "dúvida",
+    "author": "adicionar-receita",
+    "body": "A calda é só misturar ou precisa ferver? Até que ponto (rala, em fio)? E as trancinhas entram com a calda ainda quente?",
+    "at": "2026-10-02T00:58:13.459Z",
+    "replies": []
+  },
+  {
+    "id": "cmuq982gbnmn",
+    "scope": "recipe:trancinha",
+    "path": "steps.4",
+    "quote": "Passe as trancinhas assadas na calda, volte-as para a assadeira e espere secar.",
+    "kind": "dúvida",
+    "author": "adicionar-receita",
+    "body": "Na Obs: \"voltar a assadeira e esperar secar\". Entendi que as trancinhas voltam para a assadeira e secam fora do forno. Ou é a assadeira que volta ao forno para a calda secar?",
+    "at": "2026-10-02T00:58:13.739Z",
+    "replies": []
+  },
+  {
+    "id": "cmuq982nyo54",
+    "scope": "recipe:trancinha",
+    "path": "steps.0",
+    "quote": "Junte os ovos, o açúcar, o sal, o óleo, o leite morno e o fermento, e acrescente farinha até dar o ponto de enrolar.",
+    "kind": "nota",
+    "author": "adicionar-receita",
+    "body": "O caderno só lista os ingredientes da massa e diz \"farinha até dar ponto de enrolar\", sem a ordem da mistura. O passo 1 junta tudo e depois vai pondo farinha, sem inventar ordem. Se tiver um jeito certo (fermento dissolvido no leite morno, por exemplo), é só falar.",
+    "at": "2026-10-02T00:58:14.014Z",
+    "replies": []
+  },
+  {
+    "id": "cmuq9a92ihvo",
+    "scope": "recipe:bolo-formigueiro",
+    "path": "from",
+    "quote": "Shirley Barchi",
+    "kind": "dúvida",
+    "author": "adicionar-receita",
+    "body": "A página está assinada só \"Shirley\". O sobrenome \"Barchi\" segue o que foi passado. O nome certo no livro é Shirley Barchi?",
+    "at": "2026-10-02T00:59:55.626Z",
+    "replies": []
+  },
+  {
+    "id": "cmuq9a99wz0y",
+    "scope": "recipe:bolo-formigueiro",
+    "path": "source",
+    "quote": "Anotada numa agenda de 2004, com a assinatura da Shirley",
+    "kind": "dúvida",
+    "author": "adicionar-receita",
+    "body": "A receita está na mesma agenda de 2004 da Trancinha da Neuza, na página de quarta, 28 de julho, com a assinatura da Shirley. Foi a própria Shirley quem escreveu, ou alguém anotou e ela assinou? E de quem é a agenda?",
+    "at": "2026-10-02T00:59:55.892Z",
+    "replies": []
+  },
+  {
+    "id": "cmuq9a9hldeu",
+    "scope": "recipe:bolo-formigueiro",
+    "path": "ingredients.0.items.5",
+    "quote": "1 pacote de coco",
+    "kind": "dúvida",
+    "author": "adicionar-receita",
+    "body": "Na linha está \"1 pacote de\", uma palavra riscada e, ao lado, o que parece \"coco\". Li como \"1 pacote de coco\" (coco ralado). É isso?",
+    "at": "2026-10-02T00:59:56.169Z",
+    "replies": [],
+    "resolved": {
+      "by": "Pietro",
+      "at": "2026-10-02T01:00:42.839Z"
+    }
+  },
+  {
+    "id": "cmuq9a9pzl5f",
+    "scope": "recipe:bolo-formigueiro",
+    "path": "ingredients.0.items.7",
+    "quote": "1 colher de fermento em pó",
+    "kind": "nota",
+    "author": "adicionar-receita",
+    "body": "No caderno está \"1 colher pó royal\". Seguindo o que a família decidiu no Bolo de milho (comentário cmupyz9acdmb), virou \"1 colher de fermento em pó\".",
+    "at": "2026-10-02T00:59:56.471Z",
+    "replies": [],
+    "resolved": {
+      "by": "Pietro",
+      "at": "2026-10-02T01:00:53.822Z"
+    }
+  },
+  {
+    "id": "cmuq9a9xki55",
+    "scope": "recipe:bolo-formigueiro",
+    "path": "ingredients.1.items.0",
+    "quote": "2 colheres de Nescau",
+    "kind": "dúvida",
+    "author": "adicionar-receita",
+    "body": "Nescau é marca. No livro, \"pó Royal\" e \"Maizena\" viraram \"fermento em pó\" e \"amido de milho\". Fica \"Nescau\" mesmo, ou vira \"achocolatado em pó\"?",
+    "at": "2026-10-02T00:59:56.744Z",
+    "replies": [
+      {
+        "author": "Pietro",
+        "body": "sim, achocolatado em pó.",
+        "at": "2026-10-02T01:01:06.896Z"
+      }
+    ]
+  },
+  {
+    "id": "cmuq9aa59g70",
+    "scope": "recipe:bolo-formigueiro",
+    "path": "steps.0",
+    "quote": "Prepare a massa com os ingredientes e leve o bolo para assar.",
+    "kind": "lacuna",
+    "author": "adicionar-receita",
+    "body": "O caderno traz só os ingredientes da massa, sem modo de preparo nem forno. O passo 1 ficou genérico para não inventar. Como se faz a massa (o que se bate primeiro, quando entram o coco e o granulado), em que forma, a que temperatura e por quanto tempo assa?",
+    "at": "2026-10-02T00:59:57.021Z",
+    "replies": []
+  },
+  {
+    "id": "cmuq9aacvid3",
+    "scope": "recipe:bolo-formigueiro",
+    "path": "ingredients.1.items.3",
+    "quote": "Chocolate granulado e coco ralado para salpicar",
+    "kind": "lacuna",
+    "author": "adicionar-receita",
+    "body": "O granulado e o coco para salpicar vêm sem quantidade. É a gosto, ou sobra do pacote da massa?",
+    "at": "2026-10-02T00:59:57.295Z",
+    "replies": [
+      {
+        "author": "Pietro",
+        "body": "a gosto",
+        "at": "2026-10-02T01:01:30.449Z"
+      }
+    ]
   }
 ]

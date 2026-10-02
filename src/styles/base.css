@@ -517,6 +517,7 @@ body {
   margin: 9mm auto;
   border-top-color: var(--color-accent);
   border-top-width: calc(var(--rule-weight) * 2);
+  opacity: 0.6;
 }
 
 .part__epigraph {
@@ -698,6 +699,7 @@ body {
   height: auto;
   margin: 0 auto 2.5mm;
   color: var(--color-accent);
+  opacity: 0.6;
 }
 
 .story__text {
