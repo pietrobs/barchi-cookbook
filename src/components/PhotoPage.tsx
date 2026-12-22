@@ -4,6 +4,8 @@ import { anchor } from '~/lib/comment'
 
 type PhotoPageProps = {
   photographs: Photograph[]
+  /** A wide picture across the whole sheet, above the grid. */
+  featured?: Photograph
   folio: number
   runningHead: string
   eyebrow: string
@@ -26,6 +28,8 @@ export type PhotoAnchors = {
   note?: string
   /** Path of the photograph shown at `index` on this sheet. */
   photo: (index: number) => string
+  /** Path of the featured picture, if the sheet has one. */
+  featured?: string
 }
 
 type FrameProps = {
@@ -75,6 +79,7 @@ const Frame = ({ photograph, scope, path }: FrameProps) => (
  */
 const PhotoPage = ({
   photographs,
+  featured,
   folio,
   runningHead,
   eyebrow,
@@ -115,6 +120,16 @@ const PhotoPage = ({
           </p>
         ) : null}
       </header>
+
+      {featured ? (
+        <div className="album__featured">
+          <Frame
+            path={anchors?.featured}
+            photograph={featured}
+            scope={anchors?.scope}
+          />
+        </div>
+      ) : null}
 
       <div className="album__grid">
         {photographs.map((photograph, index) => (
