@@ -55,34 +55,6 @@ const questions: Record<string, Question[]> = {
         'Na versão crocante, com metade amido de milho e metade farinha de trigo, é meio pacote de cada um? E qual das duas vocês fazem mais em casa, a crocante ou a de sequilho?',
       why: 'Hoje a receita principal é o sequilho e a crocante é dica, sem medida. A que a família mais faz deve ser a lista de ingredientes; a outra fica na dica, já com a medida.',
     },
-    {
-      id: 'dourada',
-      priority: 'complemento',
-      path: 'subtitle',
-      message:
-        'Tem quem goste delas mais douradas e quem prefira mais brancas: o que muda é só o tempo de forno? Quanto a mais, mais ou menos, para dourar?',
-      why: 'O subtítulo fala das douradas e das brancas, mas a página não diz como chegar em cada uma. Vira uma dica.',
-    },
-    {
-      id: 'rende',
-      priority: 'complemento',
-      message: 'Essa receita dá quantas bolachinhas, ou quantas assadeiras?',
-      why: 'Sem rendimento na folha; entra em "Rende".',
-    },
-    {
-      id: 'guardar',
-      priority: 'complemento',
-      message:
-        'Depois de frias, você guarda em lata ou em pote fechado? Duram quantos dias crocantes?',
-      why: 'Bolacha sempre gera essa pergunta em quem faz pela primeira vez. Vira dica.',
-    },
-    {
-      id: 'historia',
-      priority: 'complemento',
-      message:
-        'Tem alguma lembrança ligada a essa bolachinha? De quem você aprendeu, para quem costuma fazer, em que ocasião. Uma ou duas frases já bastam.',
-      why: 'A folha não tem "A história". O livro é sobre as pessoas por trás de cada receita, e o subtítulo também pode sair dela.',
-    },
   ],
 
   'bolo-de-milho': [
@@ -185,41 +157,33 @@ const questions: Record<string, Question[]> = {
     {
       id: 'quantidades',
       priority: 'essencial',
-      path: 'ingredients.0.items.0',
+      path: 'ingredients.0.items.11',
       message:
-        'No bolo salgado do caderno, quanto vai de peito de frango? E de cebola, alho, pimentão e palmito, se você lembrar (1 cebola, 2 dentes, meio pimentão, 1 vidro...). Se for tudo no olho, me fala que fica assim.',
-      why: 'Seis itens do recheio estão sem medida. "No olho" também é resposta: aí ficam como estão.',
+        'No bolo salgado, e o palmito, quanto vai, mais ou menos (1 vidro?)? Se for no olho, fica assim.',
+      why: 'Frango, cebola, alho e pimentão já têm medida; o palmito ficou sem.',
     },
     {
       id: 'pao',
       priority: 'essencial',
       path: 'ingredients.1.items.0',
       message:
-        'Quanto vai de pão de forma, 1 pacote, 2? Tira a casca? E o pão vai seco ou você umedece com alguma coisa, leite ou o caldo do frango?',
+        'O pão vai seco ou você umedece com alguma coisa, leite ou o caldo do frango?',
       why: 'Pão seco ou umedecido muda o resultado do bolo; a montagem não diz nada sobre isso.',
-    },
-    {
-      id: 'maionese',
-      priority: 'essencial',
-      path: 'ingredients.1.items.1',
-      message:
-        'A maionese é de pote ou caseira? Quanto vai, mais ou menos?',
-      why: 'Maionese sem tipo nem quantidade. Se for caseira, pode até virar um grupo de ingredientes.',
     },
     {
       id: 'montagem',
       priority: 'essencial',
       path: 'steps.6',
-      message:
-        'Monta em qual forma ou travessa? E a camada de cima, a última, é de pão, de maionese ou de frango?',
-      why: 'O passo 7 diz "até acabar", sem a forma nem como termina.',
+      message: 'Monta em qual forma ou travessa?',
+      why: 'A montagem não diz onde o bolo é montado, e o tamanho decide quantas camadas saem.',
     },
     {
       id: 'final',
       priority: 'essencial',
+      path: 'steps.7',
       message:
-        'Depois de montado, vai para a geladeira? Quanto tempo antes de servir? E leva alguma coisa por cima, batata palha, ovo, azeitona?',
-      why: 'A receita para na montagem. Falta o último passo: descanso e acabamento.',
+        'Depois de montado, vai para a geladeira? Quanto tempo antes de servir?',
+      why: 'A receita termina na batata palha; falta o descanso antes de servir.',
     },
     {
       id: 'pressao',
@@ -532,20 +496,12 @@ const questions: Record<string, Question[]> = {
 
   'torta-paulista': [
     {
-      id: 'assadeira',
-      priority: 'essencial',
-      path: 'steps.1',
-      message:
-        'Na torta paulista, qual o tamanho da assadeira que você usa? E unta com o quê, óleo e farinha?',
-      why: 'A massa é mole e vai em duas camadas: o tamanho da assadeira decide a espessura e o tempo de forno.',
-    },
-    {
       id: 'recheio',
       priority: 'essencial',
       path: 'ingredients.1.items.0',
       message:
-        'Quanto vai de mussarela e de presunto, mais ou menos? E quantos tomates?',
-      why: 'O recheio está como "1 camada de" cada coisa, sem quantidade.',
+        'Na torta paulista, os 200 g são de cada um, 200 g de queijo e 200 g de presunto? E quantos tomates vão?',
+      why: 'Entrou como cerca de 200 g de cada; se for 200 g no total, muda o recheio. O tomate segue sem quantidade.',
     },
     {
       id: 'medidas',

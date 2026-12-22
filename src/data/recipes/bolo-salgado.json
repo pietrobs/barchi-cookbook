@@ -10,12 +10,12 @@
     {
       "group": "Recheio",
       "items": [
-        "Peito de frango",
+        "1 peito de frango",
         "Um pouco de pimenta do reino",
         "Um pouco de manteiga",
-        "Cebola",
-        "Alho",
-        "Pimentão",
+        "1 cebola",
+        "2 dentes de alho",
+        "Meio pimentão",
         "Água",
         "2 folhas de louro",
         "1 caldo de galinha",
@@ -29,8 +29,9 @@
     {
       "group": "Montagem",
       "items": [
-        "Pão de forma",
-        "Maionese"
+        "1 pacote de pão de forma, com casca",
+        "Cerca de 5 colheres generosas de maionese de pote",
+        "Batata palha, para cobrir"
       ]
     }
   ],
@@ -41,6 +42,7 @@
     "Tire a carne, desfie e coloque novamente na panela.",
     "Acrescente bastante cheiro-verde, a azeitona picada, o palmito picado, o copo de leite e as 2 colheres cheias de molho de tomate. Deixe ferver.",
     "Prove o tempero e deixe esfriar.",
-    "Monte em camadas: uma de pão de forma, uma de maionese e uma de frango, até acabar."
+    "Monte em camadas: uma de pão de forma (não precisa tirar a casca), uma de maionese e uma de frango, até acabar.",
+    "Termine com uma camada de pão e uma de maionese, cubra com batata palha e decore."
   ]
 }

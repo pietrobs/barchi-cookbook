@@ -5,6 +5,7 @@
   "category": "Café da tarde",
   "from": "Sirlene Barchi",
   "cookTime": "30 minutos",
+  "yield": "muitas bolachinhas",
   "intro": "Nata, ovo, açúcar e amido de milho, misturados na mão e cortados no formato de nhoque. Só com amido de milho a massa vira sequilho; com metade de farinha de trigo, sai a bolacha crocante de que a família mais gosta.",
   "ingredients": [
     {
@@ -26,6 +27,9 @@
   ],
   "tips": [
     "Só com amido de milho, como está na receita, a bolacha sai sequilho.",
+    "Para deixar mais douradas, é só aumentar o tempo de forno.",
+    "Guarde em qualquer pote com tampa.",
     "O pulo do gato, nas palavras da Sirlene: “Se você colocar metade da Maizena e metade da farinha de trigo, vai ficar crocante e não vai aparecer um sequilho.”"
-  ]
+  ],
+  "story": "Essa receita é feita sempre no Natal e algumas vezes no ano. Sempre fiz para as minhas filhas; hoje faço para o meu neto, e ele adora."
 }

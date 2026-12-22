@@ -25,22 +25,23 @@ Bolo leve e aerado: massa base de gemas com suco e raspas de laranja, e um meren
 ## Modo de preparo
 
 1. Preaqueça o forno a 160 graus e separe uma forma de 18 cm de diâmetro, com furo central e 9 cm de altura, sem untar.
-2. Separe as claras das gemas.
-3. Numa tigela, misture as gemas com os 30 g de açúcar até obter uma mistura homogênea.
-4. Adicione o óleo, o suco e as raspas de laranja, misturando bem.
-5. Peneire a farinha de trigo, o amido de milho e o fermento e incorpore à mistura líquida até obter uma massa lisa e homogênea.
-6. Na batedeira, bata as claras até começarem a espumar.
-7. Adicione os 70 g de açúcar aos poucos, em 3 etapas, e bata até obter um merengue brilhante, com picos firmes, mas ainda flexíveis.
-8. Incorpore o merengue à massa base em 3 etapas, com movimentos delicados de baixo para cima, para preservar o volume. Misture só até obter uma massa uniforme, leve e aerada.
-9. Despeje a massa na forma, distribuindo-a por igual.
-10. Leve ao forno por aproximadamente 25 minutos, ou até o bolo estar assado. O tempo pode variar conforme o forno.
-11. Ao retirar do forno, vire a forma imediatamente e deixe esfriar de cabeça para baixo por aproximadamente 90 minutos, ou até o bolo estar completamente frio.
-12. Desenforme com cuidado, passando uma espátula fina pelas laterais e pelo centro, se necessário.
+2. Separe as claras das gemas e, numa tigela, misture as gemas com os 30 g de açúcar até obter uma mistura homogênea.
+3. Adicione o óleo, o suco e as raspas de laranja e misture bem. Peneire por cima a farinha de trigo, o amido de milho e o fermento e incorpore até obter uma massa lisa e homogênea.
+4. Na batedeira, bata as claras até começarem a espumar.
+5. Adicione os 70 g de açúcar aos poucos, em 3 etapas, e bata até obter um merengue brilhante, com picos firmes, mas ainda flexíveis.
+6. Incorpore o merengue à massa base em 3 etapas, com movimentos delicados de baixo para cima, para preservar o volume. Misture só até obter uma massa uniforme, leve e aerada.
+7. Despeje a massa na forma, distribuindo-a por igual.
+8. Leve ao forno por aproximadamente 25 minutos, ou até o bolo estar assado. O tempo pode variar conforme o forno.
+9. Ao retirar do forno, vire a forma imediatamente e deixe esfriar de cabeça para baixo por aproximadamente 90 minutos, ou até o bolo estar completamente frio.
+10. Desenforme com cuidado, passando uma espátula fina pelas laterais e pelo centro, se necessário.
 
 ## Dicas
 
 - A forma vai sem untar porque a massa precisa aderir às paredes para crescer.
-- Esfriar o bolo de cabeça para baixo ajuda a evitar que ele murche depois de sair do forno.
+
+## Complementos da família
+
+- 22/12/2026 · Pietro (comentário cmvctvojj71e): pode encurtar: passos 2 a 5 viram dois e sai a dica que repetia o passo de esfriar de cabeça para baixo.
 
 ## Texto original
 

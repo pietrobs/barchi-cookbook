@@ -983,7 +983,12 @@
     "author": "adicionar-receita",
     "body": "O caderno não diz quanto peito de frango vai (nem cebola, alho, pimentão e palmito). Tem as medidas? Se é \"a olho\", deixo assim.",
     "at": "2026-10-02T00:50:51.249Z",
-    "replies": []
+    "replies": [],
+    "resolved": {
+      "by": "revisar-livro",
+      "at": "2026-12-22T03:01:43.656Z",
+      "note": "Resposta da família (22/12): 1 peito de frango, 1 cebola, 2 dentes de alho, meio pimentão. O palmito segue sem medida (pergunta em questions.ts)."
+    }
   },
   {
     "id": "cmuq8yl8f3t2",
@@ -1022,7 +1027,13 @@
     "author": "adicionar-receita",
     "body": "Falta o fim: o bolo vai para a geladeira antes de servir? Tem cobertura ou decoração? Rende quantas porções? E, se houver uma memória desse bolo (aniversários, quem fazia), dá para incluir \"A história\".",
     "at": "2026-10-02T00:50:52.105Z",
-    "replies": []
+    "replies": [
+      {
+        "author": "revisar-livro",
+        "body": "Resposta parcial (22/12): a última camada é pão, maionese e batata palha, mais decoração (passo 8 novo). Ainda faltam: geladeira e tempo antes de servir, rendimento e a história.",
+        "at": "2026-12-22T03:01:43.868Z"
+      }
+    ]
   },
   {
     "id": "cmuq980xorze",
@@ -1434,7 +1445,12 @@
     "author": "adicionar-receita",
     "body": "A folha sai em 74%, o mínimo: letra pequena para ler bem. O peso está nos 12 passos, longos como no original. Proposta: juntar os passos 2 a 5 em dois (separar os ovos e misturar gemas e açúcar; juntar líquidos e secos) e tirar a 2ª dica, que só explica o passo 11. A receita não muda, só fica mais curta. Pode?",
     "at": "2026-10-17T20:07:23.647Z",
-    "replies": []
+    "replies": [],
+    "resolved": {
+      "by": "revisar-livro",
+      "at": "2026-12-22T03:01:43.225Z",
+      "note": "Aprovado pela família (22/12): passos 2 a 5 viraram 2 e 3, e saiu a dica de esfriar de cabeça para baixo. A folha passou de 74% para 76%."
+    }
   },
   {
     "id": "cmvctvorqanw",
@@ -1474,7 +1490,12 @@
     "author": "adicionar-receita",
     "body": "É receita de café da manhã, mas o livro não tem essa parte; entrou em \"Café da tarde\", a mais próxima. Se preferir outra parte, é só falar.",
     "at": "2026-10-17T20:07:24.807Z",
-    "replies": []
+    "replies": [],
+    "resolved": {
+      "by": "revisar-livro",
+      "at": "2026-12-22T03:01:43.440Z",
+      "note": "Decisão da família (22/12): fica em Café da tarde."
+    }
   },
   {
     "id": "cmvctvpnsfym",
@@ -1518,7 +1539,12 @@
     "author": "adicionar-receita",
     "body": "Veio como \"Alice e Adirlei Barchi\". Essa Alice é a Alice Paula Barchi do doce de amendoim? Se for, uso \"Alice Paula Barchi e Adirlei Barchi\" para o nome ficar igual no sumário.",
     "at": "2026-10-17T20:07:25.973Z",
-    "replies": []
+    "replies": [],
+    "resolved": {
+      "by": "revisar-livro",
+      "at": "2026-12-22T03:01:43.013Z",
+      "note": "Resposta da família (22/12): não é a Alice Paula. Esta Alice é a esposa do Adirlei; o nome fica \"Alice e Adirlei Barchi\"."
+    }
   },
   {
     "id": "cmvctvqk5y2i",
@@ -1585,7 +1611,12 @@
     "author": "revisar-livro",
     "body": "A parte Bebidas agora tem receita (chocolate quente da Sophia), mas não tem epígrafe: o divisor sai só com título e subtítulo. Proposta, na voz das outras: \"Em dia frio, ninguém ia embora antes da segunda caneca.\" Pode ser essa ou outra frase da família.",
     "at": "2026-10-17T20:07:39.512Z",
-    "replies": []
+    "replies": [],
+    "resolved": {
+      "by": "revisar-livro",
+      "at": "2026-12-22T03:01:42.574Z",
+      "note": "Decisão da família (22/12): mantida a frase proposta. Epígrafe de Bebidas em src/data/parts.ts."
+    }
   },
   {
     "id": "cmvctw108nwx",
@@ -1594,6 +1625,11 @@
     "author": "revisar-livro",
     "body": "Nomes em formatos novos no sumário: \"Maria Barchi (Tia Leninha)\" (com apelido entre parênteses) e \"Alice e Adirlei Barchi\" (duas pessoas). Os outros são nome e sobrenome. Padrão proposto: \"Maria Barchi (tia Leninha)\", com tia minúsculo como nas histórias, e Alice com o nome completo igual ao do doce de amendoim, se for a mesma (ver dúvida em croquetes-de-milho). Qual padrão vocês querem?",
     "at": "2026-10-17T20:07:39.800Z",
-    "replies": []
+    "replies": [],
+    "resolved": {
+      "by": "revisar-livro",
+      "at": "2026-12-22T03:01:42.798Z",
+      "note": "Decisão da família (22/12): fica \"Maria Barchi (tia Leninha)\", tia minúsculo. Alice Paula Barchi é a do doce de amendoim; a Alice dos croquetes é outra pessoa, esposa do Adirlei, então \"Alice e Adirlei Barchi\" fica como está."
+    }
   }
 ]

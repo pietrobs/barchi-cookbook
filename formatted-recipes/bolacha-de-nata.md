@@ -5,6 +5,7 @@ subtitle: Tem quem goste das mais douradas, outros das mais brancas
 category: Café da tarde
 from: Sirlene Barchi
 cookTime: 30 minutos
+yield: muitas bolachinhas
 ---
 
 ## Introdução
@@ -30,7 +31,13 @@ Nata, ovo, açúcar e amido de milho, misturados na mão e cortados no formato d
 ## Dicas
 
 - Só com amido de milho, como está na receita, a bolacha sai sequilho.
+- Para deixar mais douradas, é só aumentar o tempo de forno.
+- Guarde em qualquer pote com tampa.
 - O pulo do gato, nas palavras da Sirlene: “Se você colocar metade da Maizena e metade da farinha de trigo, vai ficar crocante e não vai aparecer um sequilho.”
+
+## A história
+
+Essa receita é feita sempre no Natal e algumas vezes no ano. Sempre fiz para as minhas filhas; hoje faço para o meu neto, e ele adora.
 
 ## Complementos da família
 
@@ -38,6 +45,7 @@ Nata, ovo, açúcar e amido de milho, misturados na mão e cortados no formato d
 - 01/10/2026 · Pietro (comentário cmuq8h3n2jgt): o nome é “Bolachinha”.
 - 01/10/2026 · Pietro (comentário cmuq8ifm80v5): subtítulo: “tem quem goste das mais douradas, outros das mais brancas”.
 - 01/10/2026 · Pietro (comentários cmuq8kbbdt86, cmuq8lwfxap3, cmuq8mbldz5v, cmuq8ncbb1gx): no livro, “Maizena” vira “amido de milho”.
+- 22/12/2026 · Pietro (respostas da família, mandadas pela esposa): o que muda entre mais dourada e mais branca é o tempo de forno; dá muitas bolachinhas; guardar em qualquer pote com tampa; história do Natal, das filhas e do neto. As medidas (pacote de amido e copo) continuam pendentes.
 
 ## Texto original
 

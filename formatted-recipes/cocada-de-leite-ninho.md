@@ -3,7 +3,7 @@ slug: cocada-de-leite-ninho
 title: Cocada de leite Ninho
 subtitle: Nasceu junto com os terços da família
 category: Doces
-from: Maria Barchi (Tia Leninha)
+from: Maria Barchi (tia Leninha)
 ---
 
 ## Introdução

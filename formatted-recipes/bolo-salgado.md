@@ -15,12 +15,12 @@ Bolo salgado frio, montado em camadas de pão de forma, maionese e frango. O rec
 
 ### Recheio
 
-- Peito de frango
+- 1 peito de frango
 - Um pouco de pimenta do reino
 - Um pouco de manteiga
-- Cebola
-- Alho
-- Pimentão
+- 1 cebola
+- 2 dentes de alho
+- Meio pimentão
 - Água
 - 2 folhas de louro
 - 1 caldo de galinha
@@ -32,8 +32,9 @@ Bolo salgado frio, montado em camadas de pão de forma, maionese e frango. O rec
 
 ### Montagem
 
-- Pão de forma
-- Maionese
+- 1 pacote de pão de forma, com casca
+- Cerca de 5 colheres generosas de maionese de pote
+- Batata palha, para cobrir
 
 ## Modo de preparo
 
@@ -43,12 +44,14 @@ Bolo salgado frio, montado em camadas de pão de forma, maionese e frango. O rec
 4. Tire a carne, desfie e coloque novamente na panela.
 5. Acrescente bastante cheiro-verde, a azeitona picada, o palmito picado, o copo de leite e as 2 colheres cheias de molho de tomate. Deixe ferver.
 6. Prove o tempero e deixe esfriar.
-7. Monte em camadas: uma de pão de forma, uma de maionese e uma de frango, até acabar.
+7. Monte em camadas: uma de pão de forma (não precisa tirar a casca), uma de maionese e uma de frango, até acabar.
+8. Termine com uma camada de pão e uma de maionese, cubra com batata palha e decore.
 
 ## Complementos da família
 
 - 02/10/2026 · Pietro (comentário cmuq8yklb3oa): a palavra ilegível é “pomarola”, molho de tomate; usar apenas “molho de tomate”.
 - 02/10/2026 · Pietro (comentário cmuq8ykt8hnv): o pão da montagem fica só “pão de forma”.
+- 22/12/2026 · Pietro (respostas da família, mandadas pela esposa): 1 peito de frango, 1 cebola, 2 dentes de alho, meio pimentão; 1 pacote de pão de forma, sem tirar a casca; maionese de pote, umas 5 colheres generosas; a última camada é pão, maionese e batata palha, mais decoração.
 
 ## Texto original
 

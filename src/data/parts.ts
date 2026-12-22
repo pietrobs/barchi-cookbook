@@ -64,6 +64,7 @@ export const categoryParts: Record<string, PartMeta> = {
   Bebidas: {
     title: 'Bebidas',
     subtitle: 'Do café passado na hora ao que só aparecia em festa.',
+    epigraph: 'Em dia frio, ninguém ia embora antes da segunda caneca.',
   },
   Festas: {
     title: 'Festas',
