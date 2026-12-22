@@ -11,7 +11,7 @@ const book = {
   epigraph:
     'Tem comida que a gente reconhece pelo cheiro antes mesmo de chegar à mesa.',
   signature: 'Família Barchi',
-  year: new Date().getFullYear(),
+  year: 2027,
   /** The sentence the book ends on, split so the signature can be set apart. */
   closing: {
     text: 'Que estas receitas continuem passando de mão em mão, de mesa em mesa e de geração em geração.',
