@@ -1,0 +1,42 @@
+/*
+ * Livro de família: the cream page of a book handed down, with a navy ink
+ * that older eyes read more easily than brown on beige. Libre Caslon Text
+ * for titles (the classic book face, in its sturdier text cut: the display
+ * cut is too thin for older eyes), Literata for the text (designed for long
+ * reading, open shapes, tall x-height).
+ */
+
+:root[data-identity='familia'] {
+  --color-page: #f5eedf;
+  --color-ink: #1f2a3a;
+  --color-ink-muted: #4a5568;
+  --color-accent: #2f4f75;
+  --color-accent-contrast: #f5eedf;
+  --color-rule: rgba(31, 42, 58, 0.26);
+  --color-panel: rgba(47, 79, 117, 0.07);
+
+  --cover-page: #22385a;
+  --cover-ink: #f3ead6;
+  --cover-ink-muted: #ddd2ba;
+  --cover-accent: #e9dcbb;
+  --cover-rule: rgba(243, 234, 214, 0.5);
+
+  --font-display: 'Libre Caslon Text', Georgia, serif;
+  --font-body: 'Literata', Georgia, serif;
+  --font-accent: var(--font-display);
+
+  --size-recipe-title: 36pt;
+  --size-cover-title: 48pt;
+  --weight-display: 400;
+  --radius: 1mm;
+}
+
+:root[data-identity='familia'] .page--cover .cover__title {
+  font-weight: 400;
+}
+
+:root[data-identity='familia'] .page--cover .cover__author,
+:root[data-identity='familia'] .page--cover .cover__year {
+  font-family: var(--font-body);
+  font-weight: 600;
+}

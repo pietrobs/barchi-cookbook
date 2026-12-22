@@ -1,6 +1,7 @@
 import { lazy, Suspense } from 'react'
 
 import Book from '~/components/Book'
+import IdentityPicker from '~/ui/IdentityPicker'
 import PrintButton from '~/ui/PrintButton'
 
 /* Comments need the dev server to save, so they stay out of the build. */
@@ -16,6 +17,7 @@ const Questions = import.meta.env.DEV
 const App = () => (
   <>
     <PrintButton />
+    <IdentityPicker />
     <Book />
     {Comments ? (
       <Suspense>

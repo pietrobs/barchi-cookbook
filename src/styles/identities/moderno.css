@@ -1,0 +1,55 @@
+/*
+ * Moderno e claro: the bright, airy page of today's chef books. DM Serif
+ * Display for titles (a high-contrast serif, elegant at large sizes only),
+ * Atkinson Hyperlegible for the text, a face drawn for readers with low
+ * vision: every letter shaped so it cannot be mistaken for another
+ * (I, l, 1; O, 0; b, d). Near-white paper, near-black ink, terracotta.
+ */
+
+:root[data-identity='moderno'] {
+  --color-page: #fcfbf8;
+  --color-ink: #1d1b19;
+  --color-ink-muted: #545049;
+  --color-accent: #a8432a;
+  --color-accent-contrast: #fcfbf8;
+  --color-rule: rgba(29, 27, 25, 0.22);
+  --color-panel: rgba(168, 67, 42, 0.06);
+  --page-texture: none;
+
+  --cover-page: #a8432a;
+  --cover-ink: #fff8f1;
+  --cover-ink-muted: #f6e3d6;
+  --cover-accent: #fff1e4;
+  --cover-rule: rgba(255, 248, 241, 0.55);
+  --cover-texture: none;
+
+  --font-display: 'DM Serif Display', Georgia, serif;
+  --font-body: 'Atkinson Hyperlegible', system-ui, sans-serif;
+  --font-accent: var(--font-display);
+
+  --size-recipe-title: 40pt;
+  --size-cover-title: 56pt;
+  --weight-display: 400;
+  --radius: 3mm;
+}
+
+/* A clean page: no inner border, no dashed boxes. */
+:root[data-identity='moderno'] .page::after {
+  display: none;
+}
+
+:root[data-identity='moderno'] .ingredients {
+  border: 0;
+}
+
+:root[data-identity='moderno'] .page--cover .cover__title {
+  font-weight: 400;
+  text-transform: none;
+}
+
+/* The display face has a single weight: the cover's bold must not fake one. */
+:root[data-identity='moderno'] .page--cover .cover__author,
+:root[data-identity='moderno'] .page--cover .cover__year {
+  font-family: var(--font-body);
+  font-weight: 700;
+}

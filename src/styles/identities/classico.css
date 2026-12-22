@@ -1,0 +1,42 @@
+/*
+ * Clássico editorial: the warm ivory page and soft serif of the great
+ * hardback cookbooks. Fraunces for titles (soft, rounded serifs, generous
+ * at large sizes), Source Serif 4 for the text (tall x-height, sturdy
+ * strokes that survive a home printer). Burgundy as the only colour.
+ */
+
+:root[data-identity='classico'] {
+  --color-page: #f8f2e7;
+  --color-ink: #2a1f17;
+  --color-ink-muted: #5e4c3c;
+  --color-accent: #8a2f23;
+  --color-accent-contrast: #f8f2e7;
+  --color-rule: rgba(42, 31, 23, 0.28);
+  --color-panel: rgba(138, 47, 35, 0.07);
+  --page-texture: none;
+
+  --cover-page: #6e2219;
+  --cover-ink: #f8eedc;
+  --cover-ink-muted: #ecdcc0;
+  --cover-accent: #f1dfbd;
+  --cover-rule: rgba(248, 238, 220, 0.5);
+  --cover-texture: none;
+
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Source Serif 4', Georgia, serif;
+  --font-accent: var(--font-display);
+
+  --size-recipe-title: 38pt;
+  --size-cover-title: 52pt;
+  --weight-display: 600;
+  --radius: 1.5mm;
+}
+
+:root[data-identity='classico'] .recipe__title,
+:root[data-identity='classico'] .part__title,
+:root[data-identity='classico'] .toc__title,
+:root[data-identity='classico'] .letter__title,
+:root[data-identity='classico'] .album__title {
+  font-variation-settings: 'SOFT' 50, 'WONK' 0;
+  letter-spacing: -0.01em;
+}

@@ -1,0 +1,100 @@
+/*
+ * Shared legibility layer for every alternative identity (`data-identity`
+ * on <html>). The current look, with no attribute, is left exactly as is.
+ *
+ * Written for older readers, after clear-print guidance (CNIB, APH, HHS):
+ * - body text at 12pt and up, on a face with a tall x-height;
+ * - no handwriting script anywhere: stories, names and captions in a text face;
+ * - no light grey: muted text still reads at about 7:1 on the page;
+ * - small labels bigger and less spaced out, all caps only for short labels;
+ * - leading near 150% of the point size;
+ * - bigger step numbers, so the eye finds its place again after looking away.
+ */
+
+:root[data-identity] {
+  --size-body: 12pt;
+  --leading-body: 1.5;
+  --size-eyebrow: 9.5pt;
+  --tracking-eyebrow: 0.08em;
+  --step-marker-size: 30px;
+  --rule-weight: 1px;
+}
+
+/* Every slot the current look sets in a script now sets in the display face,
+   italic, at a size that reads on its own. */
+:root[data-identity] .cover__kicker,
+:root[data-identity] .cover__subtitle,
+:root[data-identity] .opening__note,
+:root[data-identity] .part__epigraph,
+:root[data-identity] .part__subtitle,
+:root[data-identity] .recipe__subtitle {
+  font-family: var(--font-display);
+  font-size: 15pt;
+  font-style: italic;
+  line-height: 1.35;
+}
+
+:root[data-identity] .recipe__from {
+  font-family: var(--font-body);
+  font-size: 12pt;
+  line-height: 1.4;
+}
+
+:root[data-identity] .recipe__from strong {
+  font-weight: 700;
+}
+
+/* The story is the heart of the page: roman text, never italic or script, a
+   touch larger than the recipe itself. */
+:root[data-identity] .story__text {
+  font-family: var(--font-body);
+  font-size: 12.5pt;
+  font-style: normal;
+  line-height: 1.55;
+}
+
+:root[data-identity] .photo__caption {
+  font-family: var(--font-body);
+  font-size: 12pt;
+  line-height: 1.4;
+}
+
+:root[data-identity] .closing__signature,
+:root[data-identity] .letter__signature {
+  font-family: var(--font-display);
+  font-size: 18pt;
+  font-style: italic;
+}
+
+:root[data-identity] .letter__body {
+  font-size: 13pt;
+  line-height: 1.6;
+}
+
+/* Step numbers: bigger, in lining figures, easy to land on. */
+:root[data-identity] .steps__item::before {
+  border-radius: 50%;
+  font-family: var(--font-body);
+  font-size: 13pt;
+  font-variant-numeric: lining-nums;
+  font-weight: 700;
+}
+
+:root[data-identity] .steps__item + .steps__item {
+  margin-top: 1mm;
+}
+
+/* Quantities and labels read as figures that line up, not old-style. */
+:root[data-identity] .ingredients__item,
+:root[data-identity] .toc__page,
+:root[data-identity] .page__folio {
+  font-variant-numeric: lining-nums;
+}
+
+:root[data-identity] .toc__item {
+  font-size: 12pt;
+}
+
+:root[data-identity] .ingredients {
+  border-style: solid;
+}

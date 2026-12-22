@@ -193,3 +193,17 @@ repinta sozinho.
   que sobra é cortado e não reflui. Paginação de uma receita em duas folhas
   ainda não existe.
 - **Medidas em mm e pt** no livro, px apenas nos controles de tela.
+
+## Identidades visuais
+
+O seletor "Visual", no canto superior esquerdo (só na tela), troca o visual do
+livro inteiro. "Atual" é o visual aprovado; as outras três foram pensadas para
+leitores idosos (texto a partir de 12pt, nenhuma letra cursiva, contraste alto):
+
+- **Clássico editorial**: Fraunces + Source Serif 4, papel marfim, bordô.
+- **Moderno e claro**: DM Serif Display + Atkinson Hyperlegible, papel branco, terracota.
+- **Livro de família**: Libre Caslon Text + Literata, papel creme, azul-marinho.
+
+A escolha fica na URL (`?identidade=classico`, `moderno`, `familia`) e vale
+também para o PDF: `BOOK_URL="http://localhost:4173/?identidade=familia" pnpm pdf`.
+Os estilos ficam em `src/styles/identities/`.
