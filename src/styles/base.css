@@ -421,11 +421,15 @@ body {
 }
 
 .steps__item::before {
-  display: flex;
+  display: block;
+  box-sizing: border-box;
   width: var(--step-marker-size);
   height: var(--step-marker-size);
-  align-items: center;
-  justify-content: center;
+  /* The digit's cap top sits half of the free space down, so the digit (as
+     tall as a capital) is centred whatever the face: `cap` is the face's own
+     capital height, and the trim below drops the space above and below it. */
+  padding-top: calc((var(--step-marker-size) - 1cap) / 2);
+  text-align: center;
   border-radius: var(--radius);
   background: var(--color-accent);
   color: var(--color-accent-contrast);
@@ -437,6 +441,14 @@ body {
      circle and push it off centre. */
   line-height: 1;
   font-variant-numeric: lining-nums tabular-nums;
+  /* Each face reserves its own space above and below the digits: without the
+     trim the number sat high in the circle. */
+  text-box: trim-both cap alphabetic;
+  /* Centre the circle on the first line of the step, not on its top edge:
+     half the difference between the line and the circle, up or down. */
+  margin-top: calc(
+    (var(--size-body) * var(--leading-body) - var(--step-marker-size)) / 2
+  );
 }
 
 .tips {
