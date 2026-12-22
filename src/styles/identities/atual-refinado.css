@@ -1,0 +1,64 @@
+/*
+ * Atual, com fontes novas: the approved look as it is (palette, paper,
+ * borders, sprigs, layout) with only the type redone for older readers.
+ *
+ * - Newsreader replaces all three faces. One family, cut in optical sizes:
+ *   at title sizes it is an elegant old-style serif, like the Cormorant it
+ *   replaces but with sturdy strokes; at text sizes it opens up, with a tall
+ *   x-height. Lora and the Caveat script are gone.
+ * - Every slot that was handwriting (subtitles, names, captions, stories)
+ *   is now a real text face: italic for the short lines, roman for stories.
+ * - Muted text one step darker, so it still reads on the beige paper.
+ *
+ * Sizes, leading and step markers come from the shared `legivel.css`.
+ */
+
+:root[data-identity='atual-refinado'] {
+  --color-ink: #33261b;
+  --color-ink-muted: #6b5a46;
+
+  --font-display: 'Newsreader', Georgia, serif;
+  --font-body: 'Newsreader', Georgia, serif;
+  --font-accent: var(--font-display);
+
+  --size-body: 12.5pt;
+  --weight-display: 500;
+}
+
+/* Titles in the display optical size: fine detail, but strokes that print. */
+:root[data-identity='atual-refinado'] .recipe__title,
+:root[data-identity='atual-refinado'] .part__title,
+:root[data-identity='atual-refinado'] .toc__title,
+:root[data-identity='atual-refinado'] .letter__title,
+:root[data-identity='atual-refinado'] .album__title,
+:root[data-identity='atual-refinado'] .opening__concept,
+:root[data-identity='atual-refinado'] .closing__text,
+:root[data-identity='atual-refinado'] .cover__title {
+  font-optical-sizing: auto;
+  letter-spacing: -0.005em;
+}
+
+/* The approved page keeps its dashed ingredient box. */
+:root[data-identity='atual-refinado'] .ingredients {
+  border-style: dashed;
+}
+
+/* Cover: same olive board; the title keeps its caps, at the new face's weight. */
+:root[data-identity='atual-refinado'] .page--cover .cover__title {
+  font-weight: 600;
+}
+
+/* Newsreader's regular is light on beige: a touch more weight for the text
+   and the italic lines, still far from bold. */
+:root[data-identity='atual-refinado'] .page {
+  font-weight: 460;
+}
+
+:root[data-identity='atual-refinado'] .recipe__subtitle,
+:root[data-identity='atual-refinado'] .part__subtitle,
+:root[data-identity='atual-refinado'] .part__epigraph,
+:root[data-identity='atual-refinado'] .opening__note,
+:root[data-identity='atual-refinado'] .cover__kicker,
+:root[data-identity='atual-refinado'] .cover__subtitle {
+  font-weight: 500;
+}

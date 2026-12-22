@@ -197,13 +197,14 @@ repinta sozinho.
 ## Identidades visuais
 
 O seletor "Visual", no canto superior esquerdo (só na tela), troca o visual do
-livro inteiro. "Atual" é o visual aprovado; as outras três foram pensadas para
+livro inteiro. "Atual" é o visual aprovado; as outras quatro foram pensadas para
 leitores idosos (texto a partir de 12pt, nenhuma letra cursiva, contraste alto):
 
+- **Atual, com fontes novas**: o visual atual (cores, papel, bordas), só com Newsreader no lugar de Cormorant, Lora e da letra cursiva.
 - **Clássico editorial**: Fraunces + Source Serif 4, papel marfim, bordô.
 - **Moderno e claro**: DM Serif Display + Atkinson Hyperlegible, papel branco, terracota.
 - **Livro de família**: Libre Caslon Text + Literata, papel creme, azul-marinho.
 
-A escolha fica na URL (`?identidade=classico`, `moderno`, `familia`) e vale
+A escolha fica na URL (`?identidade=atual-refinado`, `classico`, `moderno`, `familia`) e vale
 também para o PDF: `BOOK_URL="http://localhost:4173/?identidade=familia" pnpm pdf`.
 Os estilos ficam em `src/styles/identities/`.

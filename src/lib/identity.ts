@@ -7,6 +7,7 @@
 
 export const identities = [
   { id: 'atual', name: 'Atual' },
+  { id: 'atual-refinado', name: 'Atual, com fontes novas' },
   { id: 'classico', name: 'Clássico editorial' },
   { id: 'moderno', name: 'Moderno e claro' },
   { id: 'familia', name: 'Livro de família' },
