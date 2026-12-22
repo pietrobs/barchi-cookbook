@@ -33,6 +33,18 @@ export const ancestors: {
   ],
 }
 
+/**
+ * Grisanto and Tereza together, on a sheet of its own right before their
+ * separate portraits. A wide picture, printed across the whole sheet.
+ */
+export const couple: { title: string; photograph: Photograph } = {
+  title: 'Grisanto e Tereza',
+  photograph: {
+    src: 'images/familia/casal.jpeg',
+    caption: 'Grisanto Barchi e Tereza Renzi Barchi',
+  },
+}
+
 /** The message that closes Part 1 and hands the book over to the reader. */
 export const letter = {
   eyebrow: 'Mensagem de abertura',

@@ -1,7 +1,7 @@
 import { Fragment } from 'react'
 
 import book from '~/data/book'
-import { albumNote, ancestors, photographs } from '~/data/family'
+import { albumNote, ancestors, couple, photographs } from '~/data/family'
 import ClosingPage from '~/components/ClosingPage'
 import Cover from '~/components/Cover'
 import LetterPage from '~/components/LetterPage'
@@ -26,6 +26,23 @@ const render = (page: PrintedPage) => {
       return <TableOfContents folio={page.folio} />
     case 'part':
       return <PartDivider folio={page.folio} part={page.part} />
+    case 'couple':
+      return (
+        <PhotoPage
+          anchors={{
+            scope: 'family',
+            root: 'couple',
+            title: 'couple.title',
+            photo: () => 'couple.photograph',
+          }}
+          eyebrow="Nossa família"
+          folio={page.folio}
+          photographs={[couple.photograph]}
+          runningHead={`${book.shortTitle} · Nossa família`}
+          title={couple.title}
+          variant="portrait"
+        />
+      )
     case 'ancestors':
       return (
         <PhotoPage

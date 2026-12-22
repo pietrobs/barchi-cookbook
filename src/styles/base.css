@@ -627,6 +627,12 @@ body {
   object-fit: contain;
 }
 
+/* A single picture, like the wide portrait of the couple, takes the whole
+   width of the sheet instead of half of the two-column grid. */
+.album--single .album__grid {
+  grid-template-columns: 1fr;
+}
+
 /* ---------- Letter ---------- */
 
 .letter {

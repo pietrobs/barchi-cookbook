@@ -85,7 +85,13 @@ const PhotoPage = ({
 }: PhotoPageProps) => (
   <Page folio={folio} runningHead={runningHead} scope={anchors?.scope}>
     <div
-      className={variant === 'portrait' ? 'album album--portrait' : 'album'}
+      className={[
+        'album',
+        variant === 'portrait' && 'album--portrait',
+        photographs.length === 1 && 'album--single',
+      ]
+        .filter(Boolean)
+        .join(' ')}
       {...anchorAt(anchors?.scope, anchors?.root)}
     >
       <header className="album__header">
