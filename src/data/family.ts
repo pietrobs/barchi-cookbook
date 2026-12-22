@@ -53,7 +53,9 @@ export const albumNote =
 /**
  * Old photographs, printed as an album spread. An entry without `src` prints
  * an empty frame with its caption, a real slot to be filled later.
+ *
+ * Empty on purpose: the family decided (22/12/2026) to leave the album out of
+ * this edition and keep only the portraits above. With no entries, the album
+ * sheet is not printed; `albumNote` stays for a second edition.
  */
-export const photographs: Photograph[] = Array.from({ length: 6 }, () => ({
-  caption: '[DESCRIÇÃO]',
-}))
+export const photographs: Photograph[] = []
