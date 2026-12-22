@@ -17,6 +17,7 @@ import {
 import {
   byPagePosition,
   closestAnchor,
+  describePath,
   hasChanged,
   locate,
   parseKey,
@@ -80,53 +81,6 @@ const below = (located: Located | null): CSSProperties | undefined => {
 
   return { top: box.top + box.height + 8, left: Math.min(box.left, maxLeft) }
 }
-
-const FIELDS: Record<string, string> = {
-  album: 'fotografias',
-  albumNote: 'nota do álbum',
-  ancestors: 'antepassados',
-  caption: 'legenda',
-  closing: 'fechamento',
-  concept: 'conceito',
-  cookTime: 'cozimento',
-  difficulty: 'dificuldade',
-  epigraph: 'epígrafe',
-  from: 'de quem',
-  group: 'grupo',
-  image: 'foto',
-  ingredients: 'ingredientes',
-  intro: 'introdução',
-  items: 'item',
-  letter: 'carta',
-  note: 'nota',
-  paragraphs: 'parágrafo',
-  photographs: 'foto',
-  prepTime: 'preparo',
-  signature: 'assinatura',
-  source: 'origem',
-  steps: 'passo',
-  story: 'história',
-  subtitle: 'subtítulo',
-  tags: 'tags',
-  tips: 'dica',
-  title: 'título',
-  titleLines: 'título',
-  year: 'ano',
-  yield: 'rendimento',
-}
-
-/** `steps.1` -> "passo 2". */
-const describePath = (path?: string) =>
-  path
-    ? path
-        .split('.')
-        .map(segment =>
-          /^\d+$/.test(segment)
-            ? String(Number(segment) + 1)
-            : (FIELDS[segment] ?? segment),
-        )
-        .join(' ')
-    : 'folha inteira'
 
 const pageTitle = (comment: Comment, located: Located | null) =>
   located?.element

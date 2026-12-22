@@ -5,22 +5,26 @@
   "category": "Doces",
   "from": "Alice Paula Barchi",
   "source": "Do caderno de receitas, escrito à mão",
-  "intro": "Doce de panela com quatro ingredientes: leite condensado, leite e açúcar fervem juntos até o ponto de fio, e o amendoim torrado e triturado entra quando a calda já está bem grossa.",
+  "intro": "Doce de panela com quatro ingredientes: leite condensado, leite e açúcar fervem juntos até o ponto de fio, e o amendoim torrado e triturado entra quando a calda está quase engrossando. Vai ao fogo até o ponto de puxa-puxa e é cortado em quadrados ainda morno.",
   "ingredients": [
     {
       "items": [
         "1 lata de leite condensado",
         "2 e meio de leite",
         "6 copos de açúcar",
-        "500 g de amendoim torrado e triturado"
+        "500 g de amendoim torrado e triturado",
+        "Óleo para untar"
       ]
     }
   ],
   "steps": [
     "Numa panela grossa, coloque o leite condensado, o leite e o açúcar.",
     "Deixe ferver bem, até dar ponto de fio.",
-    "Quando estiver bem grosso, junte o amendoim e mexa bem.",
-    "Coloque numa assadeira untada, espere esfriar e corte do tamanho que quiser."
+    "Quando estiver quase engrossando, despeje o amendoim e mexa muito, até desgrudar da panela.",
+    "Dê o ponto num pirex com água: se estiver bem puxa-puxa, desligue o fogo e bata mais um pouco.",
+    "Coloque numa assadeira untada com óleo.",
+    "Ainda morno, corte em pedaços quadrados e deixe secar.",
+    "Guarde numa vasilha com tampa. Bom apetite!"
   ],
   "story": "Esta receita tem história, sabor, carinho e saudades de quem cozinhava sorrindo."
 }

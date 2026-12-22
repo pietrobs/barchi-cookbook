@@ -3,7 +3,7 @@ slug: pave-de-pessego
 title: Pavê de pêssego
 subtitle: Creme branco, bolacha champagne e pêssego, numa folha de agenda
 category: Doces
-from: Sirlene Barchi
+from: Flávia Barchi
 source: Anotada à mão numa agenda de 2004
 ---
 

@@ -17,3 +17,8 @@ o amendoim moído no
 liquidificador mexer bem
 coloque em assadeira
 untada.
+
+---
+
+Depois q tiver quase engrossando despeje o amendoim mexer muito até desgrudar da panela , dar ponto em um pirex com água ! Se estiver bem puxa puxa ! Desligar o fogo e bater mais um pouco .
+Colocar numa assadeira untada com óleo ! Ainda morno cortar em pedaços quadrados e deixar secar e guardar numa vazinha com tampa ! Boa apetite !

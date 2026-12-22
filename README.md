@@ -144,6 +144,22 @@ pnpm comments reopen <id>
 Escopos, caminhos e as regras que as skills seguem estão em
 `.claude/skills/revisar-livro/references/comentarios.md`.
 
+## Páginas das receitas
+
+Com `pnpm dev`, o botão do canto superior direito acompanha a rolagem: sobre
+uma folha de receita ele vira "Página da receita · <título>" e abre o que ainda
+falta perguntar a quem mandou a receita (`#duvidas/<slug>`); fora delas, abre a
+lista de todas (`#duvidas`). Não espelha os comentários: cada pergunta é uma
+mensagem pronta para mandar à pessoa, sem saudação, já que a conversa começa
+antes. Essenciais vêm primeiro (sem elas a receita não sai certa), depois os
+complementos (medida, rendimento, a história). Cada uma traz o "por que
+perguntar", que é nosso e nunca vai na mensagem, e um "Ver na folha" que volta
+ao livro no ponto exato.
+
+As perguntas moram em `src/data/questions.ts`. Chegou a resposta: aplique em
+`formatted-recipes/<slug>.md` e apague a pergunta. "Marcar enviada" fica só no
+navegador. Como os comentários, nada disso existe no build.
+
 ## Preenchendo a Parte 1
 
 `src/data/family.ts` é texto editorial, não código. `ancestors` abre a parte

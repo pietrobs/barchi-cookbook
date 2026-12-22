@@ -5,7 +5,7 @@
   "category": "Café da tarde",
   "from": "Shirley Barchi",
   "source": "Anotada numa agenda de 2004, com a assinatura da Shirley",
-  "intro": "Bolo de copo com coco e chocolate granulado na massa, de onde vem o nome. A cobertura de Nescau, margarina e açúcar vai ao fogo e, assim que levanta fervura, é despejada sobre o bolo ainda quente.",
+  "intro": "Bolo de copo com coco e chocolate granulado na massa, de onde vem o nome. A cobertura de achocolatado em pó, margarina e açúcar vai ao fogo e, assim que levanta fervura, é despejada sobre o bolo ainda quente.",
   "ingredients": [
     {
       "group": "Massa",
@@ -23,17 +23,17 @@
     {
       "group": "Cobertura",
       "items": [
-        "2 colheres de Nescau",
+        "2 colheres de achocolatado em pó",
         "2 colheres de margarina",
         "5 colheres de açúcar",
-        "Chocolate granulado e coco ralado para salpicar"
+        "Chocolate granulado e coco ralado a gosto, para salpicar"
       ]
     }
   ],
   "steps": [
     "Prepare a massa com os ingredientes e leve o bolo para assar.",
-    "Para a cobertura, leve ao fogo o Nescau, a margarina e o açúcar.",
+    "Para a cobertura, leve ao fogo o achocolatado em pó, a margarina e o açúcar.",
     "Assim que levantar fervura, despeje sobre o bolo ainda quente.",
-    "Salpique chocolate granulado e coco ralado."
+    "Salpique chocolate granulado e coco ralado a gosto."
   ]
 }

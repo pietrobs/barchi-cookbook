@@ -28,7 +28,7 @@ Massa doce de ovos, óleo e leite morno, crescida e trançada em trancinhas. Dep
 - 4 xícaras de açúcar
 - 3 xícaras de água
 - 4 folhas de figo
-- Canela
+- Canela em pó a gosto
 
 ## Modo de preparo
 
@@ -37,6 +37,10 @@ Massa doce de ovos, óleo e leite morno, crescida e trançada em trancinhas. Dep
 3. Depois, faça as trancinhas e leve para assar.
 4. Numa panela, faça a calda com o açúcar, a água, as folhas de figo e a canela. Tem que ser numa panela, porque as trancinhas vão sendo colocadas nela depois de assadas.
 5. Passe as trancinhas assadas na calda, volte-as para a assadeira e espere secar.
+
+## Complementos da família
+
+- 02/10/2026 · Pietro (comentário cmuq981klqq5): a canela é em pó, a gosto.
 
 ## Texto original
 

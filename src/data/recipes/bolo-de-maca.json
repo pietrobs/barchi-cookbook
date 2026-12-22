@@ -1,0 +1,38 @@
+{
+  "slug": "bolo-de-maca",
+  "title": "Bolo de maçã",
+  "subtitle": "A casca vai batida na massa, e a fruta, em pedacinhos",
+  "category": "Café da tarde",
+  "from": "Inês Barchi",
+  "difficulty": "fácil",
+  "intro": "Bolo de liquidificador com aveia e iogurte, em que a maçã entra duas vezes: a casca, picada, é batida com a massa, e a fruta, em pedacinhos com gotas de limão, é misturada no fim, antes de ir para a forma de buraco.",
+  "ingredients": [
+    {
+      "items": [
+        "2 maçãs grandes",
+        "1 xícara (chá) de açúcar",
+        "3 ovos",
+        "1/3 de azeite ou óleo",
+        "1 copinho pequeno de iogurte",
+        "1 xícara (chá) de aveia",
+        "1 xícara (chá) de farinha de trigo",
+        "1 colher (sopa) de fermento em pó",
+        "Umas gotas de limão"
+      ]
+    }
+  ],
+  "steps": [
+    "Descasque as maçãs.",
+    "Pique as cascas e coloque no liquidificador com os ovos, o açúcar e o 1/3 de azeite ou óleo. Bata bem.",
+    "Acrescente o copinho de iogurte e bata por no mínimo 5 minutos.",
+    "Acrescente a aveia e bata.",
+    "Coloque a farinha de trigo e bata só para misturar. Se a massa ficar muito fina, coloque mais farinha.",
+    "Coloque o fermento e misture bem.",
+    "Pique a maçã em pedacinhos, pingue umas gotas de limão e misture à massa pronta.",
+    "Despeje numa forma de buraco untada e leve para assar em forno preaquecido a 180 graus."
+  ],
+  "tips": [
+    "A Inês garante: “Se você gosta de elogios, faça esta receita e convide quem você quiser. Agradeço se me convidar também, pois assim o meu elogio será garantido.”",
+    "E avisa: “Como tudo na vida, por melhor que seja, tem algo ruim: nesta receita, depois que colocar para assar, tem que lavar o liquidificador.”"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "mousse-de-chocolate",
+  "title": "Mousse de chocolate",
+  "subtitle": "O doce oficial da janta de amigas",
+  "category": "Doces",
+  "from": "Marialice Barchi",
+  "difficulty": "fácil",
+  "intro": "Mousse de chocolate meio amargo com creme de leite, aerada com claras que passam rápido pelo banho-maria com o açúcar antes de ir para a batedeira. Fica algumas horas na geladeira antes de servir.",
+  "ingredients": [
+    {
+      "items": [
+        "4 barras de chocolate meio amargo",
+        "4 claras",
+        "2 colheres de açúcar",
+        "1 creme de leite"
+      ]
+    }
+  ],
+  "steps": [
+    "Derreta o chocolate e adicione o creme de leite.",
+    "Numa tigela em banho-maria, coloque as 4 claras com o açúcar e deixe até os gruminhos de açúcar se dissolverem. É rápido: não é para cozinhar, só esquentar, até o açúcar derreter.",
+    "Leve essa mesma tigela para a batedeira e bata até ficar firme.",
+    "Junte as claras ao chocolate devagar, em partes, mexendo devagar para não perder o ar.",
+    "Leve para gelar por 3 a 4 horas."
+  ],
+  "story": "Eu e umas amigas começamos a fazer, e virou o doce oficial da janta de amigas!"
+}

@@ -25,3 +25,15 @@ ser colocando as trancinhas
 depois de assadas. voltar
 a assadeira e esperar
 secar.
+
+---
+
+Pudim de leite condensado
+
+3 ovos
+2 latas de leite condensado
+2 latas de leite é a medida da lata de leite condensado
+
+bater tudo no liquidificador
+
+Calda: caramelizar para passar na forma, é um pudim que eu levo no terço da familia

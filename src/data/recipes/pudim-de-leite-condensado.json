@@ -1,0 +1,29 @@
+{
+  "slug": "pudim-de-leite-condensado",
+  "title": "Pudim de leite condensado",
+  "subtitle": "Duas latas de leite condensado e a mesma medida de leite",
+  "category": "Doces",
+  "from": "Neuza Barchi",
+  "intro": "Pudim de liquidificador com três ingredientes, o leite medido na própria lata do leite condensado, numa forma passada no caramelo.",
+  "ingredients": [
+    {
+      "group": "Pudim",
+      "items": [
+        "3 ovos",
+        "2 latas de leite condensado",
+        "2 latas (a mesma medida da lata de leite condensado) de leite"
+      ]
+    },
+    {
+      "group": "Calda",
+      "items": [
+        "Açúcar, para caramelizar"
+      ]
+    }
+  ],
+  "steps": [
+    "Bata no liquidificador os ovos, o leite condensado e o leite.",
+    "Para a calda, caramelize o açúcar e passe na forma."
+  ],
+  "story": "É um pudim que eu levo no terço da família."
+}

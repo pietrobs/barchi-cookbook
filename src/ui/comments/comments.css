@@ -39,7 +39,8 @@
 
 .comments-toolbar {
   position: fixed;
-  top: 16px;
+  /* Below the recipe page launcher, which owns the corner. */
+  top: 60px;
   right: 16px;
   display: flex;
   gap: 8px;
@@ -130,7 +131,7 @@
 
 .comments-popover.is-floating {
   position: fixed;
-  top: 64px;
+  top: 108px;
   right: 16px;
 }
 
@@ -252,7 +253,7 @@
 
 .comments-panel {
   position: fixed;
-  top: 64px;
+  top: 108px;
   right: 16px;
   bottom: 16px;
   display: flex;

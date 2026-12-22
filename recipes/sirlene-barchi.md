@@ -12,22 +12,6 @@ Bata os ovos, a nata e o açúcar. É dissolver bem. Depois, adicione a na, a ma
 
 ---
 
-Pavê? [?]
-
-Flavia
-
-1) [?] Creme branco. (3) gemas [?]
-bolacha champagne
-e pêssego.
-cobertura.
-3 claras. em neve
-6 açucar colheres.
-1 lata de creme de leite s/soro.
-
-Fla_F_B@hotmail.
-
----
-
 Caderno de receita Sirlene
 
 Bolo salgado.                Fádi[ilegível] [?]

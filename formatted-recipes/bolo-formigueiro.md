@@ -9,7 +9,7 @@ source: Anotada numa agenda de 2004, com a assinatura da Shirley
 
 ## Introdução
 
-Bolo de copo com coco e chocolate granulado na massa, de onde vem o nome. A cobertura de Nescau, margarina e açúcar vai ao fogo e, assim que levanta fervura, é despejada sobre o bolo ainda quente.
+Bolo de copo com coco e chocolate granulado na massa, de onde vem o nome. A cobertura de achocolatado em pó, margarina e açúcar vai ao fogo e, assim que levanta fervura, é despejada sobre o bolo ainda quente.
 
 ## Ingredientes
 
@@ -26,17 +26,22 @@ Bolo de copo com coco e chocolate granulado na massa, de onde vem o nome. A cobe
 
 ### Cobertura
 
-- 2 colheres de Nescau
+- 2 colheres de achocolatado em pó
 - 2 colheres de margarina
 - 5 colheres de açúcar
-- Chocolate granulado e coco ralado para salpicar
+- Chocolate granulado e coco ralado a gosto, para salpicar
 
 ## Modo de preparo
 
 1. Prepare a massa com os ingredientes e leve o bolo para assar.
-2. Para a cobertura, leve ao fogo o Nescau, a margarina e o açúcar.
+2. Para a cobertura, leve ao fogo o achocolatado em pó, a margarina e o açúcar.
 3. Assim que levantar fervura, despeje sobre o bolo ainda quente.
-4. Salpique chocolate granulado e coco ralado.
+4. Salpique chocolate granulado e coco ralado a gosto.
+
+## Complementos da família
+
+- 02/10/2026 · Pietro (comentário cmuq9a9xki55): “Nescau” vira “achocolatado em pó”.
+- 02/10/2026 · Pietro (comentário cmuq9aacvid3): o chocolate granulado e o coco ralado para salpicar vão a gosto.
 
 ## Texto original
 

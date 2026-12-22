@@ -9,7 +9,7 @@ source: Do caderno de receitas, escrito à mão
 
 ## Introdução
 
-Doce de panela com quatro ingredientes: leite condensado, leite e açúcar fervem juntos até o ponto de fio, e o amendoim torrado e triturado entra quando a calda já está bem grossa.
+Doce de panela com quatro ingredientes: leite condensado, leite e açúcar fervem juntos até o ponto de fio, e o amendoim torrado e triturado entra quando a calda está quase engrossando. Vai ao fogo até o ponto de puxa-puxa e é cortado em quadrados ainda morno.
 
 ## Ingredientes
 
@@ -17,13 +17,17 @@ Doce de panela com quatro ingredientes: leite condensado, leite e açúcar ferve
 - 2 e meio de leite
 - 6 copos de açúcar
 - 500 g de amendoim torrado e triturado
+- Óleo para untar
 
 ## Modo de preparo
 
 1. Numa panela grossa, coloque o leite condensado, o leite e o açúcar.
 2. Deixe ferver bem, até dar ponto de fio.
-3. Quando estiver bem grosso, junte o amendoim e mexa bem.
-4. Coloque numa assadeira untada, espere esfriar e corte do tamanho que quiser.
+3. Quando estiver quase engrossando, despeje o amendoim e mexa muito, até desgrudar da panela.
+4. Dê o ponto num pirex com água: se estiver bem puxa-puxa, desligue o fogo e bata mais um pouco.
+5. Coloque numa assadeira untada com óleo.
+6. Ainda morno, corte em pedaços quadrados e deixe secar.
+7. Guarde numa vasilha com tampa. Bom apetite!
 
 ## A história
 
@@ -35,6 +39,7 @@ Esta receita tem história, sabor, carinho e saudades de quem cozinhava sorrindo
 - 01/10/2026 · Pietro (comentário cmupz8fk4xoj): no passo 3, basta “junte o amendoim”; ele já entra torrado e triturado.
 - 01/10/2026 · Pietro (comentário cmupz9t66lau): depois de colocar na assadeira, espere esfriar e corte do tamanho que quiser.
 - 01/10/2026 · Pietro (comentário cmupzdknmwzg): a história: “essa receita tem história, sabor, carinho e saudades de quem cozinhava sorrindo.”
+- 02/10/2026 · Pietro (modo de fazer enviado pela família, guardado em `recipes/alice-paula.md`): o amendoim entra quando a calda está quase engrossando; mexe-se até desgrudar da panela, dá-se o ponto num pirex com água (bem puxa-puxa), desliga-se o fogo e bate-se mais um pouco; vai para assadeira untada com óleo, é cortado em quadrados ainda morno, seca e é guardado em vasilha com tampa. Substitui os passos 3 e 4 anteriores.
 
 ## Texto original
 
@@ -57,3 +62,8 @@ o amendoim moído no
 liquidificador mexer bem
 coloque em assadeira
 untada.
+
+---
+
+Depois q tiver quase engrossando despeje o amendoim mexer muito até desgrudar da panela , dar ponto em um pirex com água ! Se estiver bem puxa puxa ! Desligar o fogo e bater mais um pouco .
+Colocar numa assadeira untada com óleo ! Ainda morno cortar em pedaços quadrados e deixar secar e guardar numa vazinha com tampa ! Boa apetite !

@@ -670,7 +670,11 @@
     "author": "adicionar-receita",
     "body": "A lista diz \"1 ovo\", mas no áudio ela fala \"bata os ovos\". É 1 ovo só mesmo?",
     "at": "2026-10-02T00:34:04.248Z",
-    "replies": []
+    "replies": [],
+    "resolved": {
+      "by": "Pietro",
+      "at": "2026-10-02T11:59:56.641Z"
+    }
   },
   {
     "id": "cmuq8d08f3yg",
@@ -687,7 +691,11 @@
         "body": "O texto mudou (\"Maizena\" virou \"amido de milho\", pedido do Pietro), mas a pergunta continua: na versão crocante é meio pacote de amido de milho e meio de farinha de trigo? E qual das duas versões deve ser a receita principal?",
         "at": "2026-10-02T00:43:50.945Z"
       }
-    ]
+    ],
+    "resolved": {
+      "by": "Pietro",
+      "at": "2026-10-02T12:00:09.200Z"
+    }
   },
   {
     "id": "cmuq8d0ghagx",
@@ -698,7 +706,11 @@
     "author": "adicionar-receita",
     "body": "No áudio: \"deixe por 30 minutos numa um, 30 minutos a 180 graus\". O \"numa um\" ficou fora por não dar para entender; o passo ficou só com 30 minutos a 180 graus. Se era algo (\"no forno\", \"numa forma\"), avise.",
     "at": "2026-10-02T00:34:04.817Z",
-    "replies": []
+    "replies": [],
+    "resolved": {
+      "by": "Pietro",
+      "at": "2026-10-02T11:59:29.602Z"
+    }
   },
   {
     "id": "cmuq8d0o319b",
@@ -707,7 +719,11 @@
     "author": "adicionar-receita",
     "body": "Não veio memória no áudio, então a receita está sem \"A história\". Se a Sirlene quiser contar de onde vem a bolacha, quem ensinou ou quando costuma fazer, responda aqui.",
     "at": "2026-10-02T00:34:05.091Z",
-    "replies": []
+    "replies": [],
+    "resolved": {
+      "by": "Pietro",
+      "at": "2026-10-02T11:58:57.880Z"
+    }
   },
   {
     "id": "cmuq8d0vl22w",
@@ -850,7 +866,12 @@
         "body": "Boa! É da flavia barchi, vamos fazer as alterações e passar para ela, eu confundi falando que essa era da sirlene.",
         "at": "2026-10-02T00:51:06.035Z"
       }
-    ]
+    ],
+    "resolved": {
+      "by": "adicionar-receita",
+      "at": "2026-10-02T11:51:58.628Z",
+      "note": "Aplicado: autora trocada para \"Flávia Barchi\"; texto original movido de recipes/sirlene-barchi.md para recipes/flavia-barchi.md."
+    }
   },
   {
     "id": "cmuq8v86iosp",
@@ -924,7 +945,12 @@
         "body": "pomarola, é molho de tomate, use apenas molho de tomate.",
         "at": "2026-10-02T00:55:23.640Z"
       }
-    ]
+    ],
+    "resolved": {
+      "by": "revisar-livro",
+      "at": "2026-10-02T11:57:13.635Z",
+      "note": "Ingrediente e passo 5 agora dizem “2 colheres cheias de molho de tomate”; registrado em Complementos da família."
+    }
   },
   {
     "id": "cmuq8ykt8hnv",
@@ -941,7 +967,12 @@
         "body": "pode mudar para apenas \"Pão de forma\"",
         "at": "2026-10-02T00:55:38.312Z"
       }
-    ]
+    ],
+    "resolved": {
+      "by": "revisar-livro",
+      "at": "2026-10-02T11:57:13.909Z",
+      "note": "“Pão Pullman” virou “pão de forma” na lista, no passo 7 e na introdução; registrado em Complementos da família."
+    }
   },
   {
     "id": "cmuq8yl0xkf2",
@@ -1043,7 +1074,18 @@
     "author": "adicionar-receita",
     "body": "A canela vem sem quantidade nem forma. É em pau ou em pó, e quanto vai?",
     "at": "2026-10-02T00:58:12.597Z",
-    "replies": []
+    "replies": [
+      {
+        "author": "Pietro",
+        "body": "Canela em pó a gosto",
+        "at": "2026-10-02T12:00:59.727Z"
+      }
+    ],
+    "resolved": {
+      "by": "revisar-livro",
+      "at": "2026-10-02T12:01:21.335Z",
+      "note": "Ingrediente agora diz “Canela em pó a gosto”; registrado em Complementos da família."
+    }
   },
   {
     "id": "cmuq981st2fm",
@@ -1113,7 +1155,11 @@
     "author": "adicionar-receita",
     "body": "A página está assinada só \"Shirley\". O sobrenome \"Barchi\" segue o que foi passado. O nome certo no livro é Shirley Barchi?",
     "at": "2026-10-02T00:59:55.626Z",
-    "replies": []
+    "replies": [],
+    "resolved": {
+      "by": "Pietro",
+      "at": "2026-10-02T12:00:16.869Z"
+    }
   },
   {
     "id": "cmuq9a99wz0y",
@@ -1124,7 +1170,11 @@
     "author": "adicionar-receita",
     "body": "A receita está na mesma agenda de 2004 da Trancinha da Neuza, na página de quarta, 28 de julho, com a assinatura da Shirley. Foi a própria Shirley quem escreveu, ou alguém anotou e ela assinou? E de quem é a agenda?",
     "at": "2026-10-02T00:59:55.892Z",
-    "replies": []
+    "replies": [],
+    "resolved": {
+      "by": "Pietro",
+      "at": "2026-10-02T12:00:31.845Z"
+    }
   },
   {
     "id": "cmuq9a9hldeu",
@@ -1171,7 +1221,12 @@
         "body": "sim, achocolatado em pó.",
         "at": "2026-10-02T01:01:06.896Z"
       }
-    ]
+    ],
+    "resolved": {
+      "by": "revisar-livro",
+      "at": "2026-10-02T11:57:14.185Z",
+      "note": "“Nescau” virou “achocolatado em pó” na lista, no passo 2 e na introdução; registrado em Complementos da família."
+    }
   },
   {
     "id": "cmuq9aa59g70",
@@ -1199,6 +1254,346 @@
         "body": "a gosto",
         "at": "2026-10-02T01:01:30.449Z"
       }
-    ]
+    ],
+    "resolved": {
+      "by": "revisar-livro",
+      "at": "2026-10-02T11:57:14.460Z",
+      "note": "Lista e passo 4 agora dizem “a gosto”; registrado em Complementos da família."
+    }
+  },
+  {
+    "id": "cmuqwnlzy5ia",
+    "scope": "recipe:doce-de-amendoim",
+    "path": "steps.2",
+    "quote": "Quando estiver quase engrossando, despeje o amendoim e mexa muito, até desgrudar da panela.",
+    "kind": "nota",
+    "author": "adicionar-receita",
+    "body": "O modo de fazer novo substituiu dois pontos do caderno e do comentário cmupz9t66lau: o amendoim entra \"quase engrossando\" (no caderno era \"bem grosso\") e o doce é cortado em quadrados ainda morno (antes era \"espere esfriar e corte do tamanho que quiser\"). Segui o texto novo nos dois. \"Vazinha\" virou \"vasilha\".",
+    "at": "2026-10-02T11:54:10.078Z",
+    "replies": [],
+    "resolved": {
+      "by": "Pietro",
+      "at": "2026-10-02T11:55:41.837Z"
+    }
+  },
+  {
+    "id": "cmuu2yb88gft",
+    "scope": "recipe:macarrao-de-shimeji",
+    "path": "steps.2",
+    "quote": "Em seguida, adicione as nozes para firmar o líquido. Pronto.",
+    "kind": "dúvida",
+    "author": "adicionar-receita",
+    "body": "No caderno, depois de \"adicione a noz para\", li \"firmar o líquido\", mas a letra também pode ser \"formar\". É \"firmar\" (engrossar a pasta)?",
+    "at": "2026-10-04T17:13:45.560Z",
+    "replies": []
+  },
+  {
+    "id": "cmuu2ybg87g6",
+    "scope": "recipe:macarrao-de-shimeji",
+    "path": "steps.5",
+    "quote": "Depois de cozinhar o macarrão, jogue-o na panela com o shimeji e misture. Se necessário, coloque mais shoyu. Perfeito.",
+    "kind": "lacuna",
+    "author": "adicionar-receita",
+    "body": "A receita não diz quando a pasta verde (passos 1 a 3) entra no macarrão. Vai junto na panela com o shimeji no final? Ou por cima, no prato? Com isso acrescento o passo que falta.",
+    "at": "2026-10-04T17:13:45.848Z",
+    "replies": []
+  },
+  {
+    "id": "cmuu2ybohuge",
+    "scope": "recipe:macarrao-de-shimeji",
+    "path": "ingredients.1.items.0",
+    "quote": "Penne",
+    "kind": "lacuna",
+    "author": "adicionar-receita",
+    "body": "O caderno não diz quanto penne vai. Tem a medida (1 pacote de 500 g?) e para quantas pessoas rende? Se é \"a olho\", fica assim.",
+    "at": "2026-10-04T17:13:46.145Z",
+    "replies": []
+  },
+  {
+    "id": "cmuu2ybxncfu",
+    "scope": "recipe:macarrao-de-shimeji",
+    "path": "ingredients.1.items.3",
+    "quote": "Shoyu, para temperar",
+    "kind": "nota",
+    "author": "adicionar-receita",
+    "body": "Na lista do caderno está \"Shoyu ?\", com interrogação e sem quantidade. Como o modo de preparo diz \"para temperar\" e \"se necessário colocar mais\", ficou \"Shoyu, para temperar\". A manteiga (2 colheres) e a pimenta-do-reino só aparecem no modo de preparo e entraram na lista.",
+    "at": "2026-10-04T17:13:46.475Z",
+    "replies": []
+  },
+  {
+    "id": "cmuu2yc59zgw",
+    "scope": "recipe:macarrao-de-shimeji",
+    "path": "steps.5",
+    "quote": "Perfeito.",
+    "kind": "nota",
+    "author": "adicionar-receita",
+    "body": "No fim da página tem \"Perfeito.\" circulado. Entrou como fecho do último passo, por ser o jeito da Cecília de aprovar a receita. \"Depois de ferver o macarrão\" virou \"Depois de cozinhar o macarrão\".",
+    "at": "2026-10-04T17:13:46.749Z",
+    "replies": []
+  },
+  {
+    "id": "cmuu2ycd2c21",
+    "scope": "recipe:macarrao-de-shimeji",
+    "path": "from",
+    "quote": "Cecília Barchi",
+    "kind": "nota",
+    "author": "adicionar-receita",
+    "body": "Usei \"Cecília Barchi\", com acento, como ela aparece na história do vinagrete da Leila. Se o nome for outro, avise.",
+    "at": "2026-10-04T17:13:47.030Z",
+    "replies": []
+  },
+  {
+    "id": "cmuu2yckutm7",
+    "scope": "recipe:macarrao-de-shimeji",
+    "kind": "lacuna",
+    "author": "adicionar-receita",
+    "body": "A receita veio sem história e sem origem. De onde ela veio (de quem, de que viagem ou restaurante)? Tem uma memória desse macarrão para a seção \"A história\"? É feita em alguma ocasião especial?",
+    "at": "2026-10-04T17:13:47.310Z",
+    "replies": []
+  },
+  {
+    "id": "cmvctv6jbcko",
+    "scope": "recipe:pudim-de-leite-condensado",
+    "kind": "lacuna",
+    "author": "adicionar-receita",
+    "body": "teste",
+    "at": "2026-10-17T20:07:00.311Z",
+    "replies": [],
+    "resolved": {
+      "by": "adicionar-receita",
+      "at": "2026-10-17T20:07:21.628Z",
+      "note": "Criado por engano num teste do CLI; sem assunto."
+    }
+  },
+  {
+    "id": "cmvctvn78z8y",
+    "scope": "recipe:chocolate-quente-cremoso",
+    "path": "ingredients.0.items.2",
+    "quote": "Achocolatado 70% ou cacau",
+    "kind": "lacuna",
+    "author": "adicionar-receita",
+    "body": "O achocolatado 70% (ou cacau) veio sem quantidade. Quanto vai para 1 litro de leite: quantas colheres? Ou é a gosto?",
+    "at": "2026-10-17T20:07:21.908Z",
+    "replies": []
+  },
+  {
+    "id": "cmvctvnf7h5f",
+    "scope": "recipe:chocolate-quente-cremoso",
+    "kind": "lacuna",
+    "author": "adicionar-receita",
+    "body": "A receita veio sem história. Tem alguma lembrança desse chocolate quente (quando se faz, para quem, de onde veio) para a seção \"A história\"? Se não tiver, fica assim.",
+    "at": "2026-10-17T20:07:22.195Z",
+    "replies": []
+  },
+  {
+    "id": "cmvctvnn8pxp",
+    "scope": "recipe:bolo-de-maca",
+    "path": "ingredients.0.items.3",
+    "quote": "1/3 de azeite ou óleo",
+    "kind": "lacuna",
+    "author": "adicionar-receita",
+    "body": "No texto está \"1/3 de azeite ou óleo\", sem a medida. É 1/3 de xícara (chá)?",
+    "at": "2026-10-17T20:07:22.484Z",
+    "replies": []
+  },
+  {
+    "id": "cmvctvnv7qxk",
+    "scope": "recipe:bolo-de-maca",
+    "path": "tips.0",
+    "quote": "A Inês garante: “Se você gosta de elogios, faça esta receita e convide quem você quiser. Agradeço se me convidar também, pois assim o meu elogio será garantido.”",
+    "kind": "nota",
+    "author": "adicionar-receita",
+    "body": "As duas falas da Inês (a do elogio garantido e a do liquidificador para lavar) não são memória, então entraram como Dicas, nas palavras dela, e a seção \"A história\" ficou de fora. Se ela tiver uma lembrança deste bolo, entra lá. O complemento \"esqueci de algo importante\" virou os passos 2 e 7.",
+    "at": "2026-10-17T20:07:22.771Z",
+    "replies": []
+  },
+  {
+    "id": "cmvctvo3k73h",
+    "scope": "recipe:torta-de-abobrinha",
+    "path": "ingredients.1.items.4",
+    "quote": "Queijo ralado, para salpicar por cima",
+    "kind": "dúvida",
+    "author": "adicionar-receita",
+    "body": "No fim diz \"salpique queijo ralado por cima\". É o mesmo parmesão ralado do recheio? Se for, troco por \"Parmesão ralado, para salpicar por cima\".",
+    "at": "2026-10-17T20:07:23.072Z",
+    "replies": []
+  },
+  {
+    "id": "cmvctvobkkud",
+    "scope": "recipe:torta-de-abobrinha",
+    "kind": "lacuna",
+    "author": "adicionar-receita",
+    "body": "A receita veio sem história. Tem alguma lembrança dessa torta (de quem aprendeu, quando costuma fazer) para a seção \"A história\"? Se não tiver, fica assim.",
+    "at": "2026-10-17T20:07:23.360Z",
+    "replies": []
+  },
+  {
+    "id": "cmvctvojj71e",
+    "scope": "recipe:bolo-chiffon-de-laranja",
+    "kind": "melhoria",
+    "author": "adicionar-receita",
+    "body": "A folha sai em 74%, o mínimo: letra pequena para ler bem. O peso está nos 12 passos, longos como no original. Proposta: juntar os passos 2 a 5 em dois (separar os ovos e misturar gemas e açúcar; juntar líquidos e secos) e tirar a 2ª dica, que só explica o passo 11. A receita não muda, só fica mais curta. Pode?",
+    "at": "2026-10-17T20:07:23.647Z",
+    "replies": []
+  },
+  {
+    "id": "cmvctvorqanw",
+    "scope": "recipe:bolo-chiffon-de-laranja",
+    "kind": "lacuna",
+    "author": "adicionar-receita",
+    "body": "A receita veio sem história. Tem alguma lembrança desse bolo (onde aprendeu, para quem faz) para a seção \"A história\"? Se não tiver, fica assim.",
+    "at": "2026-10-17T20:07:23.942Z",
+    "replies": []
+  },
+  {
+    "id": "cmvctvozs2ql",
+    "scope": "recipe:panqueca-americana",
+    "path": "ingredients.0.items.4",
+    "quote": "1 xícara de farinha",
+    "kind": "dúvida",
+    "author": "adicionar-receita",
+    "body": "A lista tem farinha duas vezes (\"1 1/4 de xícara de farinha\" e \"1 xícara de farinha\") e não tem o leite, que aparece no modo de preparo. A \"1 xícara de farinha\" é na verdade \"1 xícara de leite\"? Se for, corrijo e tiro o \"Leite\" sem medida do fim da lista.",
+    "at": "2026-10-17T20:07:24.232Z",
+    "replies": []
+  },
+  {
+    "id": "cmvctvp7ra2c",
+    "scope": "recipe:panqueca-americana",
+    "path": "story",
+    "quote": "Elisa",
+    "kind": "dúvida",
+    "author": "adicionar-receita",
+    "body": "Quem é a Elisa (filha, neta da Lidia)? Ajuda a deixar a história clara para quem não conhece.",
+    "at": "2026-10-17T20:07:24.519Z",
+    "replies": []
+  },
+  {
+    "id": "cmvctvpfr2e8",
+    "scope": "recipe:panqueca-americana",
+    "kind": "nota",
+    "author": "adicionar-receita",
+    "body": "É receita de café da manhã, mas o livro não tem essa parte; entrou em \"Café da tarde\", a mais próxima. Se preferir outra parte, é só falar.",
+    "at": "2026-10-17T20:07:24.807Z",
+    "replies": []
+  },
+  {
+    "id": "cmvctvpnsfym",
+    "scope": "recipe:merengue-de-morango",
+    "path": "story",
+    "quote": "Francisco",
+    "kind": "dúvida",
+    "author": "adicionar-receita",
+    "body": "Quem é o Francisco (filho, neto da Lidia)? Ajuda a deixar a história clara para quem não conhece.",
+    "at": "2026-10-17T20:07:25.096Z",
+    "replies": []
+  },
+  {
+    "id": "cmvctvpvv5uv",
+    "scope": "recipe:mousse-de-chocolate",
+    "path": "steps.4",
+    "quote": "Leve para gelar por 3 a 4 horas.",
+    "kind": "dúvida",
+    "author": "adicionar-receita",
+    "body": "No texto está \"Gelar por 3/4 horas\". Entendi \"de 3 a 4 horas\". É isso, ou é 3/4 de hora (45 minutos)?",
+    "at": "2026-10-17T20:07:25.387Z",
+    "replies": []
+  },
+  {
+    "id": "cmvctvq3zgei",
+    "scope": "recipe:mousse-de-chocolate",
+    "path": "story",
+    "quote": "Eu e umas amigas começamos a fazer, e virou o doce oficial da janta de amigas!",
+    "kind": "nota",
+    "author": "adicionar-receita",
+    "body": "A Marialice disse que a receita não tem história, mas contou que começou a fazer com umas amigas e virou o doce oficial da janta de amigas. Isso é memória, então entrou como \"A história\", nas palavras dela.",
+    "at": "2026-10-17T20:07:25.679Z",
+    "replies": []
+  },
+  {
+    "id": "cmvctvqc5df9",
+    "scope": "recipe:croquetes-de-milho",
+    "path": "from",
+    "quote": "Alice e Adirlei Barchi",
+    "kind": "dúvida",
+    "author": "adicionar-receita",
+    "body": "Veio como \"Alice e Adirlei Barchi\". Essa Alice é a Alice Paula Barchi do doce de amendoim? Se for, uso \"Alice Paula Barchi e Adirlei Barchi\" para o nome ficar igual no sumário.",
+    "at": "2026-10-17T20:07:25.973Z",
+    "replies": []
+  },
+  {
+    "id": "cmvctvqk5y2i",
+    "scope": "recipe:croquetes-de-milho",
+    "path": "story",
+    "quote": "Esta receita me lembra uma tarde em que minha mãe recebeu umas visitas inesperadas. Eu estava experimentando fazer esses croquetes pela primeira vez, e deu certo. As visitas amaram; servimos com um cafezinho.",
+    "kind": "nota",
+    "author": "adicionar-receita",
+    "body": "A história está na voz da Alice, como veio indicado (\"Alice que disse\"), embora a receita seja dos dois.",
+    "at": "2026-10-17T20:07:26.261Z",
+    "replies": []
+  },
+  {
+    "id": "cmvctvqs8tng",
+    "scope": "recipe:cocada-de-leite-ninho",
+    "path": "steps.3",
+    "quote": "Coloque na base da pia, úmida.",
+    "kind": "dúvida",
+    "author": "adicionar-receita",
+    "body": "\"Colocar na base da pia úmida\": é despejar a cocada direto na pedra da pia, molhada? Ou numa assadeira? Quero deixar o passo claro para quem nunca fez.",
+    "at": "2026-10-17T20:07:26.552Z",
+    "replies": []
+  },
+  {
+    "id": "cmvctvr06kz4",
+    "scope": "recipe:pudim-de-leite-condensado",
+    "path": "steps.1",
+    "quote": "Para a calda, caramelize o açúcar e passe na forma.",
+    "kind": "lacuna",
+    "author": "adicionar-receita",
+    "body": "Falta como o pudim cozinha depois de ir para a forma caramelizada: banho-maria no forno ou na panela de pressão? Qual temperatura e por quanto tempo? Com isso acrescento o passo que falta.",
+    "at": "2026-10-17T20:07:26.838Z",
+    "replies": []
+  },
+  {
+    "id": "cmvctvr88vvc",
+    "scope": "recipe:pudim-de-leite-condensado",
+    "path": "ingredients.1.items.0",
+    "quote": "Açúcar, para caramelizar",
+    "kind": "lacuna",
+    "author": "adicionar-receita",
+    "body": "Quanto açúcar vai na calda (1 xícara?) e leva água? Se for a olho, fica assim.",
+    "at": "2026-10-17T20:07:27.128Z",
+    "replies": []
+  },
+  {
+    "id": "cmvctvrgdzbi",
+    "scope": "contents",
+    "kind": "correção",
+    "author": "adicionar-receita",
+    "body": "Bloqueia: com as 11 receitas novas (24 no total), o sumário não cabe na folha 3, mesmo no mínimo de 74%. Proposta: sumário em duas colunas ou em duas folhas. É ajuste de layout, não de texto.",
+    "at": "2026-10-17T20:07:27.421Z",
+    "replies": [],
+    "resolved": {
+      "by": "adicionar-receita",
+      "at": "2026-10-17T20:09:34.831Z",
+      "note": "Sumário agora em duas colunas (.toc em src/styles/base.css, partes sem quebrar entre colunas). Fit-check: folha 3 cabe sem redução."
+    }
+  },
+  {
+    "id": "cmvctw0s8k2w",
+    "scope": "part:bebidas",
+    "kind": "correção",
+    "author": "revisar-livro",
+    "body": "A parte Bebidas agora tem receita (chocolate quente da Sophia), mas não tem epígrafe: o divisor sai só com título e subtítulo. Proposta, na voz das outras: \"Em dia frio, ninguém ia embora antes da segunda caneca.\" Pode ser essa ou outra frase da família.",
+    "at": "2026-10-17T20:07:39.512Z",
+    "replies": []
+  },
+  {
+    "id": "cmvctw108nwx",
+    "scope": "contents",
+    "kind": "correção",
+    "author": "revisar-livro",
+    "body": "Nomes em formatos novos no sumário: \"Maria Barchi (Tia Leninha)\" (com apelido entre parênteses) e \"Alice e Adirlei Barchi\" (duas pessoas). Os outros são nome e sobrenome. Padrão proposto: \"Maria Barchi (tia Leninha)\", com tia minúsculo como nas histórias, e Alice com o nome completo igual ao do doce de amendoim, se for a mesma (ver dúvida em croquetes-de-milho). Qual padrão vocês querem?",
+    "at": "2026-10-17T20:07:39.800Z",
+    "replies": []
   }
 ]

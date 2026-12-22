@@ -8,6 +8,11 @@ const Comments = import.meta.env.DEV
   ? lazy(() => import('~/ui/comments/Comments'))
   : null
 
+/* The recipe pages hold our questions to the family: editorial, dev only. */
+const Questions = import.meta.env.DEV
+  ? lazy(() => import('~/ui/questions/Questions'))
+  : null
+
 const App = () => (
   <>
     <PrintButton />
@@ -15,6 +20,11 @@ const App = () => (
     {Comments ? (
       <Suspense>
         <Comments />
+      </Suspense>
+    ) : null}
+    {Questions ? (
+      <Suspense>
+        <Questions />
       </Suspense>
     ) : null}
   </>

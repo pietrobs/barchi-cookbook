@@ -208,8 +208,15 @@ body {
   text-transform: var(--case-recipe-title);
 }
 
+/* Two columns so the whole book still fits on one sheet. */
+.toc {
+  column-count: 2;
+  column-gap: 10mm;
+}
+
 .toc__group {
   margin-bottom: 6mm;
+  break-inside: avoid;
 }
 
 .toc__part {

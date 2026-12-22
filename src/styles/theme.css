@@ -42,7 +42,7 @@
   --size-body: 10.5pt;
   --leading-body: 1.6;
   --size-recipe-title: 36pt;
-  --size-cover-title: 60pt;
+  --size-cover-title: 50pt;
   --size-eyebrow: 8.5pt;
   --tracking-eyebrow: 0.14em;
   --weight-display: 600;
@@ -105,7 +105,10 @@
 }
 
 :root .page--cover .cover__kicker {
-  font-size: 17pt;
+  margin-bottom: 4mm;
+  color: var(--color-ink);
+  font-size: 30pt;
+  line-height: 1.1;
 }
 
 :root .page--cover .cover__subtitle {
@@ -117,6 +120,7 @@
   font-weight: 700;
   letter-spacing: 0.005em;
   text-transform: uppercase;
+  white-space: nowrap;
 }
 
 :root .page--cover .cover__author,

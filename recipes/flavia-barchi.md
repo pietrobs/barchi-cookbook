@@ -13,3 +13,19 @@ Recheio:
 1 camada de presunto 
 1 camada de tomate em rodelas temperado
 Leve p assar e temperatura média por mais ou menos 30 minutos
+
+---
+
+Pavê? [?]
+
+Flavia
+
+1) [?] Creme branco. (3) gemas [?]
+bolacha champagne
+e pêssego.
+cobertura.
+3 claras. em neve
+6 açucar colheres.
+1 lata de creme de leite s/soro.
+
+Fla_F_B@hotmail.

@@ -1,0 +1,39 @@
+{
+  "slug": "croquetes-de-milho",
+  "title": "Croquetes de milho",
+  "subtitle": "Feitos pela primeira vez numa tarde de visitas inesperadas",
+  "category": "Salgados",
+  "from": "Alice e Adirlei Barchi",
+  "intro": "Croquetes de massa cozida na panela: uma lata de milho é batida com o leite, a outra é refogada com tomate e cebola, e a farinha entra até a massa desgrudar do fundo. Frios, são enrolados, empanados e fritos.",
+  "ingredients": [
+    {
+      "group": "Massa",
+      "items": [
+        "2 latas de milho verde, sem a água",
+        "Meio litro de leite",
+        "2 tomates",
+        "Cebola ralada",
+        "Cebolinha",
+        "Sal",
+        "Pimenta-do-reino",
+        "Farinha de trigo até dar o ponto de enrolar"
+      ]
+    },
+    {
+      "group": "Para empanar",
+      "items": [
+        "Ovo batido",
+        "Farinha de rosca"
+      ]
+    }
+  ],
+  "steps": [
+    "Bata no liquidificador 1 lata de milho verde com o leite.",
+    "Refogue a outra lata de milho com os tomates, a cebola e os temperos.",
+    "Junte tudo e deixe levantar fervura.",
+    "Coloque a farinha e vá mexendo até desgrudar do fundo da panela.",
+    "Deixe esfriar e enrole os croquetes.",
+    "Passe no ovo batido e na farinha de rosca e frite."
+  ],
+  "story": "Esta receita me lembra uma tarde em que minha mãe recebeu umas visitas inesperadas. Eu estava experimentando fazer esses croquetes pela primeira vez, e deu certo. As visitas amaram; servimos com um cafezinho."
+}

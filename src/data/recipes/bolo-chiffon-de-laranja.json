@@ -1,0 +1,41 @@
+{
+  "slug": "bolo-chiffon-de-laranja",
+  "title": "Bolo chiffon de laranja",
+  "subtitle": "Forma sem untar e noventa minutos de cabeça para baixo",
+  "category": "Café da tarde",
+  "from": "Tathiana Barchi",
+  "cookTime": "aproximadamente 25 minutos",
+  "intro": "Bolo leve e aerado: massa base de gemas com suco e raspas de laranja, e um merengue firme incorporado com delicadeza.",
+  "ingredients": [
+    {
+      "items": [
+        "4 ovos",
+        "80 ml de suco de laranja",
+        "Raspas de 1 laranja",
+        "100 g de açúcar refinado (30 g para a massa base e 70 g para o merengue)",
+        "50 ml de óleo vegetal",
+        "80 g de farinha de trigo",
+        "20 g de amido de milho",
+        "4 g de fermento químico em pó"
+      ]
+    }
+  ],
+  "steps": [
+    "Preaqueça o forno a 160 graus e separe uma forma de 18 cm de diâmetro, com furo central e 9 cm de altura, sem untar.",
+    "Separe as claras das gemas.",
+    "Numa tigela, misture as gemas com os 30 g de açúcar até obter uma mistura homogênea.",
+    "Adicione o óleo, o suco e as raspas de laranja, misturando bem.",
+    "Peneire a farinha de trigo, o amido de milho e o fermento e incorpore à mistura líquida até obter uma massa lisa e homogênea.",
+    "Na batedeira, bata as claras até começarem a espumar.",
+    "Adicione os 70 g de açúcar aos poucos, em 3 etapas, e bata até obter um merengue brilhante, com picos firmes, mas ainda flexíveis.",
+    "Incorpore o merengue à massa base em 3 etapas, com movimentos delicados de baixo para cima, para preservar o volume. Misture só até obter uma massa uniforme, leve e aerada.",
+    "Despeje a massa na forma, distribuindo-a por igual.",
+    "Leve ao forno por aproximadamente 25 minutos, ou até o bolo estar assado. O tempo pode variar conforme o forno.",
+    "Ao retirar do forno, vire a forma imediatamente e deixe esfriar de cabeça para baixo por aproximadamente 90 minutos, ou até o bolo estar completamente frio.",
+    "Desenforme com cuidado, passando uma espátula fina pelas laterais e pelo centro, se necessário."
+  ],
+  "tips": [
+    "A forma vai sem untar porque a massa precisa aderir às paredes para crescer.",
+    "Esfriar o bolo de cabeça para baixo ajuda a evitar que ele murche depois de sair do forno."
+  ]
+}

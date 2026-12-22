@@ -1,0 +1,33 @@
+{
+  "slug": "panqueca-americana",
+  "title": "Panqueca americana",
+  "subtitle": "O café da manhã de fim de semana da Elisa",
+  "category": "Café da tarde",
+  "from": "Lidia Barchi",
+  "intro": "Panquecas de frigideira, com uma massa de ovos, leite e farinha que descansa dez minutos antes de ir ao fogo. Cada uma leva uma concha de massa e é virada quando a superfície se enche de bolhas.",
+  "ingredients": [
+    {
+      "items": [
+        "1 1/4 de xícara de farinha",
+        "1 colher de chá de açúcar",
+        "3 colheres de fermento em pó",
+        "2 ovos",
+        "1 xícara de farinha",
+        "2 colheres de manteiga derretida",
+        "1 pitada de sal",
+        "Leite",
+        "Manteiga para untar"
+      ]
+    }
+  ],
+  "steps": [
+    "Numa tigela, bata os ovos, o leite e o açúcar.",
+    "Adicione a farinha peneirada e o fermento e bata até ficar uma massa homogênea.",
+    "Acrescente a pitada de sal e a manteiga derretida.",
+    "Deixe a massa descansar por 10 minutos.",
+    "Unte a frigideira com manteiga, só o suficiente para não grudar, e deixe aquecer.",
+    "Com a frigideira aquecida, despeje uma concha de massa. A concha é a medida.",
+    "Quando se formarem bastantes bolhas, é hora de virar a panqueca para cozinhar do outro lado."
+  ],
+  "story": "Esta receita é uma das favoritas da Elisa para o café da manhã. Geralmente fazemos aos finais de semana. Ela adora comer com mel, morango e mirtilo."
+}

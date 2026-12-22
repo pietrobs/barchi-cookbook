@@ -9,7 +9,7 @@ source: Do caderno de receitas da Sirlene
 
 ## Introdução
 
-Bolo salgado frio, montado em camadas de pão Pullman, maionese e frango. O recheio é peito de frango cozido na pressão com louro e caldo de galinha, desfiado e de volta à panela com azeitona, palmito, cheiro-verde e leite.
+Bolo salgado frio, montado em camadas de pão de forma, maionese e frango. O recheio é peito de frango cozido na pressão com louro e caldo de galinha, desfiado e de volta à panela com azeitona, palmito, cheiro-verde e leite.
 
 ## Ingredientes
 
@@ -28,11 +28,11 @@ Bolo salgado frio, montado em camadas de pão Pullman, maionese e frango. O rech
 - 200 g de azeitona picada
 - Palmito picado
 - 1 copo de leite
-- 2 colheres cheias de [ilegível]
+- 2 colheres cheias de molho de tomate
 
 ### Montagem
 
-- Pão Pullman
+- Pão de forma
 - Maionese
 
 ## Modo de preparo
@@ -41,9 +41,14 @@ Bolo salgado frio, montado em camadas de pão Pullman, maionese e frango. O rech
 2. Junte a cebola, o alho e o pimentão e refogue, pingando água, até ficar marrom.
 3. Cubra com água, coloque as 2 folhas de louro e o caldo de galinha e leve à pressão por 10 minutos.
 4. Tire a carne, desfie e coloque novamente na panela.
-5. Acrescente bastante cheiro-verde, a azeitona picada, o palmito picado, o copo de leite e as 2 colheres cheias de [ilegível]. Deixe ferver.
+5. Acrescente bastante cheiro-verde, a azeitona picada, o palmito picado, o copo de leite e as 2 colheres cheias de molho de tomate. Deixe ferver.
 6. Prove o tempero e deixe esfriar.
-7. Monte em camadas: uma de pão Pullman, uma de maionese e uma de frango, até acabar.
+7. Monte em camadas: uma de pão de forma, uma de maionese e uma de frango, até acabar.
+
+## Complementos da família
+
+- 02/10/2026 · Pietro (comentário cmuq8yklb3oa): a palavra ilegível é “pomarola”, molho de tomate; usar apenas “molho de tomate”.
+- 02/10/2026 · Pietro (comentário cmuq8ykt8hnv): o pão da montagem fica só “pão de forma”.
 
 ## Texto original
 
