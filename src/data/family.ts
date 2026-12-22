@@ -26,7 +26,7 @@ export const ancestors: {
   photographs: Photograph[]
 } = {
   title: 'Retratos de família',
-  note: 'Antes de qualquer receita, os rostos dos Barchi: os que vieram antes de nós e os que hoje se sentam à mesa.',
+  note: 'Todo livro de família começa em algum lugar. O nosso começa com Grisanto e Tereza.',
   photographs: [
     { src: 'images/familia/retrato-1.jpeg', caption: 'Grisanto Barchi' },
     { src: 'images/familia/retrato-2.jpeg', caption: 'Tereza Renzi Barchi' },
