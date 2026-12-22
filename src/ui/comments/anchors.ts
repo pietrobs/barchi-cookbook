@@ -80,7 +80,7 @@ const FIELDS: Record<string, string> = {
   album: 'fotografias',
   albumNote: 'nota do álbum',
   ancestors: 'antepassados',
-  couple: 'casal',
+  featured: 'foto do casal',
   caption: 'legenda',
   closing: 'fechamento',
   concept: 'conceito',

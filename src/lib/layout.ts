@@ -23,7 +23,6 @@ export type BookPage =
   | { kind: 'opening' }
   | { kind: 'contents' }
   | { kind: 'part'; part: Part }
-  | { kind: 'couple' }
   | { kind: 'ancestors' }
   | { kind: 'photos'; photographs: Photograph[]; continued: boolean }
   | { kind: 'letter' }
@@ -115,7 +114,6 @@ const buildPages = (): BookPage[] => {
     { kind: 'opening' },
     { kind: 'contents' },
     { kind: 'part', part: family },
-    { kind: 'couple' },
     { kind: 'ancestors' },
     ...photoPages,
     { kind: 'letter' },

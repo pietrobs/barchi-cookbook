@@ -16,33 +16,27 @@ export type Photograph = {
 }
 
 /**
- * Family portraits, from the Barchi who came before to the ones at the table
- * today, opening Part 1 ahead of any text. Files are cropped to the picture
- * itself, without the table or whatever else showed around the frame.
+ * The couple who started the family, opening Part 1 ahead of any text: one
+ * sheet with the two of them together on top, across the whole width, and
+ * their separate portraits side by side below. The portrait files are cropped
+ * to the picture itself, without the table or whatever showed around the frame.
  */
 export const ancestors: {
   title: string
   note: string
+  featured: Photograph
   photographs: Photograph[]
 } = {
-  title: 'Retratos de família',
+  title: 'Grisanto e Tereza',
   note: 'Todo livro de família começa em algum lugar. O nosso começa com Grisanto e Tereza.',
+  featured: {
+    src: 'images/familia/casal.jpeg',
+    caption: 'Grisanto Barchi e Tereza Renzi Barchi',
+  },
   photographs: [
     { src: 'images/familia/retrato-1.jpeg', caption: 'Grisanto Barchi' },
     { src: 'images/familia/retrato-2.jpeg', caption: 'Tereza Renzi Barchi' },
   ],
-}
-
-/**
- * Grisanto and Tereza together, on a sheet of its own right before their
- * separate portraits. A wide picture, printed across the whole sheet.
- */
-export const couple: { title: string; photograph: Photograph } = {
-  title: 'Grisanto e Tereza',
-  photograph: {
-    src: 'images/familia/casal.jpeg',
-    caption: 'Grisanto Barchi e Tereza Renzi Barchi',
-  },
 }
 
 /** The message that closes Part 1 and hands the book over to the reader. */

@@ -627,6 +627,35 @@ body {
   object-fit: contain;
 }
 
+/* The featured picture: across the whole sheet, above the grid, short enough
+   to leave room for two portraits side by side below it. */
+.album__featured {
+  margin-top: 6mm;
+}
+
+.album__featured .photo__image {
+  max-height: 84mm;
+  object-fit: cover;
+}
+
+/* Below a featured picture, the portraits share what is left of the sheet:
+   same height, whole pictures, side by side. */
+.album__featured + .album__grid {
+  margin-top: 5mm;
+}
+
+.album__featured + .album__grid .photo {
+  align-items: center;
+  text-align: center;
+}
+
+.album__featured + .album__grid .photo__image {
+  width: auto;
+  max-width: 100%;
+  height: 100mm;
+  max-height: none;
+}
+
 /* A single picture, like the wide portrait of the couple, takes the whole
    width of the sheet instead of half of the two-column grid. */
 .album--single .album__grid {
